@@ -29372,16 +29372,20 @@
   "spread": null,
   "bb_ts": 1795883005.0926049,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -80.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   1,
+   0
+  ]
  },
  {
   "ts": 1795885600.650665,
@@ -29610,5 +29614,38 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 1.68
+ },
+ {
+  "ts": 1795890106.8055308,
+  "match_id": 5968618,
+  "market_id": 147038133,
+  "option_type": 5,
+  "sport": 1,
+  "home": "卢戈",
+  "away": "UD欧云斯",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 2.5,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 2.21,
+  "fair": 2.1227,
+  "ev": 4.11,
+  "spread": null,
+  "bb_ts": 1795890103.815211,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 0.0
  }
 ]
