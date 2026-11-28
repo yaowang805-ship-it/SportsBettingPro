@@ -29924,16 +29924,22 @@
   "spread": null,
   "bb_ts": 1795899439.550415,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 65.6,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "_not_found": 2,
+  "final_score": [
+   74,
+   70
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1795901581.520285,
@@ -30129,5 +30135,38 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1795906803.290019,
+  "match_id": 5816897,
+  "market_id": 148118715,
+  "option_type": 2,
+  "sport": 3,
+  "home": "CB维亚纳诺尔塔路加",
+  "away": "法玛利奇AC",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   40,
+   38
+  ],
+  "bb_odds": 2.65,
+  "fair": 2.4806,
+  "ev": 6.83,
+  "spread": null,
+  "bb_ts": 1795906802.704022,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -1.49
  }
 ]
