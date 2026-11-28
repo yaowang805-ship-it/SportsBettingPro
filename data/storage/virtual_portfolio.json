@@ -1818,6 +1818,29 @@
       "commence_time": 1795914000.0,
       "created_at": "2026-11-28T22:47:40.985461+00:00",
       "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_八户云罗里_藤枝MYFC_和局",
+      "sport": "football",
+      "league": "日本乙级联赛",
+      "home_team": "八户云罗里",
+      "away_team": "藤枝MYFC",
+      "home_cn": "八户云罗里",
+      "away_cn": "藤枝MYFC",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.38,
+      "stake": 0,
+      "model_prob": 0.3503,
+      "ev_pct": 18.41,
+      "pin_odds": 2.11,
+      "fair_price": 2.8544,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1795924800.0,
+      "created_at": "2026-11-28T23:04:24.847448+00:00",
+      "track_only": true
     }
   ],
   "settled": {
@@ -17564,7 +17587,7 @@
   "daily_budget": {
     "date": "2026-11-29",
     "used": 820.0,
-    "bets": 20
+    "bets": 21
   },
   "updated": null
 }
