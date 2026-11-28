@@ -27907,9 +27907,9 @@
   "spread": null,
   "bb_ts": 1795840163.487767,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 78.4,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -27917,7 +27917,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 0.0
+  "clv": 0.0,
+  "final_score": [
+   10,
+   7
+  ]
  },
  {
   "ts": 1795841122.805546,
@@ -27940,16 +27944,21 @@
   "spread": null,
   "bb_ts": 1795841121.0856278,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -80.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   10,
+   7
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1795841747.097805,
@@ -27972,16 +27981,21 @@
   "spread": null,
   "bb_ts": 1795841746.616935,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 53.6,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   10,
+   7
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1795842684.940083,
@@ -28004,16 +28018,20 @@
   "spread": null,
   "bb_ts": 1795842682.366871,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -60.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   2,
+   6
+  ]
  },
  {
   "ts": 1795844437.489033,
@@ -28047,5 +28065,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 3.71
+ },
+ {
+  "ts": 1795849302.546082,
+  "match_id": 5950192,
+  "market_id": 148221819,
+  "option_type": 4,
+  "sport": 1,
+  "home": "北区足球会",
+  "away": "冠忠南区",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 3.0,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.77,
+  "fair": 1.7106,
+  "ev": 3.47,
+  "spread": null,
+  "bb_ts": 1795849302.236254,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 5.47
  }
 ]

@@ -225,7 +225,7 @@ MANUAL_OBSERVE_RELEASE = {
     "tennis|ou|小|40-60%|live", "tennis|ou|小|60-80%|live", "volleyball|hc|客|40-60%|live",
     "volleyball|hc|客|60-80%|live", "volleyball|ou|小|60-80%|live",
     # 2026-11-24 按CLV唯一标准释放(早盘, n>10且CLV正):
-    "football|hc|主|50-55%|early",       # CLV+2.7% n44
+    # 2026-11-28 football|hc|主|50-55%|early 移入 MANUAL_OBSERVE_RELEASE_LIMITED(cap70 试探, 见 TRIAL_OVERRIDE)
     "ice_hockey|ou|大|45-55%|early",     # CLV+4.2% n34 (从 full_release_blocked 移出)
     "basketball|1x2|客|>75%|early",      # CLV+3.5% n23
     "tennis|hc|主|60-80%|early",         # CLV+4.3% n17 (从 full_release_blocked 移出)
@@ -269,6 +269,12 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("tennis", "1x2", "客", "20-40%"),        # n=13 ROI-40.9%  (CLV+5.9%但n=4不足, 2026-11-24 暂留)
     ("basketball", "1x2", "主", "<45%"),      # n=11 ROI-29.8%
     ("football", "1x2", "平", "20-30%"),      # n=10 ROI-12.3%  (CLV+4.7%但n=7不足, 2026-11-24 暂留)
+}
+
+# 2026-11-28 试探格: 纸面ROI+CLV 双正但实盘ROI负(样本可能陈旧), 绕过 REAL_ROI_GATE 挂 cap 试探攒新样本。
+# 值 = "sport|sm|dr|interval|scope"。cap 在 MANUAL_OBSERVE_RELEASE_LIMITED 里配。
+TRIAL_OVERRIDE = {
+    "football|hc|主|50-55%|early",   # 纸面+34.8%/CLV+4.0% 双正, 实盘-11.1%/18注(试探 cap70)
 }
 
 # 手动拦截的赔率区间(用户明确要求): 数据驱动「方向×赔率区间」按 edge(赢率vs隐含) 硬编码拦截(2026-09-19)。
@@ -423,6 +429,8 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     # dc 双选 + 超热门的 CLV 合成不准(Pin 收盘价对超热门偏低), 所以绕过 CLV 判据, 按实盘放。
     "football|dc|X2|55-60%|early": 70,
     "football|dc|1X|>70%|early": 70,
+    # 2026-11-28 试探: 纸面+34.8%/CLV+4.0% 双正, 但实盘-11.1%/18注(样本可能陈旧), cap70 试探攒新样本(TRIAL_OVERRIDE 绕过 REAL_ROI_GATE)。
+    "football|hc|主|50-55%|early": 70,
     # 2026-10-27 撤: 之前按 CLV 放的 6 格, 校准后落在中热门亏损黑洞, 全撤。改按「校准后EV正+实盘ROI正」重选。
     # 2026-10-10 用户要求撤回全部滚球释放: 棒球独赢主(4桶)+篮球独赢主(5桶)撤回观察库,
     # 滚球释放一律改走数据驱动 LEV 判据(不再手动试探)。
@@ -1469,6 +1477,8 @@ def _manual_gate_blocks(real_roi_cell, sport, sm, dr, interval, scope):
     """手动格的 REAL_ROI_GATE(带 ENFORCE 开关)。"""
     if not ENFORCE_REAL_ROI_GATE_ON_MANUAL:
         return False, 0, 0.0
+    if f"{sport}|{sm}|{dr}|{interval}|{scope}" in TRIAL_OVERRIDE:
+        return False, 0, 0.0  # 试探格: 绕过 REAL_ROI_GATE, 挂 cap 试探(纸面+CLV 双正但实盘样本可能陈旧)
     return _real_roi_gate_blocks(real_roi_cell, sport, sm, dr, interval, scope)
 
 
