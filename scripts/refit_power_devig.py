@@ -187,13 +187,14 @@ def main():
 
     if save and tables:
         # 2026-11-16 只保存 1x2(方向已收敛); hc/ou 中间段抬升是样本噪声, 等每桶 n>=50 再拟合
+        # 2026-11-29 拟合 hc/ou(校准库积累足够): 保存全部盘口(1x2/hc/ou), 不再只 1x2。
         # 结构对齐 fair_calibration._load_table: tables[sm] = {"table": [...]}
-        tables_1x2 = {sm: {"table": t} for sm, t in tables.items() if sm == "1x2"}
+        tables_all = {sm: {"table": t} for sm, t in tables.items()}
         dest = STORAGE / ({"prematch": "fair_calibration_prematch.json",
                            "live": "fair_calibration.json"}[market])
-        out = {"model": "empirical_bucket", "tables": tables_1x2}
+        out = {"model": "empirical_bucket", "tables": tables_all}
         json.dump(out, open(dest, "w"), ensure_ascii=False, indent=1)
-        print(f"\n已保存 {market} 校准表(只 1x2, 分桶经验) -> {dest}")
+        print(f"\n已保存 {market} 校准表({len(tables_all)} 盘口, 分桶经验) -> {dest}")
     elif not tables:
         print("\n无盘口样本足够, 不产出表(保持 CALIBRATE_FAIR=False 现状)")
 
