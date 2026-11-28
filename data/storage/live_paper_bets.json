@@ -30092,5 +30092,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 5.63
+ },
+ {
+  "ts": 1795906169.093909,
+  "match_id": 5602685,
+  "market_id": 125720392,
+  "option_type": 2,
+  "sport": 1,
+  "home": "韦拉克鲁斯竞赛",
+  "away": "PD坎昆",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 9.85,
+  "fair": 9.2616,
+  "ev": 6.35,
+  "spread": null,
+  "bb_ts": 1795906168.4730392,
+  "stake": 10,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
