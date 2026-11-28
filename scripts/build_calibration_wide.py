@@ -15,7 +15,7 @@
 
 字段: bb_match_id,sport,league,home,away,match_epoch,sub_market,side,line,
       pin_raw,p_power,p_shin,p_prop,p_add,home_score,away_score,y
-  sub_market: 1x2/hc/ou; side: 1x2=home/draw/away, hc=home/away, ou=over/under;
+  sub_market: 1x2/hc/ou/draw; side: 1x2=home/away, draw=draw, hc=home/away, ou=over/under;
   line: hc=主队让分(主让=负)/ou=总分线; y: 1=赢 0=输 ""=走盘(push, 不进拟合)
 """
 import csv
@@ -87,10 +87,13 @@ def _rows_for_submarket(mid, sport_slug, league, home, away, epoch, sub, fair):
 
     rows = []
     for i, s in enumerate(sides):
+        # 2026-11-29 和局单独拆成 sub_market="draw"(1x2 只留主客), 便于单独拟合(和局有独特的冷门高估 bias)。
+        # 注意: 去水仍用 3-way(home/draw/away) 一起算, draw 的概率是对的, 只是落盘 sub_market 分开。
+        _sub = "draw" if (sub == "1x2" and s == "draw") else sub
         rows.append({
             "bb_match_id": str(mid), "sport": sport_slug, "league": league,
             "home": home, "away": away, "match_epoch": epoch,
-            "sub_market": sub, "side": s, "line": line_val,
+            "sub_market": _sub, "side": s, "line": line_val,
             "pin_raw": round(odds_list[i], 4),
             "p_power": round(p_pw[i], 6), "p_shin": round(p_sh[i], 6),
             "p_prop": round(p_pr[i], 6), "p_add": round(p_ad[i], 6),
@@ -202,6 +205,8 @@ def settle():
             else:
                 outcome = "draw"
             y = 1 if side == outcome else 0
+        elif sub == "draw":
+            y = 1 if hs == as_ else 0  # 和局(单独 sub_market): 平局则赢
         elif sub == "hc":
             try:
                 ln = float(r.get("line"))
