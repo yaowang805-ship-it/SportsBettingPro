@@ -32,6 +32,24 @@ BB_TO_PIN = {
 }
 PIN_TO_BB = {v: k for k, v in BB_TO_PIN.items()}
 
+# 2026-11-29 修 sport_id=None 采集率掉 32%: WS 帧(live/snapshot/prematch_matchups)只带
+# p_sport_id(Pin 原生运动 id), 不带 kit 运动 id(sport_id)。增量 delta 覆盖 base 后事件
+# sport_id=None → 索引 key=(None,队名) 匹配不到 lookup 的 (kit_id,队名)。
+# 原生→kit 换算(Pin 原生 id 与 /kit/v1 的 sport_id 口径不一致):
+#   足球 29→1 / 篮球 4→3 / 冰球 19→4 / 网球 33→2 / 美足 15→5 / 棒球 3→6 / MMA 22→8 / 拳击 6→9 / 其他 34→10。
+PIN_NATIVE_TO_KIT = {
+    29: 1,   # 足球
+    4: 3,    # 篮球
+    19: 4,   # 冰球
+    33: 2,   # 网球
+    15: 5,   # 美式足球
+    3: 6,    # 棒球
+    22: 8,   # MMA
+    6: 9,    # 拳击
+    34: 10,  # 其他
+    18: 10,  # 其他(实测 delta 里原生 18 落 kit 10)
+}
+
 # 2026-09-24 去掉 15min 缓存: 用户要求 Pinnacle 数据实时(旧数据没用), 下月切实时WS。
 # 免费 100/天额度下每次拉最新的(无缓存), 超限由 429 退避兜底(见 odds_api_io)。
 _PIN_TTL = 0
@@ -159,7 +177,13 @@ def _pin_cache_find_event(home, away, games=False, max_age=None, pin_sid=None):
                         # 2026-11-07 修队名撞车跨运动混淆: FC Vitebsk(足球) vs HK Vitebsk(冰球)
                         # 归一化后都="vitebsk", 之前同一 key 导致 1x2 用了冰球 2-way 价(ev 135% 假溢价)。
                         # 加 sport_id(Pin 运动 ID)区分运动。
-                        _key = (ev.get("sport_id"), eh, ea)
+                        # 2026-11-29 修 sport_id=None 采集率掉 32%: WS 帧只带 p_sport_id(原生 id),
+                        # 增量 delta 覆盖 base 后 sport_id=None → key=(None,队名) 匹配不到 lookup 的 kit id。
+                        # 原生→kit 换算兜底, 查找键统一 kit id。
+                        _kit_sid = ev.get("sport_id")
+                        if _kit_sid is None:
+                            _kit_sid = PIN_NATIVE_TO_KIT.get(ev.get("p_sport_id"), 10)
+                        _key = (_kit_sid, eh, ea)
                         _cur = idx.get(_key)
                         if _cur is None:
                             idx[_key] = [ev, entry.get("ts", 0)]  # [事件, 该事件最后更新ts]
