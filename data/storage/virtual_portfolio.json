@@ -1,5 +1,5 @@
 {
-  "balance": 11742.53,
+  "balance": 11692.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1633,6 +1633,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1795908600.0,
       "created_at": "2026-11-28T04:03:32.254204+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_佛罗里达美洲豹_坦帕湾闪电_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "佛罗里达美洲豹",
+      "away_team": "坦帕湾闪电",
+      "home_cn": "佛罗里达美洲豹",
+      "away_cn": "坦帕湾闪电",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 1.98,
+      "stake": 50,
+      "model_prob": 0.5236,
+      "ev_pct": 3.68,
+      "pin_odds": 1.8547,
+      "fair_price": 1.9097,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1795906800.0,
+      "created_at": "2026-11-28T05:59:22.110149+00:00",
       "track_only": false
     }
   ],
@@ -17139,8 +17162,8 @@
   ],
   "daily_budget": {
     "date": "2026-11-28",
-    "used": 580.0,
-    "bets": 12
+    "used": 630.0,
+    "bets": 13
   },
   "updated": null
 }
