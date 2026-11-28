@@ -1,5 +1,5 @@
 {
-  "balance": 11602.53,
+  "balance": 11552.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1794,6 +1794,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1795977000.0,
       "created_at": "2026-11-28T22:43:35.832798+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_羊绒工业_奥克兰联队_让球主胜(-1)",
+      "sport": "football",
+      "league": "新西兰国家冠军联赛",
+      "home_team": "羊绒工业",
+      "away_team": "奥克兰联队",
+      "home_cn": "羊绒工业",
+      "away_cn": "奥克兰联队",
+      "market": "handicap",
+      "market_type": "让球主胜(-1)",
+      "sub_market": "hc",
+      "line": "-1",
+      "odds": 1.9,
+      "stake": 50,
+      "model_prob": 0.5652,
+      "ev_pct": 7.39,
+      "pin_odds": 1.7692,
+      "fair_price": 1.7692,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1795914000.0,
+      "created_at": "2026-11-28T22:47:40.985461+00:00",
       "track_only": false
     }
   ],
@@ -17540,8 +17563,8 @@
   ],
   "daily_budget": {
     "date": "2026-11-29",
-    "used": 770.0,
-    "bets": 19
+    "used": 820.0,
+    "bets": 20
   },
   "updated": null
 }
