@@ -466,72 +466,25 @@ _COUNTRY_ALIAS = {
 }
 
 
-# 2026-11-29 扩(用户②): BB 侧冗长前后缀全集。前缀=协会/俱乐部缩写, 后缀=同义缩写+联赛词。
-# 改 token 化拆词逐层剥(数字前缀/前缀/世代/年份/州码/后缀), 而非正则单次:
-#   - 支持多 token 前缀("1. FC Magdeburg" 的 "1.")与多词名;
-#   - 避开旧 string-suffix 的 "Sanga FC"(sangafc) 被 afc 误剥成 sang 的 bug(token 级剥不会误伤)。
-_PREFIX_TOKENS = frozenset("""
-fc sc cf cd ca ac ad ud rc hc bc bk kk
-as asc az ap apo afc acf ae aek
-sv sk sl ss ssc ssa ssk sd se sg sbv svc
-nk hnk gnk gks ks ksk mkks kv kvk kfc lkp mks
-vfb vfl vfr tsv tsg ehc ek scl ska hk mhk jhc mhc
-rfks fsv fsc fsk fk pfk pfc psv pec mvv
-ue ub udc us usl um ef
-cp cs csd ce cdj ec dc dsc cdb scr
-rfc rsc rcd rfk apoel if ik ff aif agf
-ns hsk kvv gfk asd ms
-nfc hsc osc cfc scd jj
-deportes esporte esportivo club
-""".split())
-
-# 后缀: 同义缩写 + 联赛词(calcio/futebol/boldklub/belediyespor...) + SCO(法 Angers SCO)/BK/HC/HK 等
-_SUFFIX_TOKENS = frozenset("""
-fc sc cf cd ac if ik ff bk afc nfc hsc osc cfc bc hc hk sk aik sco
-calcio futebol football boldklub belediyespor spor athletic sport basketball basket baloncesto
-club sad ssa sao
-""".split())
-
-# 世代标记 → 归一: Pin 用 II/III, BB 用 B/C/(Res)/U23/Atletico/Fortuna/Deportivo(Filial)。
-# 统一成 ii/iii(小写, 避免被下面 "[A-Z]{2}" 州码剥误伤)。
-_GEN_SUFFIX = {
-    "b": "ii", "c": "iii", "ii": "ii", "iii": "iii",
-    "res": "ii", "reserve": "ii", "u23": "ii", "u21": "ii", "u19": "ii",
-    "atletico": "ii", "fortuna": "ii", "deportivo": "ii", "filial": "ii",
-}
-
-
 def _norm_team(name):
     import re
     # 2026-10-14 网球/羽毛球球员名带国家码后缀 "(USA)"/"(AUT)"/"(GBR)" (BB 侧), Pin 侧是干净名
     # (无国家码), 不剥离则 "Tommy Paul (USA)"→tommypaulusa 永远配不上 Pin 的 tommypaul。
-    # 只剥尾部 2-3 大写字母国家码, 不误伤 "(Games)"(5字母) 等 Pin 事件后缀。
+    # 只剥尾部 2-3 大写字母国家码(实测 198/198 网球都带), 不误伤 "(Games)"(5字母) 等 Pin 事件后缀。
     name = re.sub(r'\s*\([A-Z]{2,3}\)\s*$', '', (name or '').strip())
-    # 生成队括号后缀 (Res)/(B)/(C) → 统一 "II"(后续再归一成 ii)
-    name = re.sub(r'\s*\((res|reserve|b|c|u2[0-9])\)\s*$', ' II', name, flags=re.I)
-    toks = [t for t in re.split(r'\s+', name) if t]
-    if not toks:
-        return ''
-    # 1) 前缀: 数字年份("1. FC Magdeburg"/"1461 Trabzon") + 协会缩写 token
-    while len(toks) > 1 and re.fullmatch(r'\d{1,4}\.?', toks[0]):
-        toks = toks[1:]
-    while len(toks) > 1 and toks[0].lower().rstrip('.') in _PREFIX_TOKENS:
-        toks = toks[1:]
-    # 2) 世代标记(尾 token): B/C/II/III/Atletico/Fortuna/Deportivo → ii/iii
-    if len(toks) > 1 and toks[-1].lower().rstrip('.') in _GEN_SUFFIX:
-        toks[-1] = _GEN_SUFFIX[toks[-1].lower().rstrip('.')]
-    # 3) 后缀: 年份(1893/1900/04) + 州码(RJ/BA/SP 2字母) + 联赛词/缩写
-    while len(toks) > 1 and re.fullmatch(r'\d{2,4}', toks[-1]):
-        toks = toks[:-1]
-    while len(toks) > 1 and re.fullmatch(r'[A-Z]{2}', toks[-1]):
-        toks = toks[:-1]
-    while len(toks) > 1 and toks[-1].lower().rstrip('.') in _SUFFIX_TOKENS:
-        toks = toks[:-1]
-    n = re.sub(r'[^a-z0-9]', '', ' '.join(toks).lower())
-    # 兜底: 连写后仍带 club/footballclub 后缀
-    for suf in ("footballclub", "club"):
+    # 2026-11-07 俱乐部前缀归一: KK(欧洲篮球)/BC(篮球)/SC/CD/CA/AC(南美足球篮球) 等前缀,
+    # 否则 "SC Corinthians" 配不上 Pin 的 "Corinthians"(篮球匹配率 80% 失败的根因)。仅剥独立 token。
+    # 2026-11-30 回滚: 之前扩成全量前缀/年份/世代/州码 token 版太激进, 致早盘 BB→Pin 错配
+    # (主/大/小全方向假公平价假+EV), 实盘主从+9.4%转-10.9%。回到保守版(仅剥少量前后缀)。
+    name = re.sub(r'^(KK|BC|SC|CD|CA|AC|AD|UD|RC|FC|HC|BK)\s+', '', name, flags=re.I)
+    n = re.sub(r'[^a-z0-9]', '', name.lower())
+    # 俱乐部后缀归一(与 pinnacle_live._norm_team 同口径, 2026-09-29 补): FC/SC/CF 等去后缀
+    # 2026-10-17 修: 之前 cfc/afc 在 fc 前, "Sanga FC"(sangafc) 被 afc 误剥成 "sang"(少个 a, 配不上 Pin 的 sanga)。
+    # 去掉 cfc/afc(与 fc 冲突且作后缀罕见), fc 正常剥。代价: "Sunderland AFC" 会剥成 sunderlanda, 但影响小。
+    for suf in ("footballclub", "club", "fc", "sc", "cf", "cd", "ac"):
         if n.endswith(suf) and len(n) > len(suf) + 3:
             n = n[:-len(suf)]
+            break
     n = n.replace("saint", "st")
     return _COUNTRY_ALIAS.get(n, n)
 
