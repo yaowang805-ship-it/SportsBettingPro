@@ -553,16 +553,13 @@ def _parse_line(li):
 
 
 def _norm_team(name):
-    """队名归一化(模糊匹配用): 小写 + 去非字母数字 + 去俱乐部前后缀 + Saint→St。"""
-    import re
-    # 2026-11-07 前缀归一(对齐 odds_api_io._norm_team): KK/BC/SC/CD 等, 否则篮球匹配率低
-    name = re.sub(r'^(KK|BC|SC|CD|CA|AC|AD|UD|RC|FC|HC|BK)\s+', '', (name or '').strip(), flags=re.I)
-    n = "".join(c for c in name.lower() if c.isalnum())
-    for suf in ("footballclub", "club", "cfc", "afc", "fc", "sc", "cf", "cd", "ac"):
-        if n.endswith(suf) and len(n) > len(suf) + 3:
-            n = n[:-len(suf)]
-            break
-    return n.replace("saint", "st")
+    """队名归一化(模糊匹配用): 委托 odds_api_io._norm_team(单一事实来源, 2026-11-29 对齐)。
+
+    之前这里是独立旧版(只剥 KK/BC/SC 等少量前后缀), 与 odds_api_io._norm_team 不同步 →
+    滚球 BB→Pin 匹配(match_live_bb_pin)配不上带前后缀/年份/世代的队名 → no_pin(CLV 采集率仅 24%)。
+    """
+    from src.scrapers.odds_api_io import _norm_team as _oa_norm
+    return _oa_norm(name)
 
 
 def _match_score(h1, a1, h2, a2):
@@ -982,7 +979,7 @@ def match_live_bb_pin(platform="BB"):
     pin_by_name = {}
     pin_list = []
     for mid, v in pin.items():
-        pin_by_name[(_norm(v["home"]), _norm(v["away"]))] = (mid, v)
+        pin_by_name[(_norm_team(v["home"]), _norm_team(v["away"]))] = (mid, v)
         pin_list.append((mid, v))
 
     def _build(bmid, b, pin_mid, pv):
@@ -1005,7 +1002,7 @@ def match_live_bb_pin(platform="BB"):
 
     result = {}
     for bmid, b in bb.items():
-        key = (_norm(b["home_en"]), _norm(b["away_en"]))
+        key = (_norm_team(b["home_en"]), _norm_team(b["away_en"]))
         hit = pin_by_name.get(key)
         if hit:
             result[bmid] = _build(bmid, b, *hit)
