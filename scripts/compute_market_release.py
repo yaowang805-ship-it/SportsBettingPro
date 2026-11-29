@@ -1546,7 +1546,15 @@ def main():
     # 实盘释放通道(主开关/方向/时间窗/联赛)废弃, 全设空; 实盘 ROI 仅保留「满7天提额」。
     market_released = []
     direction_released = []
-    direction_blocked = []
+    # 🔴 2026-11-29 方向级拦截(根治方向性bias): 客/平方向实盘系统性出血(滚球15天 客-15.6%/平-27.4%,
+    # 而主+9.4%/小+10.8%)。根因=BB诱导盘+去水方向性高估20-33pp, 非格子级噪声 → 整方向撤。
+    _DIR_SPORTS = ("football", "basketball", "tennis", "baseball",
+                   "ice_hockey", "american_football", "volleyball")
+    direction_blocked = (
+        [[s, "1x2", d] for s in _DIR_SPORTS for d in ("客", "平")]
+        + [[s, "hc", "客"] for s in _DIR_SPORTS]
+        + [["football", "ht", d] for d in ("客", "平")]
+    )
     direction_min_ev = []
     direction_window_blocked = []
     direction_window_released = []

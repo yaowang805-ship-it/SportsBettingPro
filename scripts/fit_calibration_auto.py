@@ -102,6 +102,12 @@ def main():
             imp, cal = t['p_implied'], t['p_cal']
             arrow = '↑抬' if cal > imp + 0.005 else ('↓压' if cal < imp - 0.005 else '=')
             print(f'  隐含 {imp*100:4.0f}% → 校准 {cal*100:5.1f}% ({arrow} {(cal-imp)*100:+.1f}pp)')
+        # 🔴 方向护栏(2026-11-29): Power 去水系统性高估赢率, 校准只能压概率(↓压)不能抬(↑抬)。
+        # 抬=选择bias/小样本噪声(03:20 hc 表中间段抬升致公平价跌破原价)。超半数桶抬升 → 拒绝拟合。
+        _n_raise = sum(1 for t in table if t['p_cal'] > t['p_implied'] + 0.005)
+        if _n_raise >= max(2, len(table) // 2):
+            print(f"[{sm}] ⚠️ {_n_raise}/{len(table)} 桶抬升概率(方向错=选择bias/噪声), 拒绝拟合, 退回 Power 去水")
+            continue
         new_tables[sm] = {'table': table}
 
     merged = dict(old)

@@ -1606,6 +1606,12 @@ class SecondLevelMonitor:
             _dr = "主"
         else:
             _dr = "其他"
+        # 🔴 2026-11-29 方向级拦截(根治方向性 bias): 客/平方向滚球实盘系统性出血(15天 客-15.6%/平-27.4%,
+        # 而主+9.4%/小+10.8%)。根因=BB诱导盘+去水方向性高估(客/平被高估20-33pp), 非格子级噪声 → 整方向撤。
+        if _dr in ("客", "平"):
+            print(f"  🚫 方向级拦截({_dr}出血) {sig['match']['home']} vs {sig['match']['away']} {_desig}", flush=True)
+            self._record_reject(sig, "direction_blocked")
+            return
         # 2026-11-09 两端排除(对齐早盘): 隐含胜率 20-75% 放开, <20%(冷门 favorite-longshot bias)和>75%(超热门)排除。
         _imp_live = 1.0 / (sig.get("fair") or sig.get("bb_odds")) if (sig.get("fair") or sig.get("bb_odds")) else 0
         if _imp_live < 0.20 or _imp_live > 0.75:
