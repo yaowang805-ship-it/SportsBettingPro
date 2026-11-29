@@ -96,9 +96,13 @@ def calibrate_fair(fair, market="live", sub_market=None, raw=None):
             p_cal = y0 + (y1 - y0) * (p_imp - x0) / (x1 - x0)
         p_cal = max(p_cal, 0.01)  # 防 fair_cal 爆炸(热门档校准后 p 可很低)
         fair_cal = 1.0 / p_cal
-        # 2026-11-13 护栏: 去水只剥 margin, fair 应 >= raw; 校准方向错会跌破, 强制 clamp 回 raw。
-        if raw is not None and float(raw) > 1.0:
-            fair_cal = max(fair_cal, float(raw))
+        # 🔴 原则护栏(2026-11-29): 校准后公平价必须 > 原价。去水只剥 margin, 校准不可能让公平价
+        # 反而比原价差。校准表方向错(抬概率)会致 fair_cal <= raw —— 旧逻辑 clamp 回 raw 把去水信息
+        # 也丢了(=公平价=原价, 无校准)。改为: 跌破时退回未校准的 Power 去水价 fair(恒 > raw), 计数告警。
+        if raw is not None and float(raw) > 1.0 and fair_cal <= float(raw):
+            from src.scrapers.stats import count as _count
+            _count("fair_cal_below_raw")
+            return fair
         return fair_cal
     except Exception:
         return fair
