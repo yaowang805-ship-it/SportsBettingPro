@@ -32593,7 +32593,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": 3.97
  },
  {
   "ts": 1795950437.0256588,
@@ -32623,8 +32624,41 @@
   "sim_reject_reason": "ev_below_entry",
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 44.21,
+  "clv": -2.06
+ },
+ {
+  "ts": 1795950472.848199,
+  "match_id": 5990230,
+  "market_id": 148349943,
+  "option_type": 1,
+  "sport": 3,
+  "home": "蒙古",
+  "away": "马来西亚",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   10,
+   11
+  ],
+  "bb_odds": 1.08,
+  "fair": 1.0458,
+  "ev": 3.27,
+  "spread": null,
+  "bb_ts": 1795950470.2331939,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 8.38
  }
 ]
