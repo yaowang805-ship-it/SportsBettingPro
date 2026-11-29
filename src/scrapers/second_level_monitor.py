@@ -351,6 +351,30 @@ def _load_full_release_live():
         return set()
 
 
+_full_release_blocked_cache = None
+_full_release_blocked_mtime = 0.0
+
+
+def _load_full_release_blocked():
+    """读 full_release_blocked(全量放开格的实盘负ROI熔断清单), 带 mtime 缓存。
+    返回 set of "sport|sm|dr|interval|scope"。2026-11-29 加: 滚球(live scope)也查这个,
+    之前 full_release_live 全量放开绕过所有拦截 → 滚球出血格永远拦不住。"""
+    global _full_release_blocked_cache, _full_release_blocked_mtime
+    if not MARKET_RELEASE_FILE.exists():
+        return set()
+    try:
+        m = MARKET_RELEASE_FILE.stat().st_mtime
+        if _full_release_blocked_cache is None or m != _full_release_blocked_mtime:
+            _raw = (json.loads(MARKET_RELEASE_FILE.read_text()) or {}).get("full_release_blocked", []) or []
+            _full_release_blocked_cache = {"|".join(map(str, x)) for x in _raw}
+            _full_release_blocked_mtime = m
+        return _full_release_blocked_cache
+    except Exception:
+        return set()
+    except Exception:
+        return set()
+
+
 # (已删除重复的 4 档 _odds_interval——它覆盖了上面的 5 档版本, 导致 1.0-1.5/1.5-2.0 拦截失效)
 
 
@@ -2938,7 +2962,7 @@ class SecondLevelMonitor:
                     sub_market = o.get('_market') or _GROUP_TO_SUB.get(group, group)
                     if not _is_market_released(sport, sub_market, _league,
                                                o.get('designation', ''), _epoch,
-                                               o.get('fair_price') or o.get('bb_odds'), scope='live', source='drop'):
+                                               o.get('fair_price') or o.get('bb_odds'), source='drop'):
                         continue
                     if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch):
                         continue

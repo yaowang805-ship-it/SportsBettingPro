@@ -683,10 +683,7 @@ def _is_market_released(sport: str, sub_market: str, league: str = "", designati
         return True
     # 2026-11-07 全量放开: 早盘三运动三主力盘口直接放行(绕过 observe_blocked/数据驱动拦截),
     # 只留 EV 门槛 + REAL_ROI_GATE 兜底撤假正。
-    # 2026-11-29 修: 滚球(scope=live/drop)用 full_release_live, 早盘用 full_release_early ——
-    # 之前 drop 路径误用 full_release_early, 导致"已撤回滚球"的冰球/篮球hc/篮球1x2/棒球hc 仍被全量放开。
-    _full_list = "full_release_live" if scope == "live" else "full_release_early"
-    if f"{sport}|{sub_market}" in rl.get(_full_list, []):
+    if scope == "early" and f"{sport}|{sub_market}" in rl.get("full_release_early", []):
         # 2026-11-09 修: 全量放开仍过实盘负ROI熔断(full_release_blocked), 只绕过 CLV 释放判据。
         dr = _release_direction(designation, sub_market)
         _iv = _odds_interval(odds, sport)
