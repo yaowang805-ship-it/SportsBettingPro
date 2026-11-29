@@ -69,6 +69,7 @@ def main():
         if r.get('y') not in ('0', '1'):
             continue
         sm = r.get('sub_market')
+        side = r.get('side', '')
         try:
             p = float(r.get('p_power'))
             y = float(r.get('y'))
@@ -76,7 +77,8 @@ def main():
             continue
         if p <= 0 or p >= 1:
             continue
-        by_sm[sm].append((p, y))
+        # 2026-11-29 方向级校准: 按 (盘口|方向) 分桶, 修正方向性去水bias(客/平高估)。side=home/away/draw/over/under。
+        by_sm[f"{sm}|{side}"].append((p, y))
 
     # 读旧表(未达标盘口保留)
     old = {}
