@@ -1007,7 +1007,7 @@ def match_live_bb_pin(platform="BB"):
 
     result = {}
     for bmid, b in bb.items():
-        key = (_norm_team(b["home_en"]), _norm_team(b["away_en"]))
+        key = (_norm(b["home_en"]), _norm(b["away_en"]))
         hit = pin_by_name.get(key)
         if hit:
             result[bmid] = _build(bmid, b, *hit)

@@ -14242,16 +14242,20 @@
   "spread": null,
   "bb_ts": 1795985251.56718,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 23.8,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   2,
+   0
+  ]
  },
  {
   "ts": 1795985261.062929,
@@ -14274,9 +14278,9 @@
   "spread": null,
   "bb_ts": 1795985260.488323,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 44.5,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -14284,7 +14288,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -2.83
+  "clv": -2.83,
+  "final_score": [
+   105,
+   105
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1795985292.388872,
@@ -18867,5 +18876,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -34.18
+ },
+ {
+  "ts": 1795992465.0882711,
+  "match_id": 5991144,
+  "market_id": 148885629,
+  "option_type": 4,
+  "sport": 1,
+  "home": "阿巴索洛",
+  "away": "阿瓜塔罗斯",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 5.0,
+  "bsc": [
+   1,
+   2
+  ],
+  "bb_odds": 1.77,
+  "fair": 1.6708,
+  "ev": 5.94,
+  "spread": null,
+  "bb_ts": 1795992464.055616,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
