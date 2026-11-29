@@ -1835,18 +1835,21 @@ def main():
 
     # 2026-11-09 修 full_release 无 REAL_ROI_GATE 兜底(agent2 S1): 全量放开格也过实盘负 ROI 熔断,
     # 实盘 n>=REAL_ROI_GATE_N_MIN 且 ROI<0 的方向×区间加进 full_release_blocked, 投注端 full_release 命中先查。
+    # 2026-11-29 修: 早盘查 FULL_RELEASE_EARLY, 滚球查 FULL_RELEASE_LIVE —— 之前只处理 SCOPE_EARLY,
+    # 滚球实盘负格永远不会被自动熔断(滚球出血根因)。
     full_release_blocked = []
     for (_sp, _sm, _dr, _iv, _scope), _real in real_roi_cell.items():
-        if _scope != SCOPE_EARLY:
-            continue
-        if f"{_sp}|{_sm}" not in FULL_RELEASE_EARLY:
+        _fr = FULL_RELEASE_LIVE if _scope == SCOPE_LIVE else FULL_RELEASE_EARLY
+        if f"{_sp}|{_sm}" not in _fr:
             continue
         if _real.get("n", 0) >= REAL_ROI_GATE_N_MIN and _real.get("roi", 0) < 0:
-            full_release_blocked.append([_sp, _sm, _dr, _iv, SCOPE_EARLY])
+            full_release_blocked.append([_sp, _sm, _dr, _iv, _scope])
     # 2026-11-16 合并手动拦截的观察库负ROI格子(用户要求, 格子级精准封杀)
     for _sp, _sm, _dr, _iv in MANUAL_FULL_RELEASE_BLOCK:
         if f"{_sp}|{_sm}" in FULL_RELEASE_EARLY and [_sp, _sm, _dr, _iv, SCOPE_EARLY] not in full_release_blocked:
             full_release_blocked.append([_sp, _sm, _dr, _iv, SCOPE_EARLY])
+        if f"{_sp}|{_sm}" in FULL_RELEASE_LIVE and [_sp, _sm, _dr, _iv, SCOPE_LIVE] not in full_release_blocked:
+            full_release_blocked.append([_sp, _sm, _dr, _iv, SCOPE_LIVE])
     if full_release_blocked:
         print(f"[full-release] 实盘负ROI熔断撤回 {len(full_release_blocked)} 格: {full_release_blocked}", flush=True)
 

@@ -1625,6 +1625,13 @@ class SecondLevelMonitor:
             _iv = _odds_interval(sig.get("fair") or sig.get("bb_odds"), _sp_en)
             # 2026-11-10 滚球与早盘一致: full_release_live 全量放开(绕过 observe_blocked, cap=MAX_STAKE)
             if f"{_sp_en}|{_sm}" in _load_full_release_live():
+                # 2026-11-29 修: full_release_live 也过 live-scope 熔断(full_release_blocked),
+                # 之前全量放开绕过所有拦截 → 滚球出血格(如 baseball|1x2|客|<55% -44%)永远拦不住。
+                _frb = _load_full_release_blocked()
+                if f"{_base}|{_iv}|live" in _frb or f"{_base}|*|live" in _frb:
+                    print(f"  🚫 全量放开格实盘负ROI已熔断, 跳过 {sig['match']['home']} vs {sig['match']['away']} {sig['desig']}", flush=True)
+                    self._record_reject(sig, "exclude_list")
+                    return
                 _cap = MAX_STAKE  # 全量放开, cap 用滚球单注上限(80)
                 _cap_key = None
             else:
