@@ -1,5 +1,5 @@
 {
-  "balance": 12632.53,
+  "balance": 12582.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1173,6 +1173,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796029200.0,
       "created_at": "2026-11-30T03:27:44.543777+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_萨拉伊利耶夫_(法国)_珍妮林_(法国)_主胜",
+      "sport": "tennis",
+      "league": "WTA - 昂热公开赛",
+      "home_team": "萨拉.伊利耶夫 (法国)",
+      "away_team": "珍妮.林 (法国)",
+      "home_cn": "萨拉.伊利耶夫 (法国)",
+      "away_cn": "珍妮.林 (法国)",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.35,
+      "stake": 50,
+      "model_prob": 0.4385,
+      "ev_pct": 3.06,
+      "pin_odds": 2.15,
+      "fair_price": 2.2803,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796034600.0,
+      "created_at": "2026-11-30T04:42:19.693047+00:00",
       "track_only": false
     }
   ],
@@ -17279,8 +17302,8 @@
   ],
   "daily_budget": {
     "date": "2026-11-30",
-    "used": 90.0,
-    "bets": 2
+    "used": 140.0,
+    "bets": 3
   },
   "updated": null
 }
