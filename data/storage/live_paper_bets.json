@@ -28368,5 +28368,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -4.42
+ },
+ {
+  "ts": 1796021385.125173,
+  "match_id": 5983314,
+  "market_id": 148930795,
+  "option_type": 4,
+  "sport": 1,
+  "home": "加尔瓦尔钻石",
+  "away": "北方联FC",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 3.0,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.07,
+  "fair": 1.9911,
+  "ev": 3.96,
+  "spread": null,
+  "bb_ts": 1796021384.728592,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
