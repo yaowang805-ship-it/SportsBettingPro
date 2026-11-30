@@ -3265,7 +3265,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-29T21:47:48Z,football,Australia A-League,Sydney FC,Melbourne Victory FC,,,和局,1x2,3.78,0,3.6653,3.13,0,2,1796536800,ALL,pinnacle,,,ws_scan,,,5276700,,
 2026-11-29T21:48:02Z,football,Greece Super League,OFI Crete,Iraklis 1908 FC,,,主胜,1x2,2.07,0,1.9955,3.73,0,2,1796572800,ALL,pinnacle,,,ws_scan,,,5285256,,
 2026-11-29T21:48:14Z,football,Brazil Serie A,SE Palmeiras SP,Coritiba FC PR,,,和局,1x2,3.78,0,3.6484,3.61,0,2,1796257800,ALL,pinnacle,,,ws_scan,,,5961270,,
-2026-11-29T21:48:14Z,football,Germany 2. Bundesliga,Hannover 96,Hertha BSC,,,和局,1x2,4.11,0,4.0132,2.41,0,1,1796499000,ALL,pinnacle,,,ws_scan,,,5203124,,
+2026-11-29T21:48:14Z,football,Germany 2. Bundesliga,Hannover 96,Hertha BSC,,,和局,1x2,4.11,0,4.0132,2.41,0,1,1796499000,ALL,pinnacle,,,ws_scan,,,5203124,1,odds_changed
 2026-11-29T21:48:20Z,football,Kuwait Premier League,Kazma SC,Al Fahaheel FC,,,让球客胜,hc,2.01,0,1.8167,10.64,0,2,1796056500,ALL,pinnacle,,,ws_scan,,+0.5,5995038,,
 2026-11-29T21:48:34Z,football,Spain Copa del Rey,Club Portugalete,RC Deportivo La Coruna,,,主胜,1x2,8.35,0,7.7197,8.16,0,3,1796234400,ALL,pinnacle,,,ws_scan,,,5971343,,
 2026-11-29T21:48:40Z,football,UEFA Champions League,AEK Athens,Galatasaray SK,,,和局,1x2,3.95,0,3.8396,2.88,0,2,1796760000,ALL,pinnacle,,,ws_scan,,,5526398,,
@@ -3559,7 +3559,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-30T13:24:11Z,football,Georgia Erovnuli Liga 2,Sioni Bolnisi,FC Merani Martvili,,,客胜,1x2,3.34,0,3.08,8.44,0,3,1796050800,ALL,pinnacle,,,pin_drop,,,6091991,,
 2026-11-30T13:24:11Z,tennis,WTA - Angers Open,Manon Leonard (FRA),Teodora Kostovic (SRB),,,主胜,1x2,2.7,0,2.53,6.72,0,2,1796064000,BB,pinnacle,,,pin_drop,,,5992619,1,odds_changed
 2026-11-30T13:24:29Z,football,Northern Ireland Premiership,Cliftonville FC,Bangor FC,,,小球,ou,1.93,0,1.8541,4.09,0,2,1796482800,ALL,pinnacle,,,ws_scan,,3.0,6122105,,
-2026-11-30T13:24:39Z,football,Slovenia PrvaLiga,Olimpija Ljubljana,FC Koper,,,小球,ou,1.95,0,1.9047,2.38,0,2,1796479200,ALL,pinnacle,,,ws_scan,,2.5,5996141,,
+2026-11-30T13:24:39Z,football,Slovenia PrvaLiga,Olimpija Ljubljana,FC Koper,,,小球,ou,1.95,0,1.9047,2.38,0,2,1796479200,ALL,pinnacle,,,ws_scan,,2.5,5996141,1,odds_changed
 2026-11-30T13:27:54Z,ice_hockey,Vysshaya Hokkeinaya Liga,HC Yugra,HC Bars Kazan,,,小分,ou,1.79,0,1.7278,3.6,0,3,1796047200,BB,pinnacle,,,ws_scan,,4.5,5961132,,
 2026-11-30T13:31:01Z,tennis,ATP Challenger - Hersonissos 5 Open,Oleksii Krutykh (UKR),Federico Arnaboldi (ITA),,,客胜,1x2,4.21,0,3.8166,10.31,0,3,1796049000,BB,pinnacle,,,ws_scan,,,5992589,,
 2026-11-30T13:31:01Z,tennis,World Tennis - W50 Heraklion Women Singles,Gina Marie Dittmann (GER),Marta Lombardini (ITA),,,主胜,1x2,4.26,0,3.9743,7.19,0,3,1796045580,BB,pinnacle,,,ws_scan,,,5996533,1,odds_changed
@@ -3571,3 +3571,11 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-30T13:50:42Z,tennis,ATP Challenger - Hersonissos 5 Open,Juan Cruz Martin Manzano (ITA),Mees Rottgering (NED),,,主胜,1x2,3.75,0,3.4474,8.78,0,3,1796053200,BB,pinnacle,,,ws_scan,,,5992585,,
 2026-11-30T13:51:26Z,tennis,ATP Challenger - Hersonissos 5 Open,Leo Raquillet (FRA),Bruno Pujol Navarro (ESP),,,让盘主胜,hc,1.56,0,1.5159,2.91,0,3,1796049600,BB,pinnacle,,,ws_scan,,-1.5,5995701,,
 2026-11-30T13:53:55Z,football,Chile Primera Division,Deportes La Serena,Audax Italiano,,,让球客胜,hc,1.8,0,1.7633,2.08,0,2,1796590800,ALL,pinnacle,,,ws_scan,,+1,5997391,,
+2026-11-30T13:54:27Z,football,Qatar Stars League 2,Al Rayyan II,Al Bidda SC,,,让球主胜,hc,1.81,0,1.7353,4.3,0,3,1796048100,BB,pinnacle,,,pin_drop,,+1,5998081,,
+2026-11-30T13:54:27Z,football,Argentina Cup,Boca Juniors,CA Platense,,,和局,1x2,3.79,0,3.47,9.22,0,3,1796252400,ALL,pinnacle,,,pin_drop,,,5922972,,
+2026-11-30T13:56:10Z,tennis,ATP Challenger - Trnava Open,Duncan Chan (CAN),Andrej Martin (SVK),,,客胜,1x2,3.08,0,2.9894,3.03,0,3,1796051100,BB,pinnacle,,,ws_scan,,,5991842,,
+2026-11-30T13:56:49Z,football,England Isthmian League Division One,Redbridge FC,Canvey Island,,,客胜,1x2,3.88,0,3.7854,2.5,0,3,1796067900,ALL,pinnacle,,,ws_scan,,,5995133,,
+2026-11-30T13:58:48Z,football,Italy Serie B,Hellas Verona,Palermo FC,,,主胜,1x2,2.48,0,2.3644,4.89,0,3,1796573700,ALL,pinnacle,,,ws_scan,,,5961998,,
+2026-11-30T13:59:08Z,football,Spain LaLiga 2,CD Castellon,UD Almeria,,,小球,ou,1.94,0,1.8864,2.84,0,3,1796570100,ALL,pinnacle,,,ws_scan,,3.0,5192949,,
+2026-11-30T14:00:19Z,football,Poland Cup,Gornik Leczna,Wisla Plock,,,主胜,1x2,3.56,0,3.3965,4.81,0,3,1796295600,BB,pinnacle,,,ws_scan,,,5932984,,
+2026-11-30T14:15:52Z,volleyball,Denmark Volley Ligaen,Odense Volleyball,ASV Arhus,,,主胜,1x2,2.13,2.02,2.0539,3.7,50,3,1796063400.0,BB/FB,,,,push,,,,,

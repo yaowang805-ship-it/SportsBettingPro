@@ -1,5 +1,5 @@
 {
-  "balance": 13312.53,
+  "balance": 13262.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -897,6 +897,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796050800.0,
       "created_at": "2026-11-30T09:01:47.517620+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_欧登塞_奥胡斯_主胜",
+      "sport": "volleyball",
+      "league": "丹麦排球精英联赛",
+      "home_team": "欧登塞",
+      "away_team": "奥胡斯",
+      "home_cn": "欧登塞",
+      "away_cn": "奥胡斯",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.13,
+      "stake": 50,
+      "model_prob": 0.4869,
+      "ev_pct": 3.7,
+      "pin_odds": 2.02,
+      "fair_price": 2.0539,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796063400.0,
+      "created_at": "2026-11-30T14:15:51.724408+00:00",
       "track_only": false
     }
   ],
@@ -17288,8 +17311,8 @@
   ],
   "daily_budget": {
     "date": "2026-11-30",
-    "used": 340.0,
-    "bets": 9
+    "used": 390.0,
+    "bets": 10
   },
   "updated": null
 }
