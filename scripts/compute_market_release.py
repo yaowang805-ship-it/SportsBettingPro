@@ -274,6 +274,9 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("football", "1x2", "主", "30-40%"),      # -67.7% n9
     ("football", "1x2", "主", "40-50%"),      # -10.8% n11
     ("baseball", "ou", "大", "58-61%"),       # -27.6% n8
+    # 2026-11-30 早盘7天格子级出血(主方向按格子撤, 唯一盈利格是 football|hc|主|50-55% +19.5%):
+    ("tennis", "hc", "主", "60-80%"),         # -40.6% n5
+    ("basketball", "hc", "主", "45-55%"),     # -14.2% n8
 }
 
 # 2026-11-28 试探格: 纸面ROI+CLV 双正但实盘ROI负(样本可能陈旧), 绕过 REAL_ROI_GATE 挂 cap 试探攒新样本。
@@ -1553,6 +1556,7 @@ def main():
     direction_blocked = (
         [[s, "1x2", d] for s in _DIR_SPORTS for d in ("客", "平")]
         + [[s, "hc", "客"] for s in _DIR_SPORTS]
+        + [[s, "ou", "大"] for s in _DIR_SPORTS]   # 2026-11-30 大球方向也撤(早盘ou大跨运动全亏)
         + [["football", "ht", d] for d in ("客", "平")]
     )
     direction_min_ev = []
