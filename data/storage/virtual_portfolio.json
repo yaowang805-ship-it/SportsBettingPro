@@ -1,5 +1,5 @@
 {
-  "balance": 12972.53,
+  "balance": 12942.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1058,6 +1058,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796058000.0,
       "created_at": "2026-11-30T07:11:05.160966+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_山姆特迪雅_科克禾迪_1913_让球主胜(-05)",
+      "sport": "football",
+      "league": "格鲁吉亚乙级联赛",
+      "home_team": "山姆特迪雅",
+      "away_team": "科克禾迪 1913",
+      "home_cn": "山姆特迪雅",
+      "away_cn": "科克禾迪 1913",
+      "market": "handicap",
+      "market_type": "让球主胜(-0.5)",
+      "sub_market": "hc",
+      "line": "-0.5",
+      "odds": 1.96,
+      "stake": 30,
+      "model_prob": 0.529,
+      "ev_pct": 3.68,
+      "pin_odds": 1.7752,
+      "fair_price": 1.8904,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796047200.0,
+      "created_at": "2026-11-30T08:13:34.933844+00:00",
       "track_only": false
     }
   ],
@@ -17314,8 +17337,8 @@
   ],
   "daily_budget": {
     "date": "2026-11-30",
-    "used": 260.0,
-    "bets": 7
+    "used": 290.0,
+    "bets": 8
   },
   "updated": null
 }
