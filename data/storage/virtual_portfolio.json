@@ -1,5 +1,5 @@
 {
-  "balance": 13642.53,
+  "balance": 13542.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -690,6 +690,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796205600.0,
       "created_at": "2026-12-01T22:44:57.054756+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_雅罗斯拉夫尔火车头_莫斯科迪纳摩_小分(50)",
+      "sport": "ice_hockey",
+      "league": "KHL冰球联赛",
+      "home_team": "雅罗斯拉夫尔火车头",
+      "away_team": "莫斯科迪纳摩",
+      "home_cn": "雅罗斯拉夫尔火车头",
+      "away_cn": "莫斯科迪纳摩",
+      "market": "over_under",
+      "market_type": "小分(5.0)",
+      "sub_market": "ou",
+      "line": "5.0",
+      "odds": 1.81,
+      "stake": 50,
+      "model_prob": 0.5743,
+      "ev_pct": 3.95,
+      "pin_odds": 1.6623,
+      "fair_price": 1.7413,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796227200.0,
+      "created_at": "2026-12-01T22:57:04.728418+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_明斯克迪纳摩_海参崴海军上将_小分(55)",
+      "sport": "ice_hockey",
+      "league": "KHL冰球联赛",
+      "home_team": "明斯克迪纳摩",
+      "away_team": "海参崴海军上将",
+      "home_cn": "明斯克迪纳摩",
+      "away_cn": "海参崴海军上将",
+      "market": "over_under",
+      "market_type": "小分(5.5)",
+      "sub_market": "ou",
+      "line": "5.5",
+      "odds": 1.76,
+      "stake": 50,
+      "model_prob": 0.5994,
+      "ev_pct": 5.49,
+      "pin_odds": 1.6135,
+      "fair_price": 1.6684,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796227800.0,
+      "created_at": "2026-12-01T22:57:04.728479+00:00",
       "track_only": false
     }
   ],
@@ -17321,8 +17367,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-02",
-    "used": 50.0,
-    "bets": 1
+    "used": 150.0,
+    "bets": 3
   },
   "updated": null
 }

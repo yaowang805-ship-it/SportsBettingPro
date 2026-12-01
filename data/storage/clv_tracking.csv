@@ -1871,7 +1871,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-21T19:50:04Z,football,Mexico Liga TDP,PDLA FC,Club Licantropos,,,让球客胜,hc,1.95,0,1.865,4.56,0,3,1795294800,BB,pinnacle,,,ws_scan,,+0.5,5950095,,
 2026-11-21T19:50:32Z,football,England FA Cup,Wimborne Town,Bradford City,,,主胜,1x2,12.6,0,12.1951,3.32,0,3,1796412600,ALL,pinnacle,,,ws_scan,,,5905300,1,odds_changed
 2026-11-21T19:50:56Z,football,England League Two,Shrewsbury Town,Cheltenham Town,,,让球主胜,hc,2.03,0,1.904,6.62,0,2,1795878000,BB,pinnacle,,,ws_scan,,-0.5,5953795,,
-2026-11-21T19:50:56Z,football,England FA Cup,Dover Athletic FC,Leicester City FC,,,主胜,1x2,13.4,0,12.1951,9.88,0,3,1796490900,ALL,pinnacle,,,ws_scan,,,5905285,,
+2026-11-21T19:50:56Z,football,England FA Cup,Dover Athletic FC,Leicester City FC,,,主胜,1x2,13.4,0,12.1951,9.88,0,3,1796490900,ALL,pinnacle,,,ws_scan,,,5905285,1,odds_changed
 2026-11-21T19:59:09Z,football,Taca de Portugal,SC Vianense,Rio Ave FC,,,让球主胜,hc,2.0,0,1.9507,2.53,0,3,1795356000,ALL,pinnacle,,,ws_scan,,+0.5,6009182,,
 2026-11-21T19:59:09Z,football,Taca de Portugal,Gil Vicente FC,SC Olhanense,,,客胜,1x2,42.0,0,40.98,2.49,0,3,1795356000,ALL,pinnacle,,,ws_scan,,,6009181,,
 2026-11-21T19:59:28Z,football,Japan J.League 2,Montedio Yamagata,Jubilo Iwata,,,和局,1x2,6.25,0,5.9224,5.53,0,3,1795600800,ALL,pinnacle,,,ws_scan,,,5917096,,
@@ -3219,8 +3219,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-29T19:44:48Z,football,England FA Cup,Reading FC,Stockport County FC,,,客胜,1x2,2.29,0,2.2311,2.64,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5890211,1,odds_changed
 2026-11-29T19:44:56Z,football,England FA Cup,Rochdale AFC,Newport County,,,客胜,1x2,2.87,0,2.6049,10.18,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904469,,
 2026-11-29T19:44:56Z,football,England FA Cup,York City FC,Carlisle United,,,客胜,1x2,3.14,0,2.8303,10.94,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904530,1,odds_changed
-2026-11-29T19:44:56Z,football,England FA Cup,Exeter City,Stevenage FC,,,客胜,1x2,2.12,0,1.9898,6.55,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904545,,
-2026-11-29T19:44:56Z,football,England FA Cup,Rotherham United,Bristol Rovers,,,客胜,1x2,2.11,0,1.9899,6.04,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904564,,
+2026-11-29T19:44:56Z,football,England FA Cup,Exeter City,Stevenage FC,,,客胜,1x2,2.12,0,1.9898,6.55,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904545,1,odds_changed
+2026-11-29T19:44:56Z,football,England FA Cup,Rotherham United,Bristol Rovers,,,客胜,1x2,2.11,0,1.9899,6.04,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904564,1,odds_changed
 2026-11-29T19:44:56Z,football,England FA Cup,Crewe Alexandra,Plymouth Argyle,,,客胜,1x2,1.93,0,1.8887,2.18,0,3,1796570100,ALL,pinnacle,,,ws_scan,,,5904507,1,odds_changed
 2026-11-29T19:45:08Z,football,Argentina Torneo Federal A,Cipolletti,Sarmiento de La Banda,,,和局,1x2,3.48,0,3.3009,5.43,0,2,1795982400,ALL,pinnacle,,,ws_scan,,,5925859,1,odds_changed
 2026-11-29T19:45:08Z,football,Netherlands Eredivisie,Sparta Rotterdam,NEC Nijmegen,,,客胜,1x2,2.37,0,2.1671,9.36,0,1,1796492700,ALL,pinnacle,,,ws_scan,,,5084400,,
@@ -3644,16 +3644,16 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-30T19:29:06Z,football,England National League,Wealdstone FC,Woking FC,,,和局,1x2,3.64,0,3.2698,11.32,0,3,1796413500,ALL,pinnacle,,,ws_scan,,,5321109,,
 2026-11-30T19:29:06Z,football,England National League,Gateshead FC,Hornchurch FC,,,和局,1x2,3.48,0,3.1386,10.88,0,3,1796473800,BB,pinnacle,,,ws_scan,,,5321105,,
 2026-11-30T19:29:06Z,football,England National League,Worthing FC,Boston United FC,,,和局,1x2,4.0,0,3.869,3.38,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321137,,
-2026-11-30T19:29:06Z,football,England National League,Tamworth FC,Altrincham FC,,,和局,1x2,3.74,0,3.367,11.08,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321118,,
-2026-11-30T19:29:06Z,football,England National League,Southend United,Harrogate Town,,,和局,1x2,3.84,0,3.4905,10.01,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321115,,
-2026-11-30T19:29:06Z,football,England National League,Yeovil Town,Hartlepool United FC,,,和局,1x2,3.6,0,3.3942,6.06,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321123,,
-2026-11-30T19:29:06Z,football,England FA Cup,Grimsby Town,Oldham Athletic,,,和局,1x2,3.69,0,3.4457,7.09,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904563,,
-2026-11-30T19:29:06Z,football,England FA Cup,Port Vale,Leyton Orient,,,和局,1x2,3.74,0,3.4907,7.14,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904602,,
-2026-11-30T19:29:06Z,football,England FA Cup,Wigan Athletic,Barnsley,,,和局,1x2,3.65,0,3.4318,6.36,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5890148,,
-2026-11-30T19:29:06Z,football,England FA Cup,Reading FC,Stockport County FC,,,和局,1x2,3.68,0,3.4288,7.33,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5890211,,
-2026-11-30T19:29:06Z,football,England FA Cup,Colchester United,Mansfield Town,,,和局,1x2,3.59,0,3.219,11.53,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904468,,
-2026-11-30T19:29:10Z,football,England FA Cup,Exeter City,Stevenage FC,,,和局,1x2,3.37,0,3.058,10.2,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904545,,
-2026-11-30T19:29:10Z,football,England FA Cup,Rotherham United,Bristol Rovers,,,和局,1x2,3.45,0,3.1191,10.61,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904564,,
+2026-11-30T19:29:06Z,football,England National League,Tamworth FC,Altrincham FC,,,和局,1x2,3.74,0,3.367,11.08,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321118,1,odds_changed
+2026-11-30T19:29:06Z,football,England National League,Southend United,Harrogate Town,,,和局,1x2,3.84,0,3.4905,10.01,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321115,1,odds_changed
+2026-11-30T19:29:06Z,football,England National League,Yeovil Town,Hartlepool United FC,,,和局,1x2,3.6,0,3.3942,6.06,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5321123,1,odds_changed
+2026-11-30T19:29:06Z,football,England FA Cup,Grimsby Town,Oldham Athletic,,,和局,1x2,3.69,0,3.4457,7.09,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904563,1,odds_changed
+2026-11-30T19:29:06Z,football,England FA Cup,Port Vale,Leyton Orient,,,和局,1x2,3.74,0,3.4907,7.14,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904602,1,odds_changed
+2026-11-30T19:29:06Z,football,England FA Cup,Wigan Athletic,Barnsley,,,和局,1x2,3.65,0,3.4318,6.36,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5890148,1,odds_changed
+2026-11-30T19:29:06Z,football,England FA Cup,Reading FC,Stockport County FC,,,和局,1x2,3.68,0,3.4288,7.33,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5890211,1,odds_changed
+2026-11-30T19:29:06Z,football,England FA Cup,Colchester United,Mansfield Town,,,和局,1x2,3.59,0,3.219,11.53,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904468,1,odds_changed
+2026-11-30T19:29:10Z,football,England FA Cup,Exeter City,Stevenage FC,,,和局,1x2,3.37,0,3.058,10.2,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904545,1,odds_changed
+2026-11-30T19:29:10Z,football,England FA Cup,Rotherham United,Bristol Rovers,,,和局,1x2,3.45,0,3.1191,10.61,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904564,1,odds_changed
 2026-11-30T19:29:12Z,football,Netherlands Eredivisie,Sparta Rotterdam,NEC Nijmegen,,,和局,1x2,4.2,0,3.8161,10.06,0,1,1796492700,ALL,pinnacle,,,ws_scan,,,5084400,,
 2026-11-30T19:29:15Z,football,France Ligue 3,FC Fleury 91,SC Bastia,,,和局,1x2,3.22,0,2.9486,9.2,0,4,1796478300,ALL,pinnacle,,,ws_scan,,,5214826,,
 2026-11-30T19:29:18Z,football,Netherlands KNVB Beker,NAC Breda,Genemuiden,,,客胜,1x2,17.7,0,16.8067,5.31,0,3,1796151600,ALL,pinnacle,,,ws_scan,,,5966581,1,odds_changed
@@ -3722,7 +3722,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-11-30T21:35:09Z,basketball,Argentina La Liga,Provincial de Rosario,Villa Mitre de Bahia Blanca,,,客胜,1x2,2.33,0,2.1684,7.45,0,1,1796085000,ALL,pinnacle,,,ws_scan,,,6125995,,
 2026-11-30T21:49:00Z,football,Portugal Primeira Liga,FC Famalicao,Academico de Viseu FC,,,和局,1x2,3.39,0,3.2,5.94,0,1,1796589000,ALL,pinnacle,,,pin_drop,,,6130862,,
 2026-11-30T21:54:16Z,football,Egypt League Cup,Pyramids FC,Modern Sport FC,,,让球主胜,hc,2.01,0,1.8917,6.25,0,3,1796148000,ALL,pinnacle,,,drop,,-0.5,5966560,,
-2026-11-30T21:55:02Z,football,England FA Cup,Exeter City,Stevenage FC,,,主胜,1x2,2.97,0,2.7022,9.91,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904545,,
+2026-11-30T21:55:02Z,football,England FA Cup,Exeter City,Stevenage FC,,,主胜,1x2,2.97,0,2.7022,9.91,0,3,1796482800,ALL,pinnacle,,,ws_scan,,,5904545,1,odds_changed
 2026-11-30T22:04:30Z,football,Argentina Cup,Boca Juniors,CA Platense,,,让球客胜,hc,1.93,0,1.8236,5.83,0,3,1796252400,ALL,pinnacle,,,pin_drop,,+1,6024898,,
 2026-11-30T22:09:49Z,tennis,World Tennis - W50 Selva Gardena Women Singles,Francesca Gandolfi (ITA),Celia Cervino Ruiz (ESP),,,主胜,1x2,3.9,0,3.6665,6.37,0,3,1796137200,BB,pinnacle,,,ws_scan,,,5996265,,
 2026-11-30T22:17:17Z,tennis,ATP Challenger - Chisinau 2 Open,Daniel De Jonge (NED),Niels Visker (NED),,,主胜,1x2,2.42,0,2.3057,4.96,0,3,1796112000,BB,pinnacle,,,ws_scan,,,5995489,,
@@ -3992,3 +3992,12 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-01T22:44:52Z,football,Spain Copa del Rey,UD Almeria,Granada CF,,,客胜,1x2,3.32,0,3.1805,4.39,0,3,1796238000,ALL,pinnacle,,,ws_scan,,,6099604,,
 2026-12-01T22:44:57Z,football,Indonesia Super League,Bhayangkara FC,Persija Jakarta,,,让球客胜,hc,1.82,0,1.6335,11.42,0,2,1796385600,ALL,pinnacle,,,ws_scan,,-0.5,6114999,,
 2026-12-01T22:44:57Z,basketball,Korea Basketball League Women,Bucheon Keb Hana Bank (w),Busan BNK Sum (w),,,主胜,1x2,2.27,2.03,2.0909,8.57,50,4,1796205600.0,BB,,,,push,,,,,
+2026-12-01T22:45:14Z,ice_hockey,AHL,San Jose Barracuda,Bakersfield Condors,,,大分,ou,1.73,0,1.6888,2.44,0,3,1796180400,BB,pinnacle,,,ws_scan,,5.5,5907300,,
+2026-12-01T22:45:17Z,ice_hockey,NHL,St. Louis Blues,Pittsburgh Penguins,,,大分,ou,1.88,0,1.7558,7.07,0,1,1796259600,BB,pinnacle,,,ws_scan,,6.0,5949369,,
+2026-12-01T22:46:40Z,tennis,World Tennis - W50 Heraklion Women Singles,Antonia Stoyanov (NED),Hibah Shaikh (USA),,,让盘主胜,hc,1.54,0,1.3939,10.48,0,3,1796202000,BB,pinnacle,,,ws_scan,,-1.5,6006913,,
+2026-12-01T22:46:42Z,basketball,Eurocup Women,Sopron Basket (w),SL Benfica (w),,,客胜,1x2,7.1,0,6.9574,2.05,0,4,1796230800,ALL,pinnacle,,,ws_scan,,,5692354,,
+2026-12-01T22:51:23Z,tennis,World Tennis - M15 Madrid Men Singles,Vasco Leote Prata (POR),Vito Dell Elba (ITA),,,让盘主胜,hc,1.43,0,1.3939,2.59,0,3,1796202000,BB,pinnacle,,,ws_scan,,-1.5,6006943,,
+2026-12-01T22:51:23Z,tennis,World Tennis - M15 Madrid Men Singles,Vasco Leote Prata (POR),Vito Dell Elba (ITA),,,大分,ou,1.68,0,1.6323,2.92,0,3,1796202000,BB,pinnacle,,,ws_scan,,8.5,6006943,,
+2026-12-01T22:55:37Z,football,England FA Cup,Dover Athletic FC,Leicester City FC,,,让球客胜,hc,1.84,0,1.6901,8.87,0,3,1796490900,ALL,pinnacle,,,ws_scan,,+0.5,5995669,,
+2026-12-01T22:57:04Z,ice_hockey,Kontinental Hockey League,Lokomotiv Yaroslavl,Dynamo Moscow,,,小分,ou,1.81,1.6623,1.7413,3.95,50,3,1796227200.0,BB/FB,,,,push,,5.0,,,
+2026-12-01T22:57:04Z,ice_hockey,Kontinental Hockey League,Dinamo Minsk,Admiral Vladivostok,,,小分,ou,1.76,1.6135,1.6684,5.49,50,3,1796227800.0,BB/FB,,,,push,,5.5,,,

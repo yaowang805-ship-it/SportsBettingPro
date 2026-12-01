@@ -15344,9 +15344,9 @@
   "spread": null,
   "bb_ts": 1796157935.7210188,
   "stake": 30,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -30.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -15354,7 +15354,13 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 8.38
+  "clv": 8.38,
+  "_not_found": 3,
+  "_unresolvable": true,
+  "final_score": [
+   5,
+   1
+  ]
  },
  {
   "ts": 1796158521.899767,
@@ -15377,9 +15383,9 @@
   "spread": null,
   "bb_ts": 1796158520.711191,
   "stake": 20,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -20.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -15387,7 +15393,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 6.27
+  "clv": 6.27,
+  "final_score": [
+   3,
+   1
+  ]
  },
  {
   "ts": 1796158761.6351,
@@ -16642,5 +16652,38 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 3.6
+ },
+ {
+  "ts": 1796165705.6322172,
+  "match_id": 5834995,
+  "market_id": 145311014,
+  "option_type": 1,
+  "sport": 1,
+  "home": "桑多",
+  "away": "紫罗兰AC",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   1
+  ],
+  "bb_odds": 22,
+  "fair": 20.6432,
+  "ev": 6.57,
+  "spread": null,
+  "bb_ts": 1796165704.788127,
+  "stake": 0,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 6.57
  }
 ]
