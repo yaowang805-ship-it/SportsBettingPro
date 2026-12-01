@@ -3780,7 +3780,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-01T01:13:09Z,american_football,NFL,Tampa Bay Buccaneers,Carolina Panthers,,,让分客胜,hc,2.4,0,2.17,10.6,0,1,1796087700,BB,pinnacle,,,ws_scan,,-1.5,5484147,,
 2026-12-01T01:31:28Z,football,South Africa Nedbank Cup,Midlands Wanderers,Lerumo Lions FC,,,客胜,1x2,2.28,0,2.0643,10.45,0,3,1796131800,BB,pinnacle,,,ws_scan,,,6000470,,
 2026-12-01T02:03:37Z,football,Netherlands KNVB Beker,NAC Breda,Genemuiden,,,小球,ou,2.0,0,1.8889,5.88,0,3,1796151600,ALL,pinnacle,,,ws_scan,,3.0,5966581,1,odds_changed
-2026-12-01T02:06:42Z,basketball,Brazil NBB League,Pato Basquete,EC Pinheiros SP,,,主胜,1x2,3.35,0,3.0309,10.53,0,3,1796250600,ALL,pinnacle,,,ws_scan,,,5729856,,
+2026-12-01T02:06:42Z,basketball,Brazil NBB League,Pato Basquete,EC Pinheiros SP,,,主胜,1x2,3.35,0,3.0309,10.53,0,3,1796250600,ALL,pinnacle,,,ws_scan,,,5729856,1,odds_changed
 2026-12-01T02:07:20Z,tennis,ATP Challenger - Soma Bay 2 Open,Giles Hussey (GBR),Wojciech Marek (POL),,,客胜,1x2,3.35,0,3.1352,6.85,0,3,1796119800,BB,pinnacle,,,ws_scan,,,6001094,1,odds_changed
 2026-12-01T02:09:06Z,basketball,NBA,Miami Heat,Atlanta Hawks,,,让分主胜,hc,1.85,0,1.7202,7.55,0,1,1796171400,BB,pinnacle,,,ws_scan,,-1.5,5458268,1,odds_changed
 2026-12-01T02:10:11Z,football,Indonesia League Cup,Persijap Jepara,Madura United,,,大球,ou,1.94,0,1.8995,2.13,0,3,1796126400,BB,pinnacle,,,ws_scan,,2.5,5966468,1,odds_changed
@@ -4033,3 +4033,19 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-01T23:17:00Z,tennis,ATP Challenger - Hersonissos 5 Open,Benjamin Pietri (FRA),Luca Castagnola (ITA),,,客胜,1x2,3.17,0,3.104,2.13,0,3,1796198400,BB,pinnacle,,,ws_scan,,,6005679,,
 2026-12-01T23:18:23Z,ice_hockey,Kontinental Hockey League,Lokomotiv Yaroslavl,Dynamo Moscow,,,小分,ou,1.81,1.6623,1.7413,3.95,50,3,1796227200.0,BB/FB,,,,push,,5.0,,,
 2026-12-01T23:18:23Z,ice_hockey,Kontinental Hockey League,Dinamo Minsk,Admiral Vladivostok,,,小分,ou,1.76,1.6135,1.6684,5.49,50,3,1796227800.0,BB/FB,,,,push,,5.5,,,
+2026-12-01T23:19:06Z,football,Turkey Cup-Qualification,Silivrispor,Bursaspor,,,客胜,1x2,1.86,0,1.8104,2.74,0,3,1796207400,BB,pinnacle,,,ws_scan,,,5971316,,
+2026-12-01T23:19:54Z,tennis,ATP Challenger - Hersonissos 5 Open,Leo Raquillet (FRA),Yshai Oliel (ISR),,,客胜,1x2,2.95,0,2.8551,3.32,0,3,1796198400,BB,pinnacle,,,ws_scan,,,6005700,1,odds_changed
+2026-12-01T23:21:21Z,tennis,ATP Challenger - Soma Bay 2 Open,Yanaki Milev (BUL),Svyatoslav Gulin (RUS),,,主胜,1x2,3.34,0,3.0625,9.06,0,3,1796202000,BB,pinnacle,,,ws_scan,,,6002076,,
+2026-12-01T23:21:21Z,tennis,ATP Challenger - Soma Bay 2 Open,Yanaki Milev (BUL),Svyatoslav Gulin (RUS),,,让盘客胜,hc,1.77,0,1.6335,8.36,0,3,1796202000,BB,pinnacle,,,ws_scan,,-1.5,6002076,,
+2026-12-01T23:21:54Z,tennis,ATP Challenger - Chisinau 2 Open,Kalin Ivanovski (MKD),Thomas Faurel (FRA),,,主胜,1x2,3.12,0,2.8141,10.87,0,3,1796200200,BB,pinnacle,,,ws_scan,,,6005769,,
+2026-12-01T23:22:24Z,tennis,ATP Challenger - Soma Bay 2 Open,Karim Bennani (MAR),Filip Misolic (AUT),,,小分,ou,1.79,0,1.7478,2.41,0,3,1796206200,BB,pinnacle,,,ws_scan,,22.0,6005805,1,odds_changed
+2026-12-01T23:30:16Z,tennis,ATP Challenger - Trnava Open,Petr Brunclik (CZE),Robin Catry (FRA),,,大分,ou,1.81,0,1.7572,3.01,0,3,1796209800,BB,pinnacle,,,ws_scan,,21.5,6005448,1,odds_changed
+2026-12-01T23:31:26Z,basketball,NBA,Cleveland Cavaliers,Indiana Pacers,,,让分客胜,hc,1.99,0,1.922,3.54,0,1,1796169600,ALL,pinnacle,,,ws_scan,,-1.5,6083311,,
+2026-12-01T23:34:37Z,basketball,Brazil NBB League,Pato Basquete,EC Pinheiros SP,,,大分,ou,1.85,0,1.7433,6.12,0,3,1796250600,ALL,pinnacle,,,ws_scan,,157.5,5729856,1,odds_changed
+2026-12-01T23:36:21Z,basketball,Taiwan Professional Basketball League,New Taipei Kings,Taipei Taishin Mars,,,小分,ou,1.87,0,1.802,3.77,0,3,1796209200,ALL,pinnacle,,,ws_scan,,192.5,5593472,,
+2026-12-01T23:43:01Z,tennis,ATP Challenger - Trnava Open,Petr Brunclik (CZE),Robin Catry (FRA),,,客胜,1x2,2.69,0,2.5515,5.43,0,3,1796209800,BB,pinnacle,,,ws_scan,,,6005448,,
+2026-12-01T23:43:01Z,tennis,ATP Challenger - Soma Bay 2 Open,Karim Bennani (MAR),Filip Misolic (AUT),,,让盘客胜,hc,1.78,0,1.6335,8.97,0,3,1796206200,BB,pinnacle,,,ws_scan,,-1.5,6005805,,
+2026-12-01T23:51:15Z,tennis,World Tennis - W50 Selva Gardena Women Singles,Aneta Laboutkova (CZE),Lucie Petruzelova (CZE),,,客胜,1x2,3.61,0,3.335,8.25,0,3,1796203800,BB,pinnacle,,,ws_scan,,,6005960,,
+2026-12-01T23:53:13Z,tennis,WTA - Angers Open,Katarina Zavatska (UKR),Diana Martynov (FRA),,,客胜,1x2,4.32,0,4.1411,4.32,0,2,1796202000,BB,pinnacle,,,ws_scan,,,5992624,,
+2026-12-01T23:53:21Z,football,Poland Cup,GKS Tychy,Chrobry Glogow,,,主胜,1x2,2.08,1.578,1.9951,4.25,50,3,1796220000.0,FB,,,,push,,,,,
+2026-12-01T23:53:22Z,tennis,World Tennis - M15 Gwalior Men Singles,Adhiraj Thakur (IND),Samarth Sahita (IND),,,大分,ou,1.65,0,1.6061,2.73,0,3,1796182200,BB,pinnacle,,,ws_scan,,8.5,6008628,,
