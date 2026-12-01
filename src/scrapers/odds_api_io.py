@@ -472,6 +472,9 @@ def _norm_team(name):
     # (无国家码), 不剥离则 "Tommy Paul (USA)"→tommypaulusa 永远配不上 Pin 的 tommypaul。
     # 只剥尾部 2-3 大写字母国家码(实测 198/198 网球都带), 不误伤 "(Games)"(5字母) 等 Pin 事件后缀。
     name = re.sub(r'\s*\([A-Z]{2,3}\)\s*$', '', (name or '').strip())
+    # 2026-12-01 排球女/男队性别后缀: BB 侧 "Olympiacos Piraeus (w)"(女队)/(m)(男队), Pin 侧是干净名。
+    # 之前只剥大写国家码(USA), 小写 (w)/(m) 漏剥 → 排球女队 28/63 场匹配失败(校准库排球匹配率仅 11%)。
+    name = re.sub(r'\s*\([wm]\)\s*$', '', name)
     # 2026-11-07 俱乐部前缀归一: KK(欧洲篮球)/BC(篮球)/SC/CD/CA/AC(南美足球篮球) 等前缀,
     # 否则 "SC Corinthians" 配不上 Pin 的 "Corinthians"(篮球匹配率 80% 失败的根因)。仅剥独立 token。
     # 2026-11-30 回滚: 之前扩成全量前缀/年份/世代/州码 token 版太激进, 致早盘 BB→Pin 错配

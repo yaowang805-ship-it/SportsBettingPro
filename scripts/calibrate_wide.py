@@ -34,11 +34,13 @@ SPLIT = 0.7       # 时间外切分比例(前70%估表)
 MIN_TRAIN_N = 100  # 训练集最少方向级样本才估表(低于此提示继续积累)
 
 
-def _load_settled(method):
+def _load_settled(method, sub_market=None):
     rows = []
     with open(WIDE_CSV, newline="") as f:
         for r in csv.DictReader(f):
             if r.get("y") in ("", None):
+                continue
+            if sub_market and r.get("sub_market") != sub_market:
                 continue
             p = r.get(method)
             if p in ("", None):
@@ -107,64 +109,68 @@ def _apply_table(table, p):
     return y0 + (y1 - y0) * (p - x0) / (x1 - x0)
 
 
+def _fit_submarket(method, sub_market):
+    """对单个盘口(1x2/hc/ou)估校准表。通过时间外验证返回 (table, info dict), 否则 (None, info)。"""
+    rows = _load_settled(method, sub_market)
+    if not rows:
+        return None, {"n": 0, "reason": "无已结算样本"}
+    rows.sort(key=lambda r: r["epoch"] or 0)
+    n_train = int(len(rows) * SPLIT)
+    train, test = rows[:n_train], rows[n_train:]
+    info = {"n": len(rows), "n_train": len(train), "n_test": len(test)}
+    if len(train) < MIN_TRAIN_N:
+        info["reason"] = f"训练集 {len(train)} < {MIN_TRAIN_N}"
+        return None, info
+    table = _empirical_table(train)
+    if not table:
+        info["reason"] = "分桶桶数不足"
+        return None, info
+    tp = [r["p"] for r in test]; ty = [r["y"] for r in test]
+    tc_cal = [_apply_table(table, p) for p in tp]
+    ece_before, ece_after = _ece(tp, ty), _ece(tc_cal, ty)
+    ll_before, ll_after = _logloss(tp, ty), _logloss(tc_cal, ty)
+    passed = ece_after < ece_before and ll_after < ll_before
+    info.update(ece_before=ece_before, ece_after=ece_after, ll_before=ll_before, ll_after=ll_after, passed=passed)
+    return (table if passed else None), info
+
+
 def main():
     method = "p_power"
     if "--method" in sys.argv:
         method = sys.argv[sys.argv.index("--method") + 1]
     save = "--save" in sys.argv
 
-    rows = _load_settled(method)
-    if not rows:
-        print(f"无已结算样本(方法 {method})。等 calibration_wide 赛果积累。")
-        return
-    rows.sort(key=lambda r: r["epoch"] or 0)
-    n_train = int(len(rows) * SPLIT)
-    train, test = rows[:n_train], rows[n_train:]
+    # 2026-12-01 扩到 hc/ou(之前硬编码只写 1x2): 校准库 settle 赛果已修正(篮球/网球/美足),
+    # 现在 hc/ou 也有干净赛果可拟合。各盘口独立估表 + 独立时间外验证(ECE/log-loss 改善才落盘)。
+    out_tables = {}
+    for sub in ("1x2", "hc", "ou"):
+        table, info = _fit_submarket(method, sub)
+        print(f"\n===== 盘口 {sub} (方法 {method}) =====")
+        if info.get("reason") and "n" in info and info["n"] == 0:
+            print(f"  无已结算样本, 跳过")
+            continue
+        print(f"  宽样本已结算 {info.get('n', 0)} 行 | 训练 {info.get('n_train', 0)} | 测试 {info.get('n_test', 0)}")
+        if "reason" in info:
+            print(f"  样本不足: {info['reason']}, 继续积累")
+            continue
+        print(f"  验证: 测试集 ECE {info['ece_before']*100:.2f}%→{info['ece_after']*100:.2f}% | log-loss {info['ll_before']:.4f}→{info['ll_after']:.4f}")
+        if table:
+            print(f"  ✅ 时间外验证通过, 落盘")
+            out_tables[sub] = {"table": [
+                {"p_implied": round(c, 4), "p_cal": round(r, 4)} for c, r in table]}
+            print(f"  分桶校准表:")
+            for imp, cal in table:
+                arrow = "↑抬" if cal > imp + 0.005 else ("↓压" if cal < imp - 0.005 else "=")
+                print(f"    隐含 {imp*100:4.0f}% → 校准 {cal*100:5.1f}% ({arrow} {(cal-imp)*100:+.1f}pp)")
+        else:
+            print(f"  ⚠️ 时间外验证未通过, 不产出")
 
-    print(f"宽样本已结算(方向级) {len(rows)} 行 | 比赛数 {len({r['mid'] for r in rows})}")
-    print(f"时间外切分: 训练 {len(train)} 行 ({len({r['mid'] for r in train})} 场) | 测试 {len(test)} 行 ({len({r['mid'] for r in test})} 场)")
-    if len(train) < MIN_TRAIN_N:
-        print(f"训练集 {len(train)} < {MIN_TRAIN_N}, 样本不足, 继续积累(暂不估表)")
-        return
-
-    table = _empirical_table(train)
-    if not table:
-        print("分桶后桶数不足, 样本不足, 继续积累")
-        return
-
-    print(f"\n分桶校准表(隐含概率 → 校准概率, 训练集 {len(train)} 行):")
-    for imp, cal in table:
-        arrow = "↑抬" if cal > imp + 0.005 else ("↓压" if cal < imp - 0.005 else "=")
-        print(f"  隐含 {imp*100:4.0f}% → 校准 {cal*100:5.1f}% ({arrow} {(cal-imp)*100:+.1f}pp)")
-
-    # 校准前/后 ECE + log-loss
-    tp = [r["p"] for r in test]; ty = [r["y"] for r in test]
-    trp = [r["p"] for r in train]; try_ = [r["y"] for r in train]
-    tc_p = [r["p"] for r in test]
-    tc_cal = [_apply_table(table, p) for p in tc_p]
-    tr_cal = [_apply_table(table, p) for p in trp]
-
-    print(f"\n验证(校准前 p vs 校准后 p_cal):")
-    print(f"  训练集: log-loss {_logloss(trp, try_):.4f} → {_logloss(tr_cal, try_):.4f} | ECE {_ece(trp, try_)*100:.2f}% → {_ece(tr_cal, try_)*100:.2f}%")
-    print(f"  测试集: log-loss {_logloss(tp, ty):.4f} → {_logloss(tc_cal, ty):.4f} | ECE {_ece(tp, ty)*100:.2f}% → {_ece(tc_cal, ty)*100:.2f}%")
-
-    # 通过标准: 测试集(时间外)校准后 ECE 和 log-loss 都更低
-    ece_before, ece_after = _ece(tp, ty), _ece(tc_cal, ty)
-    ll_before, ll_after = _logloss(tp, ty), _logloss(tc_cal, ty)
-    passed = ece_after < ece_before and ll_after < ll_before
-
-    if passed:
-        print(f"\n✅ 时间外验证通过(测试集 ECE {ece_before*100:.2f}%→{ece_after*100:.2f}%, log-loss {ll_before:.4f}→{ll_after:.4f})")
-    else:
-        print(f"\n⚠️ 时间外验证未通过(测试集校准未显著改善), 不产出表")
-
-    if save and passed:
-        out = {"model": "empirical_bucket_wide", "tables": {"1x2": {"table": [
-            {"p_implied": round(c, 4), "p_cal": round(r, 4)} for c, r in table]}}}
+    if save and out_tables:
+        out = {"model": "empirical_bucket_wide", "tables": out_tables}
         json.dump(out, open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
-        print(f"已保存 1x2 宽样本校准表 -> {OUT_JSON}")
+        print(f"\n已保存校准表 -> {OUT_JSON} (盘口: {list(out_tables)})")
     elif save:
-        print("未保存(验证未通过)")
+        print("\n未保存(无盘口通过验证)")
 
 
 if __name__ == "__main__":
