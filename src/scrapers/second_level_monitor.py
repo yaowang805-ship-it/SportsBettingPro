@@ -233,6 +233,13 @@ SETTLE_PUSH_TS_FILE = ROOT / "data" / "storage" / "settle_push_ts.txt"  # 上次
 # 实盘结算流水(2026-09-19): 持久化已结算注, 带赔率区间, 供按格子拆盈亏(不再靠观察库倒推)
 SETTLED_LOG_FILE = ROOT / "data" / "storage" / "live_settled_log.json"
 
+# BB 订单「退款/拒因」编码(2026-12-01 用户要求: 比赛没结束就原额退款, 推送要把原因写清楚)。
+# 区分退款 vs 走盘靠 rj(拒因码) 字段, 不是 uwl:
+#   rj!=0 且 uwl==0 → 真退款(void), rjs 是拒因字符串; rj==0 且 uwl==0 → 走盘(push, 本金合法退回)。
+# 另 st(结算状态) 也有退款态: st=2 比赛取消 / st=3 退赛。两者都可能造成「原额退款」。
+RJ_REASON = {4: "玩法停售", 5: "危险事件", 8: "系统拒单"}
+ST_REFUND_REASON = {2: "比赛取消退款", 3: "退赛退款"}
+
 
 def _odds_interval(fair_or_odds, sport=None):
     """公平价(优先)或BB赔率 → 概率桶(内部算隐含概率=1/price)。见 src.scrapers.odds_interval.prob_bucket。"""
