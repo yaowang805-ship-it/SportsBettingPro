@@ -154,7 +154,7 @@ def _empirical_calibrate(p, y, n_bins=N_BINS):
 
 
 def fit(save=False):
-    """方向级(盘口|方向)拟合, 产出 fair_calibration.json (live 表)。"""
+    """分层收缩拟合(运动|盘口|方向), 产出 fair_calibration.json (live 表)。"""
     if not LIVE_CAL_CSV.exists():
         print("live_calibration_wide.csv 不存在, 无法拟合")
         return
@@ -171,9 +171,15 @@ def fit(save=False):
             if p <= 0 or p >= 1:
                 continue
             side = _DIR_TO_SIDE.get(r.get("direction", ""), "")
-            if not side:
+            sport = r.get("sport", "")
+            if not side or not sport:
                 continue
-            by_cell[f"{r['sub']}|{side}"].append((p, y))
+            # 2026-12-02 分层: 按「运动|盘口|方向」分格(滚球 sport 是数字 id, 与消费侧 pinnacle_live 对齐)
+            by_cell[f"{sport}|{r['sub']}|{side}"].append((p, y))
+
+    # 分层收缩(partial pooling): 格子(运动|盘口|方向) 向父层(盘口|方向) 收缩
+    from calibration_core import hierarchical_calibrate
+    tables = hierarchical_calibrate(by_cell)
 
     old = {}
     if OUT_JSON.exists():
@@ -183,23 +189,15 @@ def fit(save=False):
             old = {}
 
     new_tables = {}
-    for cell in sorted(by_cell):
-        rows = by_cell[cell]
-        n = len(rows)
-        if n < MIN_TOTAL:
-            print(f"[{cell}] n={n} < {MIN_TOTAL}, 未达标(保留旧表{'✅' if cell in old else '(无)'})")
-            continue
-        table = _empirical_calibrate([x[0] for x in rows], [x[1] for x in rows])
-        if not table:
-            print(f"[{cell}] n={n} 分桶不足, 跳过")
-            continue
+    for cell in sorted(tables):
+        table = tables[cell]
         # 方向护栏: 超半数桶抬升概率(方向错=选择bias/噪声) → 拒绝
         n_raise = sum(1 for t in table if t["p_cal"] > t["p_implied"] + 0.005)
         if n_raise >= max(2, len(table) // 2):
             print(f"[{cell}] ⚠️ {n_raise}/{len(table)} 桶抬升(方向错), 拒绝")
             continue
         new_tables[cell] = {"table": table}
-        print(f"[{cell}] n={n} 达标, 拟合:")
+        print(f"[{cell}] 拟合:")
         for t in table:
             arrow = "↑抬" if t["p_cal"] > t["p_implied"] + 0.005 else ("↓压" if t["p_cal"] < t["p_implied"] - 0.005 else "=")
             print(f"  隐含 {t['p_implied']*100:4.0f}% → 校准 {t['p_cal']*100:5.1f}% ({arrow} {(t['p_cal']-t['p_implied'])*100:+.1f}pp)")
@@ -207,11 +205,11 @@ def fit(save=False):
     merged = dict(old)
     merged.update(new_tables)
     if save and new_tables:
-        out = {"model": "empirical_bucket_live", "tables": merged}
+        out = {"model": "empirical_bucket_hier_live", "tables": merged}
         json.dump(out, open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
-        print(f"\n已保存滚球校准表 -> {OUT_JSON} (新增 {len(new_tables)} 盘口|方向, 共 {len(merged)})")
+        print(f"\n已保存滚球校准表 -> {OUT_JSON} (新增 {len(new_tables)} 格子, 共 {len(merged)})")
     elif not new_tables:
-        print("\n无达标盘口|方向, 不产出(保持现有滚球表)")
+        print("\n无达标格子, 不产出(保持现有滚球表)")
 
 
 def main():

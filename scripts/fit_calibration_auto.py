@@ -63,13 +63,16 @@ def empirical_calibrate(p, y, n_bins=N_BINS):
 def main():
     save = '--save' in sys.argv
 
-    # 读全量样本(只取已结算 y∈{0,1}; p_power = Power 去水概率 = 隐含)
-    by_sm = defaultdict(list)
+    # 读全量样本(只取已结算 y∈{0,1}; p_power = Power 去水概率 = 隐含)。按「运动|盘口|方向」分格。
+    by_cell = defaultdict(list)
     for r in csv.DictReader(open(WIDE_CSV)):
         if r.get('y') not in ('0', '1'):
             continue
-        sm = r.get('sub_market')
+        sm = r.get('sub_market', '')
         side = r.get('side', '')
+        sport = r.get('sport', '')
+        if not sm or not side or not sport:
+            continue
         try:
             p = float(r.get('p_power'))
             y = float(r.get('y'))
@@ -77,10 +80,14 @@ def main():
             continue
         if p <= 0 or p >= 1:
             continue
-        # 2026-11-29 方向级校准: 按 (盘口|方向) 分桶, 修正方向性去水bias(客/平高估)。side=home/away/draw/over/under。
-        by_sm[f"{sm}|{side}"].append((p, y))
+        # 2026-12-02 分层: 按「运动|盘口|方向」分格(去水 bias 因运动/盘口/方向而异, 不能一套标准)
+        by_cell[f"{sport}|{sm}|{side}"].append((p, y))
 
-    # 读旧表(未达标盘口保留)
+    # 分层收缩(partial pooling): 格子(运动|盘口|方向) 向父层(盘口|方向) 收缩, 小样本运动借大样本先验
+    from calibration_core import hierarchical_calibrate
+    tables = hierarchical_calibrate(by_cell)
+
+    # 读旧表(未达标格子保留)
     old = {}
     if DEST.exists():
         try:
@@ -89,38 +96,29 @@ def main():
             old = {}
 
     new_tables = {}
-    for sm in sorted(by_sm):
-        rows = by_sm[sm]
-        n = len(rows)
-        if n < MIN_TOTAL:
-            print(f"[{sm}] 已结算 n={n} < {MIN_TOTAL}, 未达标(保留旧表{'✅' if sm in old else '(无)'})")
+    for cell in sorted(tables):
+        table = tables[cell]
+        # 🔴 方向护栏: 去水系统性高估赢率, 校准只能压概率(↓)不能抬(↑)。超半数桶抬升 → 拒绝。
+        _n_raise = sum(1 for t in table if t['p_cal'] > t['p_implied'] + 0.005)
+        if _n_raise >= max(2, len(table) // 2):
+            print(f"[{cell}] ⚠️ {_n_raise}/{len(table)} 桶抬升概率(方向错=选择bias/噪声), 拒绝")
             continue
-        table = empirical_calibrate([r[0] for r in rows], [r[1] for r in rows])
-        if not table:
-            print(f"[{sm}] n={n} 分桶后不足, 跳过")
-            continue
-        print(f"[{sm}] n={n} 达标, 拟合曲线:")
+        new_tables[cell] = {'table': table}
+        print(f"[{cell}] 拟合曲线:")
         for t in table:
             imp, cal = t['p_implied'], t['p_cal']
             arrow = '↑抬' if cal > imp + 0.005 else ('↓压' if cal < imp - 0.005 else '=')
             print(f'  隐含 {imp*100:4.0f}% → 校准 {cal*100:5.1f}% ({arrow} {(cal-imp)*100:+.1f}pp)')
-        # 🔴 方向护栏(2026-11-29): Power 去水系统性高估赢率, 校准只能压概率(↓压)不能抬(↑抬)。
-        # 抬=选择bias/小样本噪声(03:20 hc 表中间段抬升致公平价跌破原价)。超半数桶抬升 → 拒绝拟合。
-        _n_raise = sum(1 for t in table if t['p_cal'] > t['p_implied'] + 0.005)
-        if _n_raise >= max(2, len(table) // 2):
-            print(f"[{sm}] ⚠️ {_n_raise}/{len(table)} 桶抬升概率(方向错=选择bias/噪声), 拒绝拟合, 退回 Power 去水")
-            continue
-        new_tables[sm] = {'table': table}
 
     merged = dict(old)
     merged.update(new_tables)
 
     if save and new_tables:
-        out = {'model': 'empirical_bucket', 'tables': merged}
+        out = {'model': 'empirical_bucket_hier', 'tables': merged}
         json.dump(out, open(DEST, 'w'), ensure_ascii=False, indent=1)
-        print(f'\n已保存 {len(new_tables)} 盘口校准表(合并旧表共 {len(merged)} 盘口) -> {DEST}')
+        print(f'\n已保存 {len(new_tables)} 校准表(合并旧表共 {len(merged)}) -> {DEST}')
     elif not new_tables:
-        print('\n无达标盘口, 不产出(保持现有校准表)')
+        print('\n无达标格子, 不产出(保持现有校准表)')
 
 
 if __name__ == '__main__':
