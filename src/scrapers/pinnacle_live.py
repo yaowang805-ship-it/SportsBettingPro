@@ -808,6 +808,72 @@ def get_drop_fresh(home, away, line, direction, max_age=5.0):
     return fair
 
 
+import threading
+import csv as _csv
+
+_LIVE_CAL_CSV = ROOT / "data" / "storage" / "live_calibration_wide.csv"
+_LIVE_CAL_FIELDS = ["ts", "match_id", "market_id", "option_type", "sport", "home", "away",
+                    "sub", "direction", "line", "bsc_h", "bsc_a", "bb_odds", "fair"]
+_live_cal_lock = threading.Lock()
+_live_cal_keys = None  # 惰性加载的去重 keys set
+
+
+def _load_live_cal_keys():
+    """从 live_calibration_wide.csv 重建去重 keys set(惰性, 进程重启后不丢去重)。"""
+    global _live_cal_keys
+    if _live_cal_keys is not None:
+        return _live_cal_keys
+    keys = set()
+    if _LIVE_CAL_CSV.exists():
+        try:
+            with open(_LIVE_CAL_CSV, newline="") as f:
+                for r in _csv.DictReader(f):
+                    keys.add((r.get("match_id"), r.get("market_id"), r.get("option_type"), r.get("sub")))
+        except Exception:
+            pass
+    _live_cal_keys = keys
+    return keys
+
+
+def _record_live_cal_opp(base):
+    """滚球全量校准样本落盘(不管 ev, 避免 +EV 选择 bias 污染方向级校准)。
+
+    2026-12-01: 滚球方向级校准需「全量样本」(所有可结算滚球机会), 不能用 live_paper_bets(+EV 选择,
+    系统性只记 BB 高估方向, 把 BB 诱导盘混进去水 bias)。在 _process 里 ev 过滤前落盘。
+    线程安全(锁) + 异常吞掉(落盘失败不影响滚球主循环) + CSV append(O(1), 不整文件重写)。
+    """
+    try:
+        key = (str(base.get("bb_match_id") or ""), str(base.get("market_id") or ""),
+               str(base.get("option_type") or ""), base.get("sub"))
+        with _live_cal_lock:
+            keys = _load_live_cal_keys()
+            if key in keys:
+                return
+            keys.add(key)
+            sc = base.get("sc")
+            row = {
+                "ts": base.get("poll_ts") or time.time(),
+                "match_id": base.get("bb_match_id"),
+                "market_id": base.get("market_id"),
+                "option_type": base.get("option_type"),
+                "sport": base.get("sport"),
+                "home": base.get("home"), "away": base.get("away"),
+                "sub": base.get("sub"), "direction": base.get("direction"),
+                "line": base.get("line"),
+                "bsc_h": sc[0] if isinstance(sc, list) and len(sc) >= 2 else "",
+                "bsc_a": sc[1] if isinstance(sc, list) and len(sc) >= 2 else "",
+                "bb_odds": base.get("bb_odds"), "fair": base.get("fair"),
+            }
+            write_header = not _LIVE_CAL_CSV.exists()
+            with open(_LIVE_CAL_CSV, "a", newline="") as f:
+                w = _csv.DictWriter(f, fieldnames=_LIVE_CAL_FIELDS)
+                if write_header:
+                    w.writeheader()
+                w.writerow(row)
+    except Exception:
+        pass
+
+
 def fetch_live_opportunities_oa(threshold=3.0, poll_ts=None, platform="BB"):
     """滚球机会: BB live + Sbobet/Betfair 公平价(替代 Pin, 2026-09-18)。
 
@@ -947,6 +1013,8 @@ def fetch_live_opportunities_oa(threshold=3.0, poll_ts=None, platform="BB"):
             "poll_ts": _poll_ts,  # 2026-09-20 poll开始时间; 2026-09-23 改原始WS触发时刻(端到端耗时)
             "platform": "BB",
         }
+        # 2026-12-01 滚球全量校准样本: ev 过滤前落盘(不管 ev), 供方向级校准用全量样本(免 +EV 选择 bias)
+        _record_live_cal_opp(base)
         if _sbo_dir == 'diff':
             # 2026-09-20 diff 从「跳过」改「半额投注」后, 也必须过滤 EV 上下限——
             # 之前只拦高 EV(>20% 线错配假EV), 漏了负 EV: 负 EV diff(如 -14%) 也进观察库污染统计

@@ -166,9 +166,19 @@ def main():
             print(f"  ⚠️ 时间外验证未通过, 不产出")
 
     if save and out_tables:
-        out = {"model": "empirical_bucket_wide", "tables": out_tables}
+        # 2026-12-01 合并旧表: 保留本次未重新拟合/未通过的盘口(如 1x2 去水已较准、log-loss 未改善,
+        # 暂用旧表), 覆盖本次通过验证的盘口(hc/ou)。避免覆盖时把旧 1x2 表丢掉。
+        merged = {}
+        try:
+            if OUT_JSON.exists():
+                _old = json.load(open(OUT_JSON, encoding="utf-8"))
+                merged.update(_old.get("tables") or {})
+        except Exception:
+            pass
+        merged.update(out_tables)
+        out = {"model": "empirical_bucket_wide", "tables": merged}
         json.dump(out, open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
-        print(f"\n已保存校准表 -> {OUT_JSON} (盘口: {list(out_tables)})")
+        print(f"\n已保存校准表 -> {OUT_JSON} (盘口: {list(merged)})")
     elif save:
         print("\n未保存(无盘口通过验证)")
 
