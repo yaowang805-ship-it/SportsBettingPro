@@ -137,11 +137,11 @@ def _oa_fair(entry, sport, sub, target_line=None, use_rest=None, status=None, ca
             for _k in ("home", "draw", "away", "over", "under", "1X", "12", "X2"):
                 _v = _fair.get(_k)
                 if isinstance(_v, (int, float)) and _v > 1:
-                    # 2026-12-01 补传 side(方向): 让方向级「盘口|方向」校准表对早盘生效。
+                    # 2026-12-01 补传 side(方向); 2026-12-02 补传 sport(运动层, 分层收缩校准)。
                     # 1X/12/X2 是 dc 组合盘(主/和、主/客、和/客), 无单一方向 → side=None(回退盘口表)。
                     _side = _k if _k in ("home", "draw", "away", "over", "under") else None
                     _fair[_k] = calibrate_fair(_v, market="prematch", sub_market=sub,
-                                               raw=_raw_map.get(_k), side=_side)
+                                               raw=_raw_map.get(_k), side=_side, sport=sport)
         return _fair
     return None
 
