@@ -15583,7 +15583,8 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 938.29,
-  "clv": -27.58
+  "clv": -27.58,
+  "_not_found": 1
  },
  {
   "ts": 1796159263.717547,
@@ -16706,5 +16707,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 6.57
+ },
+ {
+  "ts": 1796166345.186644,
+  "match_id": 5999433,
+  "market_id": 149011193,
+  "option_type": 1,
+  "sport": 1,
+  "home": "加拿大 (女)",
+  "away": "墨西哥 (女)",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.02,
+  "fair": 1.9309,
+  "ev": 4.61,
+  "spread": null,
+  "bb_ts": 1796166344.4078872,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
