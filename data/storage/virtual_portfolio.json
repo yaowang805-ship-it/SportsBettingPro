@@ -1,5 +1,5 @@
 {
-  "balance": 13692.53,
+  "balance": 13642.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -667,6 +667,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796148000.0,
       "created_at": "2026-12-01T12:08:41.403835+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_富川KEB_(女)_BNK釜山萨姆_(女)_主胜",
+      "sport": "basketball",
+      "league": "韩国女子篮球联赛",
+      "home_team": "富川KEB (女)",
+      "away_team": "BNK釜山萨姆 (女)",
+      "home_cn": "富川KEB (女)",
+      "away_cn": "BNK釜山萨姆 (女)",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.27,
+      "stake": 50,
+      "model_prob": 0.4783,
+      "ev_pct": 8.57,
+      "pin_odds": 2.03,
+      "fair_price": 2.0909,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796205600.0,
+      "created_at": "2026-12-01T22:44:57.054756+00:00",
       "track_only": false
     }
   ],
@@ -17297,9 +17320,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-01",
-    "used": 130.0,
-    "bets": 3
+    "date": "2026-12-02",
+    "used": 50.0,
+    "bets": 1
   },
   "updated": null
 }
