@@ -1,5 +1,5 @@
 {
-  "balance": 14082.53,
+  "balance": 14052.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -460,6 +460,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796238000.0,
       "created_at": "2026-12-01T23:04:42.962730+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_归仁联合_胡志明市贝卡麦克斯_主胜",
+      "sport": "football",
+      "league": "越南乙级联赛",
+      "home_team": "归仁联合",
+      "away_team": "胡志明市贝卡麦克斯",
+      "home_cn": "归仁联合",
+      "away_cn": "胡志明市贝卡麦克斯",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.93,
+      "stake": 30,
+      "model_prob": 0.2154,
+      "ev_pct": 6.2,
+      "pin_odds": 4.0,
+      "fair_price": 4.6423,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796209200.0,
+      "created_at": "2026-12-01T23:12:19.510439+00:00",
       "track_only": false
     }
   ],
@@ -17286,8 +17309,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-02",
-    "used": 200.0,
-    "bets": 4
+    "used": 230.0,
+    "bets": 5
   },
   "updated": null
 }
