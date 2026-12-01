@@ -2321,7 +2321,9 @@ class SecondLevelMonitor:
                 fair = p.get("fair", 0); ev = p.get("ev", 0)
                 _fair_str = f" | 公平价 {fair:.2f}" if fair else ""
                 _ev_str = f" | 溢价 {ev:+.1f}%" if ev else ""
-                lines.append(f"{sp_cn} {mn} | {_desig} @{od}{_fair_str}{_ev_str} | 注额¥{sat} | {sign}{pnl:.0f}")
+                _reason = p.get("refund_reason", "")  # 2026-12-01 退款/走盘原因(仅 pnl=0 时非空)
+                _reason_str = f" | {_reason}" if _reason else ""
+                lines.append(f"{sp_cn} {mn} | {_desig} @{od}{_fair_str}{_ev_str} | 注额¥{sat} | {sign}{pnl:.0f}{_reason_str}")
             return total, lines
 
         live = [p for p in pending if p.get("source") != "early"]
@@ -2431,12 +2433,30 @@ class SecondLevelMonitor:
                 pnl = float(pnl_raw)
             except (TypeError, ValueError):
                 pnl = 0.0
+            st = o.get("st")
+            try:
+                rj = int(o.get("rj", 0) or 0)   # 拒因码: 0=无/正常, 4=玩法停售, 5=危险事件, 8=系统拒单
+            except (TypeError, ValueError):
+                rj = 0
+            rjs = str(o.get("rjs", "") or "").strip()  # 拒因字符串(原样透传, 优先于编码映射)
             # 2026-10-29/30 修结算返还额 bug: BB 退款订单 st=2(比赛取消,uwl=0) / st=3(退赛,uwl=+sat
             # 本金返还被记成盈利), 导致结算明细把「退款/退赛」显示成「赢 sat」。用 st 字段归一:
             # st∈{2,3}(退款/退赛) → pnl=0(本金返还, 无盈亏), 让 _settle_real_bet 正确落 result=push。
-            if o.get("st") in (2, 3):
+            if st in (2, 3):
                 pnl = 0.0
             won = pnl > 0
+            # 2026-12-01 用户要求: 比赛没结束就「原额退款」要在钉钉推送写清退款原因。
+            # pnl=0 分三种: rj!=0(真退款/拒单) / st∈{2,3}(比赛取消/退赛) / 走盘(总分恰等于盘口线)。
+            # 之前只显示光秃秃的 "0", 看不出是退款还是走盘、为什么退。
+            if pnl == 0:
+                if rj:
+                    refund_reason = rjs or RJ_REASON.get(rj, f"拒因码{rj}")
+                elif st in ST_REFUND_REASON:
+                    refund_reason = ST_REFUND_REASON[st]
+                else:
+                    refund_reason = "走盘(总分/让球恰等于盘口线)"
+            else:
+                refund_reason = ""
             _settle_real_bet(str(oid), pnl, won)  # 2026-09-27 实盘库: 回填结算结果
             od = op.get("od", 0)  # 赔率
             sid = op.get("sid", 0)  # 运动 id
@@ -2452,7 +2472,7 @@ class SecondLevelMonitor:
                 "mn": mn, "mgn": mgn, "on": on, "od": od,
                 "sat": stake, "uwl": pnl, "sid": sid, "won": won,
                 "fair": _fair, "ev": _ev, "interval": _iv,
-                "source": _source,
+                "source": _source, "refund_reason": refund_reason,
             })
             new_notified.add(oid)
             print(f"[slm] 结算收集: {'✅赢' if won else '❌输'} {mn} {mgn}-{on} | {pnl:+.0f}", flush=True)
@@ -2462,6 +2482,7 @@ class SecondLevelMonitor:
                 "on": on, "od": od, "interval": _iv, "sat": stake,
                 "uwl": pnl, "won": won, "sid": sid,
                 "verify": bool(_bi.get("verify", False)),  # 是否触发验价(2026-09-19)
+                "rj": rj, "st": st, "refund_reason": refund_reason,  # 2026-12-01 退款/拒因落盘, 供盘后核「为什么退」
             })
         # 批量+原子写结算流水(2026-09-28 修丢数据): 之前每条订单都全量 read-modify-write,
         # 非原子(进程崩 mid-write 截断) + O(n²)。改为循环外一次: 读全量→追加全部新单→剪30天→原子写(tmp+replace)。
