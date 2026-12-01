@@ -150,7 +150,7 @@ def kelly_shrink(fair, market="live", lam=10.0):
         return 1.0
 
 
-def calibrated_ev(bb, fair, market="live", raw=None, side=None):
+def calibrated_ev(bb, fair, market="live", raw=None, side=None, sub_market=None):
     """返回 (ev_cal, ev_raw, fair_cal)。
 
     ev_cal  用校准公平价, 纠正热门高估(用于闸门/定仓)
@@ -158,13 +158,14 @@ def calibrated_ev(bb, fair, market="live", raw=None, side=None):
     fair_cal 校准后公平价
     raw(2026-11-13): Pin 原始价, 透传 calibrate_fair 做 fair_cal ≥ raw 护栏。
     side(2026-11-29): 方向(home/away/draw/over/under), 透传 calibrate_fair 做方向级校准。
+    sub_market(2026-12-01): 盘口(1x2/hc/ou), 透传 calibrate_fair 按「盘口|方向」查表(滚球方向级校准)。
     非法输入返回 (None, None, None)。
     """
     if not bb or not fair or bb <= 0 or fair <= 0:
         return None, None, None
     try:
         ev_raw = (bb - fair) / fair * 100.0
-        fair_cal = calibrate_fair(fair, market=market, raw=raw, side=side)
+        fair_cal = calibrate_fair(fair, market=market, raw=raw, side=side, sub_market=sub_market)
         if fair_cal is None or fair_cal <= 0:
             return None, ev_raw, None
         ev_cal = (bb - fair_cal) / fair_cal * 100.0
