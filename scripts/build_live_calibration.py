@@ -155,6 +155,9 @@ def _empirical_calibrate(p, y, n_bins=N_BINS):
 
 def fit(save=False):
     """方向级(盘口|方向)拟合, 产出 fair_calibration.json (live 表)。"""
+    if not LIVE_CAL_CSV.exists():
+        print("live_calibration_wide.csv 不存在, 无法拟合")
+        return
     by_cell = defaultdict(list)
     with open(LIVE_CAL_CSV, newline="") as f:
         for r in csv.DictReader(f):
@@ -215,7 +218,8 @@ def main():
     save = "--save" in sys.argv
     settled, total = settle()
     print(f"\nsettle: 本轮回填 {settled} 行, 总样本 {total} 行")
-    fit(save=save)
+    if "--settle-only" not in sys.argv:
+        fit(save=save)
 
 
 if __name__ == "__main__":

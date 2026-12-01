@@ -16,3 +16,6 @@ trap 'rm -rf "$LOCK" 2>/dev/null' EXIT
 exec >> data/logs/calibration_wide_settle.log 2>&1
 echo "===== $(date '+%Y-%m-%d %H:%M:%S') settle ====="
 .venv312/bin/python scripts/build_calibration_wide.py --settle
+# 2026-12-01 滚球全量校准样本 settle(回填滚球赛果, bsc 基准滚球口径)。量少, 限流 break 保护。
+echo "===== $(date '+%Y-%m-%d %H:%M:%S') live-cal settle ====="
+.venv312/bin/python scripts/build_live_calibration.py --settle-only

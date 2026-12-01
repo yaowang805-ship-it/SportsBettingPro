@@ -20,4 +20,6 @@ LOG=data/logs/calibration_wide.log
   .venv312/bin/python scripts/build_calibration_wide.py --settle
   echo "===== $(date '+%Y-%m-%d %H:%M:%S') orchestrate ====="
   .venv312/bin/python scripts/calibration_orchestrate.py
+  echo "===== $(date '+%Y-%m-%d %H:%M:%S') live-cal settle+fit ====="
+  .venv312/bin/python scripts/build_live_calibration.py --save
 } >> "$LOG" 2>&1
