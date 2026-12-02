@@ -3,29 +3,6 @@
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
-      "id": "bb_vs_pin_1x2_八户云罗里_藤枝MYFC_和局",
-      "sport": "football",
-      "league": "日本乙级联赛",
-      "home_team": "八户云罗里",
-      "away_team": "藤枝MYFC",
-      "home_cn": "八户云罗里",
-      "away_cn": "藤枝MYFC",
-      "market": "1x2",
-      "market_type": "和局",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 3.38,
-      "stake": 0,
-      "model_prob": 0.3503,
-      "ev_pct": 18.41,
-      "pin_odds": 2.11,
-      "fair_price": 2.8544,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1795924800.0,
-      "created_at": "2026-11-28T23:04:24.847448+00:00",
-      "track_only": true
-    },
-    {
       "id": "bb_vs_pin_handicap_萨拉伊利耶夫_林珍妮_让盘主胜(+15)",
       "sport": "tennis",
       "league": "WTA - 昂热公开赛",
@@ -17328,6 +17305,21 @@
       "home_cn": "羊绒工业",
       "away_cn": "奥克兰联队",
       "market_type": "让球主胜(-1)"
+    },
+    {
+      "id": "bb_vs_pin_1x2_八户云罗里_藤枝MYFC_和局",
+      "match": "0¥ @ 3.38 (超时作废)",
+      "date": "2026-12-02T01:45:29.048444+00:00",
+      "stake": 0,
+      "odds": 3.38,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "日本乙级联赛",
+      "sport": "football",
+      "home_cn": "八户云罗里",
+      "away_cn": "藤枝MYFC",
+      "market_type": "和局"
     }
   ],
   "daily_budget": {
