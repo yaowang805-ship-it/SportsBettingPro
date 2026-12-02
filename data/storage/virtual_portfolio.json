@@ -1,5 +1,5 @@
 {
-  "balance": 13902.53,
+  "balance": 13852.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -529,6 +529,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796227200.0,
       "created_at": "2026-12-02T12:05:20.683663+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_雅罗斯拉夫尔火车头_莫斯科迪纳摩_小分(45)",
+      "sport": "ice_hockey",
+      "league": "KHL冰球联赛",
+      "home_team": "雅罗斯拉夫尔火车头",
+      "away_team": "莫斯科迪纳摩",
+      "home_cn": "雅罗斯拉夫尔火车头",
+      "away_cn": "莫斯科迪纳摩",
+      "market": "over_under",
+      "market_type": "小分(4.5)",
+      "sub_market": "ou",
+      "line": "4.5",
+      "odds": 2.03,
+      "stake": 50,
+      "model_prob": 0.5162,
+      "ev_pct": 4.79,
+      "pin_odds": 1.8264,
+      "fair_price": 1.9372,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796227200.0,
+      "created_at": "2026-12-02T13:47:08.586415+00:00",
       "track_only": false
     }
   ],
@@ -17370,8 +17393,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-02",
-    "used": 380.0,
-    "bets": 8
+    "used": 430.0,
+    "bets": 9
   },
   "updated": null
 }
