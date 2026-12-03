@@ -22427,16 +22427,21 @@
   "spread": null,
   "bb_ts": 1796331286.955169,
   "stake": 90,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 76.5,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": -1,
   "clv_anchor": "drop",
-  "clv_elapsed_s": 91.84
+  "clv_elapsed_s": 91.84,
+  "_not_found": 1,
+  "final_score": [
+   95,
+   57
+  ]
  },
  {
   "ts": 1796331403.588564,
@@ -22459,9 +22464,9 @@
   "spread": null,
   "bb_ts": 1796331402.549664,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 60.2,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -22469,7 +22474,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 7.92,
-  "clv": 1.59
+  "clv": 1.59,
+  "final_score": [
+   89,
+   77
+  ]
  },
  {
   "ts": 1796331404.762484,
@@ -22492,9 +22501,9 @@
   "spread": null,
   "bb_ts": 1796331402.549664,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 55.3,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -22502,7 +22511,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 6.74,
-  "clv": -23.56
+  "clv": -23.56,
+  "final_score": [
+   89,
+   77
+  ]
  },
  {
   "ts": 1796331686.913054,
@@ -22535,7 +22548,8 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 216.3,
-  "clv": 5.62
+  "clv": 5.62,
+  "_not_found": 2
  },
  {
   "ts": 1796332111.275058,
@@ -23554,5 +23568,135 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 11.8
+ },
+ {
+  "ts": 1796338557.304477,
+  "match_id": 5994549,
+  "market_id": 149522047,
+  "option_type": 1,
+  "sport": 1,
+  "home": "圣佩德罗体育",
+  "away": "拉科鲁尼亚米斯科",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   1,
+   1
+  ],
+  "bb_odds": 9,
+  "fair": 8.6046,
+  "ev": 4.6,
+  "spread": null,
+  "bb_ts": 1796338557.0798001,
+  "stake": 10,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1796338643.801831,
+  "match_id": 6012416,
+  "market_id": 150149442,
+  "option_type": 5,
+  "sport": 1,
+  "home": "昂斯拉科鲁尼亚",
+  "away": "AD伊萨尔科",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 4.5,
+  "bsc": [
+   3,
+   1
+  ],
+  "bb_odds": 2.04,
+  "fair": 1.9735,
+  "ev": 3.37,
+  "spread": null,
+  "bb_ts": 1796338643.2185972,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 10.54
+ },
+ {
+  "ts": 1796338649.5056598,
+  "match_id": 6002669,
+  "market_id": 150144382,
+  "option_type": 4,
+  "sport": 3,
+  "home": "比佳亚",
+  "away": "阿特纳斯",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 163.5,
+  "bsc": [
+   35,
+   43
+  ],
+  "bb_odds": 1.87,
+  "fair": 1.8136,
+  "ev": 3.11,
+  "spread": null,
+  "bb_ts": 1796338648.8041668,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 30.46,
+  "clv": -8.8
+ },
+ {
+  "ts": 1796338969.617973,
+  "match_id": 6006171,
+  "market_id": 149793041,
+  "option_type": 1,
+  "sport": 1,
+  "home": "布罗基",
+  "away": "莫恩戈塔波",
+  "designation": "让球主胜",
+  "sub": "handicap",
+  "line": 1.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.88,
+  "fair": 1.7912,
+  "ev": 4.96,
+  "spread": null,
+  "bb_ts": 1796338968.617287,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]

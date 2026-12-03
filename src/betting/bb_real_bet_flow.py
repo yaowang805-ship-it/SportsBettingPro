@@ -42,6 +42,23 @@ DAILY_STAKE_FRACTION = float('inf')  # 日累计封顶已取消(2026-10-26 用�
 DAILY_EXPOSURE_FILE = DATA_DIR / "daily_exposure.json"
 
 
+def _observe_release_cap(opp, sub, desig):
+    """早盘观察库释放格子的单笔 cap(2026-12-04 补): 从 observe_release_caps 查该格(运动|盘口|方向|概率桶)上限。
+    早盘投注路径之前漏了这一步(cap 只在推送路径 _calc_kelly_stakes 里算), 导致双正格 cap 100/30 不生效。"""
+    try:
+        from src.report.bb_ev_push import _load_release_list, _release_direction, _odds_interval
+        rl = _load_release_list()
+        if not rl:
+            return None
+        _sp = opp.get("sport", "")
+        _dr = _release_direction(desig, sub)
+        _iv = _odds_interval(opp.get("fair_price") or opp.get("bb_odds") or 0, _sp)
+        _caps = rl.get("observe_release_caps", {}) or {}
+        return _caps.get(f"{_sp}|{sub}|{_dr}|{_iv}|early") or _caps.get(f"{_sp}|{sub}|{_dr}|*|early")
+    except Exception:
+        return None
+
+
 def _read_bankroll():
     """早盘本金基准(读 bankroll_base.txt, 缺省 5000)。与 second_level_monitor._bankroll 同源。"""
     try:
@@ -314,6 +331,10 @@ def auto_bet_flow(opportunities, token=None, domain=None, trigger_ts=None, trigg
             failed.append({"home": disp_home, "away": disp_away, "reason": "推导公平价盘口(dc)停投"})
             continue
         stake = float(opp.get("_stake") or opp.get("stake") or 0)
+        # 2026-12-04 补: 观察库释放格子单笔 cap(双正格 cap100/30)——之前漏了, cap 只算在推送路径。
+        _ob_cap = _observe_release_cap(opp, sub, desig)
+        if _ob_cap:
+            stake = min(stake, _ob_cap)
         # 铁律(2026-08-27 stake-min-and-24h-push-rules): stake<30 一律不投。
         # 之前 `or 10` fallback 把 stake=0 的机会投成 10 元碎单, 违反铁律。
         if stake < 30:
