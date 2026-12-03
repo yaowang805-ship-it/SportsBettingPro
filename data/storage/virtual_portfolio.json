@@ -1,5 +1,5 @@
 {
-  "balance": 13312.53,
+  "balance": 13252.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -828,6 +828,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796346000.0,
       "created_at": "2026-12-03T13:38:31.481221+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_萨拉戈萨_布尔戈斯_客胜",
+      "sport": "football",
+      "league": "西班牙国王杯",
+      "home_team": "萨拉戈萨",
+      "away_team": "布尔戈斯",
+      "home_cn": "萨拉戈萨",
+      "away_cn": "布尔戈斯",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.15,
+      "stake": 40,
+      "model_prob": 0.3574,
+      "ev_pct": 12.58,
+      "pin_odds": 2.25,
+      "fair_price": 2.7979,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796328000.0,
+      "created_at": "2026-12-03T13:47:10.998417+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_奥迪萨_班加罗尔_和局",
+      "sport": "football",
+      "league": "印度超级联赛",
+      "home_team": "奥迪萨",
+      "away_team": "班加罗尔",
+      "home_cn": "奥迪萨",
+      "away_cn": "班加罗尔",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.61,
+      "stake": 10,
+      "model_prob": 0.3974,
+      "ev_pct": 43.48,
+      "pin_odds": 2.36,
+      "fair_price": 2.5161,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796383800.0,
+      "created_at": "2026-12-03T13:47:10.998477+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_德瓦联_马都拉联_和局",
+      "sport": "football",
+      "league": "印尼超级联赛",
+      "home_team": "德瓦联",
+      "away_team": "马都拉联",
+      "home_cn": "德瓦联",
+      "away_cn": "马都拉联",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.89,
+      "stake": 10,
+      "model_prob": 0.3361,
+      "ev_pct": 64.36,
+      "pin_odds": 2.77,
+      "fair_price": 2.9752,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796385600.0,
+      "created_at": "2026-12-03T13:47:10.998524+00:00",
       "track_only": false
     }
   ],
@@ -17804,8 +17873,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-03",
-    "used": 880.0,
-    "bets": 21
+    "used": 940.0,
+    "bets": 24
   },
   "updated": null
 }
