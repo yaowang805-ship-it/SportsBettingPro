@@ -3782,9 +3782,10 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 10.34,
+  "clv": -8.58
  },
  {
   "ts": 1796271091.785951,
@@ -3816,6 +3817,40 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": 2.73
+ },
+ {
+  "ts": 1796271107.8417659,
+  "match_id": 6012509,
+  "market_id": 149754089,
+  "option_type": 2,
+  "sport": 5,
+  "home": "萨马尔特·萨希塔 (印度)",
+  "away": "普拉纳夫·卡尔蒂克 (印度)",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.16,
+  "fair": 1.1196,
+  "ev": 3.61,
+  "spread": null,
+  "bb_ts": 1796271106.875268,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -0.89
  }
 ]
