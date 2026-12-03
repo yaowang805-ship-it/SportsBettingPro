@@ -1,5 +1,5 @@
 {
-  "balance": 13132.53,
+  "balance": 13052.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -966,6 +966,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796419800.0,
       "created_at": "2026-12-03T22:43:12.631346+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_佩斯克谏义里_伊森穆朗_让球主胜(-1)",
+      "sport": "football",
+      "league": "印尼甲级联赛",
+      "home_team": "佩斯克谏义里",
+      "away_team": "伊森穆朗",
+      "home_cn": "佩斯克谏义里",
+      "away_cn": "伊森穆朗",
+      "market": "handicap",
+      "market_type": "让球主胜(-1)",
+      "sub_market": "hc",
+      "line": "-1",
+      "odds": 1.82,
+      "stake": 40,
+      "model_prob": 0.5694,
+      "ev_pct": 3.63,
+      "pin_odds": 1.7042,
+      "fair_price": 1.7562,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796373000.0,
+      "created_at": "2026-12-03T22:47:44.638157+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_巴杨卡拉泗水联_佩西加雅加达_让球主胜(+1)",
+      "sport": "football",
+      "league": "印尼甲级联赛",
+      "home_team": "巴杨卡拉泗水联",
+      "away_team": "佩西加雅加达",
+      "home_cn": "巴杨卡拉泗水联",
+      "away_cn": "佩西加雅加达",
+      "market": "handicap",
+      "market_type": "让球主胜(+1)",
+      "sub_market": "hc",
+      "line": "+1",
+      "odds": 1.8,
+      "stake": 40,
+      "model_prob": 0.5878,
+      "ev_pct": 5.81,
+      "pin_odds": 1.6452,
+      "fair_price": 1.7012,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796385600.0,
+      "created_at": "2026-12-03T22:47:44.638218+00:00",
       "track_only": false
     }
   ],
@@ -17942,8 +17988,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-04",
-    "used": 80.0,
-    "bets": 2
+    "used": 160.0,
+    "bets": 4
   },
   "updated": null
 }

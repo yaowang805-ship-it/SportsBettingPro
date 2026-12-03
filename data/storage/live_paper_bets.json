@@ -22315,9 +22315,9 @@
   "spread": null,
   "bb_ts": 1796330561.493136,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -50.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -22326,7 +22326,11 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 63.04,
   "clv": -16.38,
-  "_not_found": 1
+  "_not_found": 1,
+  "final_score": [
+   95,
+   57
+  ]
  },
  {
   "ts": 1796330643.888365,
@@ -22349,9 +22353,9 @@
   "spread": null,
   "bb_ts": 1796330643.327193,
   "stake": 100,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "push",
+  "profit": 0.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -22359,7 +22363,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 157.52,
-  "clv": 12.42
+  "clv": 12.42,
+  "final_score": [
+   89,
+   64
+  ]
  },
  {
   "ts": 1796330648.270582,
@@ -22382,9 +22390,9 @@
   "spread": null,
   "bb_ts": 1796330643.327193,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -60.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -22392,7 +22400,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 153.14,
-  "clv": 11.93
+  "clv": 11.93,
+  "final_score": [
+   89,
+   64
+  ]
  },
  {
   "ts": 1796331287.994048,
@@ -23404,6 +23416,72 @@
   "profit": null,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 5.9
+ },
+ {
+  "ts": 1796337943.5957491,
+  "match_id": 6012416,
+  "market_id": 150148199,
+  "option_type": 5,
+  "sport": 1,
+  "home": "昂斯拉科鲁尼亚",
+  "away": "AD伊萨尔科",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 5.0,
+  "bsc": [
+   3,
+   1
+  ],
+  "bb_odds": 1.93,
+  "fair": 1.7977,
+  "ev": 7.36,
+  "spread": null,
+  "bb_ts": 1796337943.509651,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 9.81
+ },
+ {
+  "ts": 1796338017.854402,
+  "match_id": 6002669,
+  "market_id": 150144401,
+  "option_type": 4,
+  "sport": 3,
+  "home": "比佳亚",
+  "away": "阿特纳斯",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 162.5,
+  "bsc": [
+   23,
+   35
+  ],
+  "bb_odds": 1.88,
+  "fair": 1.7847,
+  "ev": 5.34,
+  "spread": null,
+  "bb_ts": 1796338017.024553,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,

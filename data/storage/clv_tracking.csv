@@ -4688,7 +4688,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-03T20:46:50Z,football,Japan University Championship,Toyo University,University of Tsukuba,,,客胜,1x2,4.04,0,3.8306,5.47,0,3,1796349600,ALL,pinnacle,,,ws_scan,,,6014615,,
 2026-12-03T20:48:41Z,tennis,World Tennis - M25 Punta Cana Men Singles,Daniel Tazabekov (KAZ),Walid Ahouda (MAR),,,主胜,1x2,5.5,0,5.3671,2.48,0,3,1796331240,BB,pinnacle,,,ws_scan,,,6014485,,
 2026-12-03T20:51:20Z,football,Spain Segunda Division RFEF,Rayo Cantabria,Arosa SC,,,主胜,1x2,2.22,0,2.0946,5.99,0,3,1796554800,ALL,pinnacle,,,ws_scan,,,6130984,,
-2026-12-03T20:55:52Z,american_football,NFL,Tampa Bay Buccaneers,Los Angeles Chargers,,,客胜,1x2,3.32,0,3.0576,8.58,0,1,1796580000,BB,pinnacle,,,ws_scan,,,5484153,,
+2026-12-03T20:55:52Z,american_football,NFL,Tampa Bay Buccaneers,Los Angeles Chargers,,,客胜,1x2,3.32,0,3.0576,8.58,0,1,1796580000,BB,pinnacle,,,ws_scan,,,5484153,1,odds_changed
 2026-12-03T20:59:15Z,tennis,World Tennis - M25 Punta Cana Men Singles,Daniel Tazabekov (KAZ),Walid Ahouda (MAR),,,主胜,1x2,5.5,0,5.3671,2.48,0,3,1796331720,BB,pinnacle,,,ws_scan,,,6014485,,
 2026-12-03T21:00:30Z,basketball,Albania Basketball Super League,Elbasani,Flamurtari,,,主胜,1x2,2.3,0,2.2453,2.43,0,2,1796396400,ALL,pinnacle,,,ws_scan,,,6140171,,
 2026-12-03T21:09:16Z,baseball,Mexican Pacific League,Caneros De Los Mochis,Charros de Jalisco,,,大分,ou,1.85,0,1.8069,2.38,0,3,1796351400,BB,pinnacle,,,pin_drop,,10.5,5980802,,
@@ -4720,3 +4720,5 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-03T22:42:51Z,basketball,Spain Basketball Segunda FEB,CB Getafe,CB Toledo,,,主胜,1x2,2.21,0,2.1283,3.84,0,4,1796495400,BB,pinnacle,,,ws_scan,,,6008262,,
 2026-12-03T22:43:13Z,football,CAF Champions League,MC Alger,Zamalek SC,,,让球主胜,hc,2.02,1.8547,1.94,4.13,40,2,1796410800.0,FB,,,,push,,-0.5,,,
 2026-12-03T22:43:13Z,basketball,Portugal Basketball Campeonato Nacional 2 Division,ASSSCC,NDA Pombal,,,主胜,1x2,2.27,2.09,2.1843,3.92,40,3,1796419800.0,BB/FB,,,,push,,,,,
+2026-12-03T22:47:46Z,football,Indonesia Super League,Persik Kediri,Isenmulang Kalteng,,,让球主胜,hc,1.82,1.7042,1.7562,3.63,40,2,1796373000.0,BB/FB,,,,push,,-1,,,
+2026-12-03T22:47:46Z,football,Indonesia Super League,Bhayangkara FC,Persija Jakarta,,,让球主胜,hc,1.8,1.6452,1.7012,5.81,40,2,1796385600.0,BB/FB,,,,push,,+1,,,
