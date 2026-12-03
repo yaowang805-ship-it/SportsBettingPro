@@ -809,9 +809,8 @@ def _is_direction_blocked(sport: str, sub_market: str, designation: str, match_e
     dr = _release_direction(designation, sub_market)
     if [sport, sub_market, dr] in rl.get("direction_blocked", []):
         _iv = _odds_interval(odds, sport)
-        if ([sport, sub_market, dr, _iv, scope] in rl.get("observe_released", [])
-                or [sport, sub_market, dr, "*", scope] in rl.get("observe_released", [])):
-            return False  # 显式释放格覆盖方向封杀
+        if [sport, sub_market, dr, _iv, scope] in rl.get("observe_released", []):
+            return False  # 显式释放格覆盖方向封杀(只认具体概率桶, 不认 "*" 通配)
         return True
     # 时间窗级封杀(2026-09-05): 方向整体正、但某时间窗负 ROI(如 1x2平 近场-47.5%)
     w = _time_window(match_epoch)

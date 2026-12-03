@@ -279,6 +279,79 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("basketball", "hc", "主", "45-55%"),     # -14.2% n8
 }
 
+# 2026-12-03 双正格子释放(最高优先级): 早盘 CLV>0 且 BBCLV>0 的格子显式释放。
+# 实盘 ROI>0(且 n≥5) → cap100(上限); 其他(双正但实盘负/无数据) → cap30(固定小注试探)。
+# 覆盖方向级封杀(direction_blocked, 由 _is_direction_blocked 的 observe_released 覆盖判断)与
+# 手动拦截(observe_blocked), 见 main() 里 DOUBLE_POSITIVE_CELLS 处理块。
+DOUBLE_POSITIVE_CELLS = {
+    # ── 双正 + 实盘正 (cap 100) ──
+    "basketball|1x2|主|45-55%|early": 100,
+    "basketball|1x2|主|55-65%|early": 100,
+    "basketball|1x2|主|65-75%|early": 100,
+    "basketball|1x2|主|>75%|early": 100,
+    "basketball|1x2|客|<45%|early": 100,
+    "basketball|hc|客|45-55%|early": 100,
+    "basketball|hc|客|55-65%|early": 100,
+    "basketball|ou|小|45-55%|early": 100,
+    "football|1x2|主|30-40%|early": 100,
+    "football|1x2|主|40-50%|early": 100,
+    "football|1x2|客|30-40%|early": 100,
+    "football|1x2|客|50-55%|early": 100,
+    "football|hc|主|50-55%|early": 100,
+    "football|hc|主|55-60%|early": 100,
+    "football|ou|大|50-55%|early": 100,
+    "ice_hockey|ou|大|45-55%|early": 100,
+    "ice_hockey|ou|小|55-65%|early": 100,
+    "tennis|1x2|主|40-60%|early": 100,
+    "tennis|hc|主|40-60%|early": 100,
+    "tennis|hc|客|20-40%|early": 100,
+    "tennis|hc|客|60-80%|early": 100,
+    "tennis|ou|大|40-60%|early": 100,
+    # ── 其他双正 (cap 30 试探) ──
+    "american_football|ou|大|40-60%|early": 30,
+    "american_football|ou|小|40-60%|early": 30,
+    "baseball|1x2|主|<55%|early": 30,
+    "basketball|1x2|主|<45%|early": 30,
+    "basketball|1x2|客|45-55%|early": 30,
+    "basketball|1x2|客|65-75%|early": 30,
+    "basketball|1x2|客|>75%|early": 30,
+    "basketball|hc|主|45-55%|early": 30,
+    "basketball|hc|主|55-65%|early": 30,
+    "basketball|ou|大|45-55%|early": 30,
+    "basketball|ou|大|55-65%|early": 30,
+    "basketball|ou|小|55-65%|early": 30,
+    "football|1x2|主|10-20%|early": 30,
+    "football|1x2|主|20-30%|early": 30,
+    "football|1x2|主|50-55%|early": 30,
+    "football|1x2|主|55-60%|early": 30,
+    "football|1x2|主|<10%|early": 30,
+    "football|1x2|客|10-20%|early": 30,
+    "football|1x2|客|20-30%|early": 30,
+    "football|1x2|客|40-50%|early": 30,
+    "football|1x2|客|55-60%|early": 30,
+    "football|1x2|客|<10%|early": 30,
+    "football|1x2|客|>70%|early": 30,
+    "football|1x2|平|20-30%|early": 30,
+    "football|1x2|平|30-40%|early": 30,
+    "football|hc|主|60-70%|early": 30,
+    "football|hc|客|50-55%|early": 30,
+    "football|hc|客|55-60%|early": 30,
+    "football|ou|大|55-60%|early": 30,
+    "football|ou|小|50-55%|early": 30,
+    "football|ou|小|55-60%|early": 30,
+    "ice_hockey|ou|大|55-65%|early": 30,
+    "tennis|1x2|主|20-40%|early": 30,
+    "tennis|1x2|主|<20%|early": 30,
+    "tennis|1x2|客|20-40%|early": 30,
+    "tennis|1x2|客|40-60%|early": 30,
+    "tennis|1x2|客|<20%|early": 30,
+    "tennis|hc|主|20-40%|early": 30,
+    "tennis|hc|主|60-80%|early": 30,
+    "tennis|hc|主|>80%|early": 30,
+    "tennis|hc|客|40-60%|early": 30,
+    "tennis|ou|小|40-60%|early": 30,
+}
+
 # 2026-11-28 试探格: 纸面ROI+CLV 双正但实盘ROI负(样本可能陈旧), 绕过 REAL_ROI_GATE 挂 cap 试探攒新样本。
 # 值 = "sport|sm|dr|interval|scope"。cap 在 MANUAL_OBSERVE_RELEASE_LIMITED 里配。
 TRIAL_OVERRIDE = {
@@ -1806,6 +1879,22 @@ def main():
                           "daily_stake": daily_stake, "daily_stake_date": daily_date,
                           "limit_removed": limit_removed}
         observe_release_caps[key] = cap
+    _save_obs_state(new_state)
+    # 2026-12-03 双正格子释放(最高优先级): 覆盖方向级封杀(direction_blocked)与手动拦截(observe_blocked)。
+    # 双正(CLV>0 且 BBCLV>0)的早盘格子显式释放, 实盘正 cap100 / 其他 cap30 试探。
+    for _dpk, _dpcap in DOUBLE_POSITIVE_CELLS.items():
+        _dpp = _dpk.split("|")
+        _dpe = [_dpp[0], _dpp[1], _dpp[2], _dpp[3], _dpp[4]]
+        if _dpe in observe_blocked:
+            observe_blocked.remove(_dpe)
+        if _dpe not in observe_released:
+            observe_released.append(_dpe)
+        observe_release_caps[_dpk] = _dpcap
+        _st = obs_state.get(_dpk, {})
+        new_state[_dpk] = {"first_released_at": _st.get("first_released_at") or datetime.now().isoformat(),
+                           "cap": _dpcap, "daily_stake": _st.get("daily_stake", 0),
+                           "daily_stake_date": _st.get("daily_stake_date", ""),
+                           "limit_removed": True}
     _save_obs_state(new_state)
     # 释放通知: 新释放盘口推钉钉
     if newly_released:

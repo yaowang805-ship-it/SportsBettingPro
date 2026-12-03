@@ -1,5 +1,5 @@
 {
-  "balance": 13392.53,
+  "balance": 13352.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -782,6 +782,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796328000.0,
       "created_at": "2026-12-03T13:23:17.095108+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_多哈艾阿里_阿尔萨德_大球(40)",
+      "sport": "football",
+      "league": "卡塔尔星级联赛",
+      "home_team": "多哈艾阿里",
+      "away_team": "阿尔萨德",
+      "home_cn": "多哈艾阿里",
+      "away_cn": "阿尔萨德",
+      "market": "over_under",
+      "market_type": "大球(4.0)",
+      "sub_market": "ou",
+      "line": "4.0",
+      "odds": 2.01,
+      "stake": 40,
+      "model_prob": 0.5149,
+      "ev_pct": 3.49,
+      "pin_odds": 1.9259,
+      "fair_price": 1.9421,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796311800.0,
+      "created_at": "2026-12-03T13:27:45.665204+00:00",
       "track_only": false
     }
   ],
@@ -17758,8 +17781,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-03",
-    "used": 800.0,
-    "bets": 19
+    "used": 840.0,
+    "bets": 20
   },
   "updated": null
 }
