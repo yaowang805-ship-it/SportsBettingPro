@@ -3519,9 +3519,9 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 1353.52
  },
  {
   "ts": 1796268590.979302,
@@ -3584,9 +3584,9 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null,
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 1289.56,
   "clv": -0.01
  },
  {
@@ -3621,5 +3621,71 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 0.0
+ },
+ {
+  "ts": 1796269858.4834418,
+  "match_id": 6012509,
+  "market_id": 149754089,
+  "option_type": 1,
+  "sport": 5,
+  "home": "萨马尔特·萨希塔 (印度)",
+  "away": "普拉纳夫·卡尔蒂克 (印度)",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 3.13,
+  "fair": 2.9381,
+  "ev": 6.53,
+  "spread": null,
+  "bb_ts": 1796269857.950868,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 104.35,
+  "clv": 3.78
+ },
+ {
+  "ts": 1796270003.405303,
+  "match_id": 5949711,
+  "market_id": 149863805,
+  "option_type": 4,
+  "sport": 2,
+  "home": "犹他猛犸象",
+  "away": "温尼伯喷气机",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 8.0,
+  "bsc": [
+   2,
+   3
+  ],
+  "bb_odds": 1.84,
+  "fair": 1.7394,
+  "ev": 5.78,
+  "spread": null,
+  "bb_ts": 1796270002.833343,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 261.0,
+  "clv": -11.47
  }
 ]
