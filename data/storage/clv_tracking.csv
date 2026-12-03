@@ -4115,7 +4115,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-02T12:16:41Z,tennis,World Tennis - W50 Heraklion Women Singles,Denislava Glushkova (BUL),Tina Nadine Smith (AUS),,,让盘客胜,hc,1.76,0,1.6335,7.75,0,3,1796214120,BB,pinnacle,,,ws_scan,,-1.5,6007251,,
 2026-12-02T12:26:00Z,basketball,Euroleague Women,Basket Landes (w),Athinaikos (w),,,让分主胜,hc,1.8,0,1.7501,2.85,0,4,1796236200,ALL,pinnacle,,,pin_drop,,-1.5,5292057,1,odds_changed
 2026-12-02T12:26:00Z,basketball,Euroleague Women,Basket Landes (w),Athinaikos (w),,,让分主胜,hc,1.8,0,1.7501,2.85,0,4,1796236200,ALL,pinnacle,,,drop,,-1.5,5292057,1,odds_changed
-2026-12-02T12:27:34Z,football,Mexico Liga MX-Playoff,Deportivo Toluca FC,Cruz Azul,,,和局,1x2,3.97,0,2.5982,52.8,0,3,1796263200,ALL,pinnacle,,,pin_drop,,,5998597,,
+2026-12-02T12:27:34Z,football,Mexico Liga MX-Playoff,Deportivo Toluca FC,Cruz Azul,,,和局,1x2,3.97,0,2.5982,52.8,0,3,1796263200,ALL,pinnacle,,,pin_drop,,,5998597,1,odds_changed
 2026-12-02T12:27:36Z,tennis,World Tennis - M15 Heraklion Men Singles,Patrick Foley (GBR),Kacper Knitter (POL),,,让盘客胜,hc,1.68,0,1.6335,2.85,0,3,1796225400,BB,pinnacle,,,ws_scan,,-1.5,6009339,,
 2026-12-02T12:27:49Z,tennis,World Tennis - M15 Lima Men Singles,Mattia Nannelli (ITA),Diego Giraldo (COL),,,客胜,1x2,6.05,0,5.6405,7.26,0,3,1796225400,BB,pinnacle,,,ws_scan,,,6009391,,
 2026-12-02T12:27:49Z,tennis,World Tennis - M15 Santa Cruz Men Singles,Alex Blanchar (ESP),Henry Best (GBR),,,让盘客胜,hc,1.78,0,1.6335,8.97,0,3,1796241600,BB,pinnacle,,,ws_scan,,-1.5,6008733,,
@@ -4255,7 +4255,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-02T21:11:55Z,football,AFC Champions League Two,Lion City Sailors FC,Tai Po FC,,,大球,ou,1.97,0,1.9223,2.48,0,2,1796292000,BB,pinnacle,,,ws_scan,,4.5,5481292,,
 2026-12-02T21:19:33Z,baseball,Mexican Pacific League,Aguilas de Mexicali,Jaguares de Nayarit,,,主胜,1x2,2.23,0,2.0872,6.84,0,3,1796268600,BB,pinnacle,,,ws_scan,,,5975908,,
 2026-12-02T21:36:25Z,ice_hockey,AHL,Coachella Valley Firebirds,Tucson Roadrunners,,,大分,ou,1.93,0,1.7575,9.82,0,3,1796266800,BB,pinnacle,,,ws_scan,,5.5,5913572,,
-2026-12-02T21:55:10Z,football,Mexico Liga MX-Playoff,Deportivo Toluca FC,Cruz Azul,,,小球,ou,1.87,0,1.8191,2.8,0,3,1796263200,ALL,pinnacle,,,drop,,3.0,5998597,,
+2026-12-02T21:55:10Z,football,Mexico Liga MX-Playoff,Deportivo Toluca FC,Cruz Azul,,,小球,ou,1.87,0,1.8191,2.8,0,3,1796263200,ALL,pinnacle,,,drop,,3.0,5998597,1,odds_changed
 2026-12-02T21:59:12Z,basketball,Poland Basketball League,Anwil Wloclawek,Slask Wroclaw,,,主胜,1x2,2.31,0,2.1513,7.38,0,3,1796324400,ALL,pinnacle,,,drop,,,6007154,,
 2026-12-02T21:59:12Z,basketball,Poland Basketball League,Anwil Wloclawek,Slask Wroclaw,,,主胜,1x2,2.31,0,2.1513,7.38,0,3,1796324400,ALL,pinnacle,,,ws_scan,,,6007154,,
 2026-12-02T22:01:25Z,ice_hockey,Kontinental Hockey League,Metallurg Magnitogorsk,SKA Saint Petersburg,,,大分,ou,1.87,0,1.8295,2.21,0,3,1796306400,BB,pinnacle,,,ws_scan,,5.5,5846151,,
@@ -4309,3 +4309,9 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-03T00:43:37Z,football,Spain Copa del Rey,Real Jaen CF,Valencia CF,,,让球主胜,hc,1.9,1.6024,1.6837,12.84,40,3,1796328000.0,BB,,,,push,,+1,,,
 2026-12-03T00:43:37Z,football,Spain Copa del Rey,Real Jaen CF,Valencia CF,,,主胜,1x2,4.73,3.75,4.2503,11.29,20,3,1796328000.0,FB,,,,push,,,,,
 2026-12-03T00:49:44Z,football,Jordan 1st Division,FC Maan,Sama AL Sarhan,,,让球主胜,hc,1.86,1.625,1.719,8.2,50,2,1796301000.0,BB/FB,,,,push,,+0.5,,,
+2026-12-03T01:01:27Z,football,Lebanon Premier League,Shabab AL Sahel,Tripoli AC,,,和局,1x2,3.38,0,3.1655,6.78,0,2,1796300100,ALL,pinnacle,,,ws_scan,,,5976456,,
+2026-12-03T01:07:19Z,tennis,ATP Challenger - Chisinau 2 Open,Kilian Feldbausch (SUI),Lorenzo Rottoli (ITA),,,客胜,1x2,7.65,0,6.8384,11.87,0,3,1796286600,BB,pinnacle,,,ws_scan,,,6006559,1,odds_changed
+2026-12-03T01:07:53Z,tennis,ATP Challenger - Chisinau 2 Open,Benito Sanchez Martinez (GER),Daniel Rincon (ESP),,,小分,ou,1.91,0,1.8609,2.64,0,3,1796290800,BB,pinnacle,,,ws_scan,,22.5,6006040,,
+2026-12-03T01:12:12Z,football,Spain Copa del Rey,Real Avila CF,Getafe CF,,,主胜,1x2,6.7,0,6.5664,2.03,0,3,1796320800,ALL,pinnacle,,,ws_scan,,,5976445,,
+2026-12-03T01:12:32Z,football,Spain Tercera Division,UD Mutilvera,CD Pamplona,,,让球主胜,hc,1.8,0,1.6832,6.94,0,4,1796311800,ALL,pinnacle,,,ws_scan,,-0.5,5993168,,
+2026-12-03T01:14:08Z,football,Spain Copa del Rey,Real Avila CF,Getafe CF,,,让球主胜,hc,1.93,1.7813,1.8654,3.46,30,3,1796320800.0,BB,,,,push,,+1,,,
