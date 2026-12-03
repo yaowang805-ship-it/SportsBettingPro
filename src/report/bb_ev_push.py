@@ -799,13 +799,19 @@ def _time_window(match_epoch):
     return None
 
 
-def _is_direction_blocked(sport: str, sub_market: str, designation: str, match_epoch=None) -> bool:
-    """该方向是否被方向级封杀(释放盘口里负 ROI 方向, 2026-09-03)。清单无此字段→False。"""
+def _is_direction_blocked(sport: str, sub_market: str, designation: str, match_epoch=None, odds=None, scope="early") -> bool:
+    """该方向是否被方向级封杀(释放盘口里负 ROI 方向, 2026-09-03)。清单无此字段→False。
+    2026-12-03: observe_released 显式释放格(运动|盘口|方向|概率桶)覆盖方向级封杀(粗粒度)——双正格子
+    试探释放时即便落在 客/平/ou大/hc客 封杀方向里, 只要该格显式释放就放行。"""
     rl = _load_release_list()
     if not rl:
         return False
     dr = _release_direction(designation, sub_market)
     if [sport, sub_market, dr] in rl.get("direction_blocked", []):
+        _iv = _odds_interval(odds, sport)
+        if ([sport, sub_market, dr, _iv, scope] in rl.get("observe_released", [])
+                or [sport, sub_market, dr, "*", scope] in rl.get("observe_released", [])):
+            return False  # 显式释放格覆盖方向封杀
         return True
     # 时间窗级封杀(2026-09-05): 方向整体正、但某时间窗负 ROI(如 1x2平 近场-47.5%)
     w = _time_window(match_epoch)
@@ -1909,7 +1915,8 @@ def _collect_opportunities(match, market_key):
         # 盘口级 ROI 掩盖方向级 edge(1x2整体+0.5%, 但和局+37.4% vs 主/客负)。
         # 时间窗级封杀(2026-09-05): 方向整体正但某时间窗负(如 1x2平近场-47.5%)。
         if _is_direction_blocked(match.get("sport", ""), sub_market, opp.get("designation", ""),
-                                 match.get("start_time_pin_epoch")):
+                                 match.get("start_time_pin_epoch"),
+                                 opp.get("fair_price") or bb_odds, "early"):
             continue
 
         # 2026-11-09 两端排除(对齐职业 favorite-longshot bias): 冷门<20%(favorite-longshot bias 冷门侧亏最多)
