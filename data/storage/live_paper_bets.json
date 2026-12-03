@@ -23024,9 +23024,9 @@
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 4705.12
  },
  {
   "ts": 1796333552.5959628,
@@ -23056,9 +23056,9 @@
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null,
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 4705.12,
   "clv": 0.0
  },
  {
@@ -23418,9 +23418,9 @@
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null,
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 421.46,
   "clv": 5.9
  },
  {
@@ -23484,8 +23484,75 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 133.83,
+  "clv": 5.17
+ },
+ {
+  "ts": 1796338061.0456479,
+  "match_id": 6002669,
+  "market_id": 149220900,
+  "option_type": 2,
+  "sport": 3,
+  "home": "比佳亚",
+  "away": "阿特纳斯",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   23,
+   35
+  ],
+  "bb_odds": 2.05,
+  "fair": 1.9735,
+  "ev": 3.88,
+  "spread": null,
+  "bb_ts": 1796338059.813993,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 71.41,
+  "clv": 4.34
+ },
+ {
+  "ts": 1796338083.156497,
+  "match_id": 6002669,
+  "market_id": 150148034,
+  "option_type": 1,
+  "sport": 3,
+  "home": "比佳亚",
+  "away": "阿特纳斯",
+  "designation": "让球主胜",
+  "sub": "handicap",
+  "line": -1.5,
+  "bsc": [
+   23,
+   35
+  ],
+  "bb_odds": 1.78,
+  "fair": 1.6519,
+  "ev": 7.75,
+  "spread": null,
+  "bb_ts": 1796338082.884758,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": 11.8
  }
 ]
