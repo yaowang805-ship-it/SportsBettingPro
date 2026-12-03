@@ -1,5 +1,5 @@
 {
-  "balance": 13422.53,
+  "balance": 13392.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -805,6 +805,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796313600.0,
       "created_at": "2026-12-03T04:14:38.962220+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_埃门_乌德勒支_让球主胜(+1)",
+      "sport": "football",
+      "league": "荷兰杯",
+      "home_team": "埃门",
+      "away_team": "乌德勒支",
+      "home_cn": "埃门",
+      "away_cn": "乌德勒支",
+      "market": "handicap",
+      "market_type": "让球主胜(+1)",
+      "sub_market": "hc",
+      "line": "+1",
+      "odds": 1.96,
+      "stake": 30,
+      "model_prob": 0.5319,
+      "ev_pct": 4.26,
+      "pin_odds": 1.8,
+      "fair_price": 1.8799,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796319900.0,
+      "created_at": "2026-12-03T05:20:41.193577+00:00",
       "track_only": false
     }
   ],
@@ -17661,8 +17684,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-03",
-    "used": 470.0,
-    "bets": 12
+    "used": 500.0,
+    "bets": 13
   },
   "updated": null
 }
