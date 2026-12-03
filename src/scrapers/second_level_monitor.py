@@ -38,6 +38,11 @@ COMPARISON_FILE = ROOT / "data" / "storage" / "bb_vs_pinnacle_comparison.json"
 # 让弱 edge 落在 ¥300 上限以下, 强 edge 顶格, 真正按 edge 分档。
 KELLY_FRACTION = 0.5   # 半凯利
 MAX_STAKE = 80         # 滚球单盘口上限(2026-11-01 用户明确要求: 滚球单笔≤80; 铁律, 未授权不改)
+# 2026-12-03 用户授权定向抬 cap: 滚球两个高置信格子 80→120(其余仍≤80)。key=(sport, sub, 方向, 概率桶)
+MAX_STAKE_CELL_OVERRIDE = {
+    ("football", "ou", "大", "50-55%"): 120,    # 实盘10天 +30.6%/n72(结构 lead-lag edge)
+    ("basketball", "ou", "大", "55-65%"): 120,  # 实盘10天 +6.8%/n38
+}
 
 _POLL_EXECUTOR = None  # 2026-09-24 防假死: 比价拉取线程池(lazy初始化, max_workers=2), 90s超时
 _TASK_EXECUTOR = None  # 2026-09-26 防假死: 结算/CLV/早盘WS 用独立线程池(max_workers=16), 卡住的readline不占满asyncio默认池(根治假死)
@@ -253,6 +258,31 @@ def _odds_interval(fair_or_odds, sport=None):
     if p <= 1.0:
         return "?"
     return prob_bucket(1.0 / p, sport)
+
+
+def _stake_cell_cap(sig):
+    """定向 cap 覆盖(2026-12-03): 滚球两个高置信格子 80→120, 其余回退 MAX_STAKE。
+    key 口径与 _try_live_auto_bet 一致(sport_en|sm|方向|概率桶), 方向解析同 _release_direction。"""
+    try:
+        _sport_en = BB_SPORT_EN.get(sig.get("sport_id") or (sig.get("match") or {}).get("sport"))
+        _sm = BB_SUB_TO_SM.get(sig.get("sub"))
+        _desig = sig.get("desig") or ""
+        if "大" in _desig:
+            _dr = "大"
+        elif "小" in _desig:
+            _dr = "小"
+        elif ("和" in _desig or "平" in _desig) and "客" not in _desig and "主" not in _desig:
+            _dr = "平"
+        elif "客" in _desig:
+            _dr = "客"
+        elif "主" in _desig:
+            _dr = "主"
+        else:
+            _dr = "其他"
+        _iv = _odds_interval(sig.get("fair"), _sport_en)
+        return MAX_STAKE_CELL_OVERRIDE.get((_sport_en, _sm, _dr, _iv), MAX_STAKE)
+    except Exception:
+        return MAX_STAKE
 
 
 def _dingtalk_safe(text: str) -> str:
@@ -2178,9 +2208,10 @@ class SecondLevelMonitor:
         # = 超 Kelly 数倍下冷门(方差击穿来源), 与「stake<30 不投」铁律语义相反。现在 <30 原样
         # 返回, 由调用方 _try_live_auto_bet/_try_auto_bet 的 `if stake < MIN_STAKE: return` 拦截。
         _clamp = "none"
-        if stake > MAX_STAKE:
+        _stake_cap = _stake_cell_cap(sig)
+        if stake > _stake_cap:
             _clamp = "max_cap"
-        stake = int(min(stake, MAX_STAKE))
+        stake = int(min(stake, _stake_cap))
         # 注额抖动 ×0.8~1.0(防风控): 让每注金额非恒定, 避免固定档位被风控识别为机器。
         # 2026-09-22: 冷门压额(tier cap)已取消——冷门低级别联赛可能有大溢价, 不该压额。
         stake = int(stake * random.uniform(0.8, 1.0))
