@@ -1,5 +1,5 @@
 {
-  "balance": 13622.53,
+  "balance": 13592.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -690,6 +690,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796320800.0,
       "created_at": "2026-12-03T01:14:05.007844+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_坎桑希迪纳摩_动力发电机_让球主胜(+05)",
+      "sport": "football",
+      "league": "赞比亚超级联赛",
+      "home_team": "坎桑希迪纳摩",
+      "away_team": "动力发电机",
+      "home_cn": "坎桑希迪纳摩",
+      "away_cn": "动力发电机",
+      "market": "handicap",
+      "market_type": "让球主胜(+0.5)",
+      "sub_market": "hc",
+      "line": "+0.5",
+      "odds": 1.97,
+      "stake": 30,
+      "model_prob": 0.5322,
+      "ev_pct": 4.85,
+      "pin_odds": 1.7692,
+      "fair_price": 1.8789,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796299200.0,
+      "created_at": "2026-12-03T01:20:12.755750+00:00",
       "track_only": false
     }
   ],
@@ -17531,8 +17554,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-03",
-    "used": 230.0,
-    "bets": 6
+    "used": 260.0,
+    "bets": 7
   },
   "updated": null
 }
