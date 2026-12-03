@@ -2817,7 +2817,7 @@ class SecondLevelMonitor:
                     if not _is_market_released(sport, sub_market, _league,
                                                o.get('designation', ''), _epoch, o.get('fair_price') or o.get('bb_odds')):
                         continue
-                    if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch):
+                    if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch, o.get('fair_price') or o.get('bb_odds'), 'early'):
                         continue
                     o['home_bb'] = entry.get('home_bb', '')
                     o['away_bb'] = entry.get('away_bb', '')
@@ -3038,7 +3038,7 @@ class SecondLevelMonitor:
                                                o.get('designation', ''), _epoch,
                                                o.get('fair_price') or o.get('bb_odds'), source='drop'):
                         continue
-                    if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch):
+                    if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch, o.get('fair_price') or o.get('bb_odds'), 'early'):
                         continue
                     o['home_bb'] = entry.get('home_bb', '')
                     o['away_bb'] = entry.get('away_bb', '')
@@ -3186,7 +3186,7 @@ class SecondLevelMonitor:
                     if not _is_market_released(sport, sm, _league, o.get('designation', ''), _epoch,
                                                o.get('fair_price') or o.get('bb_odds'), scope='early', source='ws'):
                         continue
-                    if _is_direction_blocked(sport, sm, o.get('designation', ''), _epoch):
+                    if _is_direction_blocked(sport, sm, o.get('designation', ''), _epoch, o.get('fair_price') or o.get('bb_odds'), 'early'):
                         continue
                     o['home_bb'] = entry.get('home_bb', '')
                     o['away_bb'] = entry.get('away_bb', '')
@@ -3273,7 +3273,7 @@ class SecondLevelMonitor:
                                                o.get('designation', ''), _epoch,
                                                o.get('fair_price') or o.get('bb_odds'), scope='early'):
                         continue
-                    if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch):
+                    if _is_direction_blocked(sport, sub_market, o.get('designation', ''), _epoch, o.get('fair_price') or o.get('bb_odds'), 'early'):
                         continue
                     o['home_bb'] = entry.get('home_bb', '')
                     o['away_bb'] = entry.get('away_bb', '')
