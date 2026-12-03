@@ -4250,11 +4250,11 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-02T20:59:06Z,tennis,World Tennis - W15 Lousada Women Singles,Elza Tomase (LAT),Mariia Makarova (RUS),,,让盘客胜,hc,1.64,0,1.5347,6.86,0,3,1796302800,BB,pinnacle,,,ws_scan,,-1.5,6012593,,
 2026-12-02T20:59:06Z,tennis,World Tennis - M25 Monastir Men Singles,Luca Potenza (ITA),Pavel Lagutin (RUS),,,主胜,1x2,3.11,0,2.9437,5.65,0,3,1796286600,BB,pinnacle,,,ws_scan,,,6011992,,
 2026-12-02T21:01:49Z,basketball,Euroleague,Fenerbahce,KK Crvena Zvezda,,,大分,ou,1.88,0,1.8218,3.2,0,2,1796319900,BB,pinnacle,,,ws_scan,,161.5,5355533,,
-2026-12-02T21:03:41Z,baseball,Mexican Pacific League,Caneros De Los Mochis,Charros de Jalisco,,,大分,ou,1.85,0,1.8057,2.45,0,3,1796265000,BB,pinnacle,,,drop,,10.5,5975911,,
+2026-12-02T21:03:41Z,baseball,Mexican Pacific League,Caneros De Los Mochis,Charros de Jalisco,,,大分,ou,1.85,0,1.8057,2.45,0,3,1796265000,BB,pinnacle,,,drop,,10.5,5975911,1,odds_changed
 2026-12-02T21:11:51Z,football,Spain Copa del Rey,Real Zaragoza,Burgos CF,,,主胜,1x2,2.38,0,2.1338,11.54,0,3,1796328000,ALL,pinnacle,,,ws_scan,,,5976439,,
 2026-12-02T21:11:55Z,football,AFC Champions League Two,Lion City Sailors FC,Tai Po FC,,,大球,ou,1.97,0,1.9223,2.48,0,2,1796292000,BB,pinnacle,,,ws_scan,,4.5,5481292,,
 2026-12-02T21:19:33Z,baseball,Mexican Pacific League,Aguilas de Mexicali,Jaguares de Nayarit,,,主胜,1x2,2.23,0,2.0872,6.84,0,3,1796268600,BB,pinnacle,,,ws_scan,,,5975908,,
-2026-12-02T21:36:25Z,ice_hockey,AHL,Coachella Valley Firebirds,Tucson Roadrunners,,,大分,ou,1.93,0,1.7575,9.82,0,3,1796266800,BB,pinnacle,,,ws_scan,,5.5,5913572,,
+2026-12-02T21:36:25Z,ice_hockey,AHL,Coachella Valley Firebirds,Tucson Roadrunners,,,大分,ou,1.93,0,1.7575,9.82,0,3,1796266800,BB,pinnacle,,,ws_scan,,5.5,5913572,1,odds_changed
 2026-12-02T21:55:10Z,football,Mexico Liga MX-Playoff,Deportivo Toluca FC,Cruz Azul,,,小球,ou,1.87,0,1.8191,2.8,0,3,1796263200,ALL,pinnacle,,,drop,,3.0,5998597,1,odds_changed
 2026-12-02T21:59:12Z,basketball,Poland Basketball League,Anwil Wloclawek,Slask Wroclaw,,,主胜,1x2,2.31,0,2.1513,7.38,0,3,1796324400,ALL,pinnacle,,,drop,,,6007154,,
 2026-12-02T21:59:12Z,basketball,Poland Basketball League,Anwil Wloclawek,Slask Wroclaw,,,主胜,1x2,2.31,0,2.1513,7.38,0,3,1796324400,ALL,pinnacle,,,ws_scan,,,6007154,,
@@ -4334,3 +4334,6 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-03T02:11:34Z,basketball,Australia NBL,Brisbane Bullets,Perth Wildcats,,,大分,ou,1.87,0,1.8293,2.22,0,3,1796288400,ALL,pinnacle,,,pin_drop,,194.5,5074449,,
 2026-12-03T02:25:45Z,football,England Premier League,Manchester City FC,Chelsea FC,,,让球主胜,hc,1.91,0,1.863,2.52,0,1,1797096600,ALL,pinnacle,,,ws_scan,,-1,5130923,,
 2026-12-03T02:48:11Z,football,Kuwait Division 1,Khaitan SC,Al Yarmouk,,,让球主胜,hc,1.82,1.6667,1.7657,3.08,50,2,1796307600.0,BB/FB,,,,push,,+0.5,,,
+2026-12-03T02:55:59Z,football,Jordan 1st Division,FC Maan,Sama AL Sarhan,,,主胜,1x2,3.74,0,3.6543,2.35,0,2,1796301000,ALL,pinnacle,,,ws_scan,,,6050023,,
+2026-12-03T03:04:42Z,tennis,World Tennis - W50 Heraklion Women Singles,Tina Nadine Smith (AUS),Martha Matoula (GRE),,,让盘客胜,hc,1.73,0,1.5347,12.73,0,3,1796288400,BB,pinnacle,,,pin_drop,,-1.5,6012568,,
+2026-12-03T03:06:39Z,football,Jordan Pro League,Al Salt,Al Arabi Irbid,,,让球主胜,hc,1.91,1.6711,1.765,8.22,50,3,1796302800.0,BB,,,,push,,-0.5,,,
