@@ -4214,7 +4214,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-02T19:09:24Z,ice_hockey,Kontinental Hockey League,Dinamo Minsk,Dynamo Moscow,,,小分,ou,1.9,0,1.7575,8.11,0,3,1796401800,BB,pinnacle,,,ws_scan,,5.0,5851374,,
 2026-12-02T19:11:43Z,football,Spain Copa del Rey,Sestao River Club,Villarreal CF,,,大球,ou,1.8,0,1.7479,2.98,0,3,1796241600,ALL,pinnacle,,,ws_scan,,3.0,5971377,,
 2026-12-02T19:12:05Z,tennis,World Tennis - M15 Islamabad Men Singles,Essa Qabazard (KUW),Dominik  Palan (CZE),,,主胜,1x2,8.5,0,8.1752,3.97,0,3,1796274000,BB,pinnacle,,,ws_scan,,,6006904,,
-2026-12-02T19:26:13Z,basketball,NBA,Milwaukee Bucks,New York Knicks,,,主胜,1x2,3.26,0,3.1039,5.03,0,1,1796259600,ALL,pinnacle,,,ws_scan,,,5458286,,
+2026-12-02T19:26:13Z,basketball,NBA,Milwaukee Bucks,New York Knicks,,,主胜,1x2,3.26,0,3.1039,5.03,0,1,1796259600,ALL,pinnacle,,,ws_scan,,,5458286,1,odds_changed
 2026-12-02T19:28:23Z,tennis,World Tennis - W15 Gurugram Women Singles,Maayan Laron (ISR),Sandeepti Singh Rao (IND),,,客胜,1x2,3.82,0,2.9487,29.55,0,3,1796274000,BB,pinnacle,,,pin_drop,,,6011904,,
 2026-12-02T19:28:23Z,tennis,World Tennis - W15 Gurugram Women Singles,Maayan Laron (ISR),Sandeepti Singh Rao (IND),,,让盘主胜,hc,1.58,0,1.3939,13.35,0,3,1796274000,BB,pinnacle,,,pin_drop,,-1.5,6011904,,
 2026-12-02T19:31:54Z,ice_hockey,NHL,Edmonton Oilers,Washington Capitals,,,大分,ou,1.79,0,1.7073,4.84,0,1,1796346000,BB,pinnacle,,,ws_scan,,6.0,5949371,1,odds_changed
@@ -4284,3 +4284,21 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-02T22:38:48Z,football,AFC Champions League Two,Adelaide United FC,BG Pathum United FC,,,大球,ou,2.0,0,1.9405,3.07,0,2,1796292000,ALL,pinnacle,,,drop,,3.0,6049826,,
 2026-12-02T22:41:50Z,basketball,Euroleague,Fenerbahce,KK Crvena Zvezda,,,客胜,1x2,3.26,0,3.1506,3.47,0,2,1796319900,BB,pinnacle,,,pin_drop,,,5355533,,
 2026-12-02T22:43:37Z,football,Spain Tercera Division,UD Mutilvera,CD Pamplona,,,让球主胜,hc,1.8,1.6098,1.6832,6.94,50,4,1796311800.0,BB/FB,,,,push,,-0.5,,,
+2026-12-02T22:46:01Z,football,England Premier League,Coventry City,Aston Villa FC,,,小球,ou,2.03,0,1.9315,5.1,0,1,1797179400,ALL,pinnacle,,,ws_scan,,3.0,6135811,,
+2026-12-02T22:46:10Z,basketball,Qatar Basketball League,Al Ahli Qatar,Al Wakrah,,,让分客胜,hc,1.81,0,1.7168,5.43,0,3,1796317200,ALL,pinnacle,,,ws_scan,,-1.5,6107411,,
+2026-12-02T22:52:03Z,basketball,NBA,Boston Celtics,Charlotte Hornets,,,小分,ou,1.94,0,1.8847,2.94,0,1,1796257800,ALL,pinnacle,,,ws_scan,,206.5,5458291,1,odds_changed
+2026-12-02T22:57:05Z,basketball,NBA,Detroit Pistons,Memphis Grizzlies,,,让分主胜,hc,1.89,0,1.8334,3.09,0,1,1796256000,ALL,pinnacle,,,ws_scan,,-2.5,5458284,1,odds_changed
+2026-12-02T22:57:38Z,tennis,World Tennis - M15 Santa Cruz Men Singles,Pedro Liborio (POR),Valentin Guadagno (ARG),,,客胜,1x2,3.44,0,3.3158,3.75,0,3,1796317200,BB,pinnacle,,,ws_scan,,,6008459,,
+2026-12-02T23:04:25Z,tennis,World Tennis - W15 Monastir Women Singles,Angelica Raggi (ITA),Cindy Langlais (FRA),,,客胜,1x2,2.71,0,2.4794,9.3,0,3,1796290200,BB,pinnacle,,,ws_scan,,,6012668,,
+2026-12-02T23:04:25Z,tennis,World Tennis - M15 Monastir Men Singles,Tudor Batin (ROU),Daniele Rapagnetta (ITA),,,主胜,1x2,3.27,0,3.105,5.31,0,3,1796288400,BB,pinnacle,,,ws_scan,,,6012928,,
+2026-12-02T23:10:19Z,tennis,World Tennis - M15 Gwalior Men Singles,Saheb Sodhi (IND),Grigoriy Lomakin (KAZ),,,让盘客胜,hc,1.82,0,1.5347,18.59,0,3,1796277600,BB,pinnacle,,,pin_drop,,-1.5,6012518,,
+2026-12-02T23:11:34Z,football,Nicaragua Primera Division-Playoff,UNAN Managua,Managua FC,,,和局,1x2,5.05,0,4.6553,8.48,0,2,1796256000,ALL,pinnacle,,,drop,,,6003633,,
+2026-12-02T23:14:38Z,tennis,World Tennis - M15 Santa Cruz Men Singles,Felipe De Dios (ARG),Leon Achurra Correa (CHI),,,客胜,1x2,7.75,0,7.0007,10.7,0,3,1796317200,BB,pinnacle,,,ws_scan,,,6008439,,
+2026-12-02T23:15:00Z,football,England Premier League,Ipswich Town,Newcastle United FC,,,和局,1x2,3.94,0,3.8163,3.24,0,1,1797087600,ALL,pinnacle,,,ws_scan,,,6135803,,
+2026-12-02T23:17:57Z,football,England Premier League,Liverpool FC,Leeds United,,,和局,1x2,4.08,0,2.6139,56.09,0,1,1797087600,ALL,pinnacle,,,pin_drop,,,5130926,,
+2026-12-02T23:18:29Z,football,England Premier League,Fulham FC,Brentford FC,,,和局,1x2,3.77,0,2.4896,51.43,0,1,1797087600,ALL,pinnacle,,,pin_drop,,,5130921,,
+2026-12-02T23:19:00Z,football,England Premier League,Coventry City,Aston Villa FC,,,和局,1x2,4.01,0,2.6046,53.96,0,1,1797179400,ALL,pinnacle,,,pin_drop,,,5130906,,
+2026-12-02T23:32:44Z,tennis,World Tennis - W15 Gurugram Women Singles,Zeel Desai (IND),Jensi Dipakbhai Kanabar (IND),,,主胜,1x2,3.74,0,3.606,3.72,0,3,1796274000,BB,pinnacle,,,ws_scan,,,6011905,,
+2026-12-02T23:51:37Z,basketball,NBA,San Antonio Spurs,Toronto Raptors,,,大分,ou,1.89,0,1.8343,3.04,0,1,1796259600,ALL,pinnacle,,,pin_drop,,212.5,5458295,,
+2026-12-03T00:05:16Z,tennis,World Tennis - W50 Selva Gardena Women Singles,Iryna Shymanovich (BLR),Alessandra Mazzola (ITA),,,客胜,1x2,3.47,0,3.3716,2.92,0,3,1796302800,BB,pinnacle,,,pin_drop,,,6012456,,
+2026-12-03T00:11:34Z,football,Spain Copa del Rey,CD Coria,Malaga CF,,,让球主胜,hc,2.03,1.8772,1.9461,4.31,30,3,1796328000.0,BB,,,,push,,+0.5,,,
