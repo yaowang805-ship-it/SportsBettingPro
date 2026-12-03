@@ -4231,8 +4231,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-02T20:18:12Z,tennis,World Tennis - W15 Gurugram Women Singles,Zeel Desai (IND),Jensi Dipakbhai Kanabar (IND),,,让盘客胜,hc,1.62,0,1.5347,5.56,0,3,1796274000,BB,pinnacle,,,ws_scan,,-1.5,6011905,,
 2026-12-02T20:18:12Z,tennis,World Tennis - M15 Gwalior Men Singles,Om Verma (IND),Rohan Mehra (IND),,,让盘客胜,hc,1.64,0,1.5347,6.86,0,3,1796272200,BB,pinnacle,,,ws_scan,,-1.5,6012510,,
 2026-12-02T20:19:18Z,football,AFC Champions League Two,Kitchee SC,Kuching City FC,,,大球,ou,2.0,0,1.9435,2.91,0,2,1796300100,ALL,pinnacle,,,ws_scan,,3.0,5481294,,
-2026-12-02T20:28:00Z,tennis,World Tennis - M15 Islamabad Men Singles,Sena Okabe (JPN),Muhammad Shoaib (PAK),,,让盘客胜,hc,1.62,0,1.5347,5.56,0,3,1796274000,BB,pinnacle,,,ws_scan,,-1.5,6012521,,
-2026-12-02T20:28:00Z,tennis,World Tennis - M15 Islamabad Men Singles,Sena Okabe (JPN),Muhammad Shoaib (PAK),,,大分,ou,1.63,0,1.5936,2.28,0,3,1796274000,BB,pinnacle,,,ws_scan,,8.5,6012521,,
+2026-12-02T20:28:00Z,tennis,World Tennis - M15 Islamabad Men Singles,Sena Okabe (JPN),Muhammad Shoaib (PAK),,,让盘客胜,hc,1.62,0,1.5347,5.56,0,3,1796274000,BB,pinnacle,,,ws_scan,,-1.5,6012521,1,odds_changed
+2026-12-02T20:28:00Z,tennis,World Tennis - M15 Islamabad Men Singles,Sena Okabe (JPN),Muhammad Shoaib (PAK),,,大分,ou,1.63,0,1.5936,2.28,0,3,1796274000,BB,pinnacle,,,ws_scan,,8.5,6012521,1,odds_changed
 2026-12-02T20:29:47Z,football,Jordan Pro League,Al Salt,Al Arabi Irbid,,,客胜,1x2,4.4,0,4.2603,3.28,0,3,1796302800,ALL,pinnacle,,,ws_scan,,,5976459,,
 2026-12-02T20:34:03Z,ice_hockey,NHL,New York Rangers,San Jose Sharks,,,大分,ou,2.0,0,1.8985,5.35,0,1,1796342400,BB,pinnacle,,,ws_scan,,6.0,5949367,,
 2026-12-02T20:34:03Z,ice_hockey,NHL,Carolina Hurricanes,Columbus Blue Jackets,,,大分,ou,1.97,0,1.8896,4.26,0,1,1796342400,BB,pinnacle,,,ws_scan,,6.0,5949365,,
@@ -4331,3 +4331,6 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-03T01:41:38Z,football,Jordan 1st Division,Jerash SC,Amman FC,,,主胜,1x2,2.35,0,2.111,11.32,0,2,1796301000,ALL,pinnacle,,,ws_scan,,,5939486,1,odds_changed
 2026-12-03T01:42:08Z,football,Jordan 1st Division,Jerash SC,Amman FC,,,主胜,1x2,2.42,1.7937,1.9951,21.29,50,2,1796301000.0,FB,,,,push,,,,,
 2026-12-03T01:56:07Z,football,Spain Copa del Rey,Real Jaen CF,Valencia CF,,,让球主胜,hc,1.8,1.6579,1.7385,3.53,50,3,1796328000.0,BB,,,,push,,+1,,,
+2026-12-03T02:11:34Z,basketball,Australia NBL,Brisbane Bullets,Perth Wildcats,,,大分,ou,1.87,0,1.8293,2.22,0,3,1796288400,ALL,pinnacle,,,pin_drop,,194.5,5074449,,
+2026-12-03T02:25:45Z,football,England Premier League,Manchester City FC,Chelsea FC,,,让球主胜,hc,1.91,0,1.863,2.52,0,1,1797096600,ALL,pinnacle,,,ws_scan,,-1,5130923,,
+2026-12-03T02:48:11Z,football,Kuwait Division 1,Khaitan SC,Al Yarmouk,,,让球主胜,hc,1.82,1.6667,1.7657,3.08,50,2,1796307600.0,BB/FB,,,,push,,+0.5,,,
