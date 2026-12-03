@@ -23100,16 +23100,20 @@
   "spread": null,
   "bb_ts": 1796333552.199562,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 46.2,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": 1,
   "clv_anchor": "drop",
-  "clv_elapsed_s": 4705.12
+  "clv_elapsed_s": 4705.12,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1796333552.5959628,
@@ -23132,9 +23136,9 @@
   "spread": null,
   "bb_ts": 1796333552.199562,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 62.5,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -23142,7 +23146,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 4705.12,
-  "clv": 0.0
+  "clv": 0.0,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1796333933.6386719,
@@ -23165,16 +23173,20 @@
   "spread": null,
   "bb_ts": 1796333932.9160929,
   "stake": 110,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -110.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": 1,
   "clv_anchor": "drop",
-  "clv_elapsed_s": 17.78
+  "clv_elapsed_s": 17.78,
+  "final_score": [
+   89,
+   64
+  ]
  },
  {
   "ts": 1796334043.610102,
@@ -24029,5 +24041,71 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 109.93,
   "clv": 6.22
+ },
+ {
+  "ts": 1796340815.0728378,
+  "match_id": 6006171,
+  "market_id": 150155723,
+  "option_type": 2,
+  "sport": 1,
+  "home": "布罗基",
+  "away": "莫恩戈塔波",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": -1.0,
+  "bsc": [
+   0,
+   1
+  ],
+  "bb_odds": 1.82,
+  "fair": 1.7128,
+  "ev": 6.26,
+  "spread": null,
+  "bb_ts": 1796340814.873705,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -46.4
+ },
+ {
+  "ts": 1796340978.129659,
+  "match_id": 6002669,
+  "market_id": 150147899,
+  "option_type": 2,
+  "sport": 3,
+  "home": "比佳亚",
+  "away": "阿特纳斯",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": -1.5,
+  "bsc": [
+   59,
+   67
+  ],
+  "bb_odds": 1.96,
+  "fair": 1.8447,
+  "ev": 6.25,
+  "spread": null,
+  "bb_ts": 1796340977.554531,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -12.07
  }
 ]
