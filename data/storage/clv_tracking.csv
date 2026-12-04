@@ -4643,7 +4643,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-03T18:07:10Z,basketball,Euroleague,Besiktas JK,Panathinaikos BC,,,主胜,1x2,2.91,0,2.7316,6.53,0,2,1796403600,ALL,pinnacle,,,ws_scan,,,5355397,,
 2026-12-03T18:08:00Z,basketball,Lithuania LKL Basketball,BC Jonava,Taurage,,,让分主胜,hc,1.85,0,1.7401,6.32,0,2,1796482800,BB,pinnacle,,,ws_scan,,-1.5,6009395,,
 2026-12-03T18:08:00Z,basketball,Norway BLNO Basketball League,Centrum Tigers Oslo,Baerums Verk Defenders,,,让分客胜,hc,1.88,0,1.7528,7.25,0,3,1796482800,ALL,pinnacle,,,ws_scan,,-1.5,5304963,1,odds_changed
-2026-12-03T18:19:46Z,basketball,Bulgaria NBL,Minyor 2015,BC Spartak Pleven,,,让分主胜,hc,1.93,0,1.8129,6.46,0,3,1796486400,BB,pinnacle,,,ws_scan,,-1.5,5987645,,
+2026-12-03T18:19:46Z,basketball,Bulgaria NBL,Minyor 2015,BC Spartak Pleven,,,让分主胜,hc,1.93,0,1.8129,6.46,0,3,1796486400,BB,pinnacle,,,ws_scan,,-1.5,5987645,1,odds_changed
 2026-12-03T18:21:03Z,football,Spain LaLiga,Malaga CF,FC Barcelona,,,主胜,1x2,15.6,0,11.4921,35.75,0,1,1797096600,ALL,pinnacle,,,pin_drop,,,5192428,,
 2026-12-03T18:21:03Z,football,Spain LaLiga,Malaga CF,FC Barcelona,,,和局,1x2,8.8,0,4.0439,117.61,0,1,1797096600,ALL,pinnacle,,,pin_drop,,,5192428,,
 2026-12-03T18:32:45Z,basketball,Eurocup Women,Basket Lattes Montpellier (w),AZS AJP Gorzow Wielkopolski (w),,,客胜,1x2,2.49,0,2.4021,3.66,0,4,1796324400,ALL,pinnacle,,,ws_scan,,,5401009,1,odds_changed
@@ -4799,3 +4799,9 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-04T01:23:22Z,tennis,WTA - Angers Open,Sonay Kartal (GBR),Clara Burel (FRA),,,大分,ou,1.8,1.6993,1.7381,3.56,30,2,1796405400.0,BB/FB,,,,push,,20.5,,,
 2026-12-04T01:23:55Z,ice_hockey,Kontinental Hockey League,Lokomotiv Yaroslavl,Severstal Cherepovets,,,小分,ou,1.78,1.6369,1.7032,4.51,30,3,1796400000.0,BB/FB,,,,push,,5.0,,,
 2026-12-04T01:23:55Z,ice_hockey,Kontinental Hockey League,Dinamo Minsk,Dynamo Moscow,,,小分,ou,1.9,1.7143,1.8235,4.2,30,3,1796401800.0,BB/FB,,,,push,,5.0,,,
+2026-12-04T01:29:28Z,tennis,WTA - Angers Open,Weronika Falkowska (POL),Teodora Kostovic (SRB),,,让盘客胜,hc,1.91,1.1555,1.6041,19.07,30,2,1796410800.0,BB/FB,,,,push,,-1.5,,,
+2026-12-04T01:29:28Z,football,Indian Super League,Odisha FC,Bengaluru FC,,,和局,1x2,3.74,2.41,2.5302,47.81,10,2,1796383800.0,FB,,,,push,,,,,
+2026-12-04T01:29:28Z,football,Indonesia Super League,Dewa United,Madura United,,,和局,1x2,5.0,2.78,2.9701,68.34,10,2,1796385600.0,BB,,,,push,,,,,
+2026-12-04T01:29:28Z,football,Belgium Cup,Union Saint Gilloise,KVC Westerlo,,,和局,1x2,7.0,3.23,3.2552,115.04,10,3,1796414400.0,BB,,,,push,,,,,
+2026-12-04T01:29:28Z,football,England National League,Wealdstone FC,Woking FC,,,和局,1x2,3.62,2.39,2.5107,44.18,10,3,1796413500.0,BB,,,,push,,,,,
+2026-12-04T01:29:28Z,football,Switzerland Challenge League,FC Stade Nyonnais,SC Kriens,,,和局,1x2,4.09,2.63,2.7882,46.69,10,3,1796411700.0,FB,,,,push,,,,,

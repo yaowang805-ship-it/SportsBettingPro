@@ -1,5 +1,5 @@
 {
-  "balance": 12912.53,
+  "balance": 12882.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1150,6 +1150,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796405400.0,
       "created_at": "2026-12-04T01:23:21.315238+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_圣吉罗斯_韦斯特洛_和局",
+      "sport": "football",
+      "league": "比利时杯",
+      "home_team": "圣吉罗斯",
+      "away_team": "韦斯特洛",
+      "home_cn": "圣吉罗斯",
+      "away_cn": "韦斯特洛",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 7.0,
+      "stake": 10,
+      "model_prob": 0.3072,
+      "ev_pct": 115.04,
+      "pin_odds": 3.23,
+      "fair_price": 3.2552,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796414400.0,
+      "created_at": "2026-12-04T01:29:27.943682+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_威尔德斯通_禾京_和局",
+      "sport": "football",
+      "league": "英格兰足球议会全国联赛",
+      "home_team": "威尔德斯通",
+      "away_team": "禾京",
+      "home_cn": "威尔德斯通",
+      "away_cn": "禾京",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.62,
+      "stake": 10,
+      "model_prob": 0.3983,
+      "ev_pct": 44.18,
+      "pin_odds": 2.39,
+      "fair_price": 2.5107,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796413500.0,
+      "created_at": "2026-12-04T01:29:27.943759+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_尼奈斯_克里恩斯_和局",
+      "sport": "football",
+      "league": "瑞士挑战联赛",
+      "home_team": "尼奈斯",
+      "away_team": "克里恩斯",
+      "home_cn": "尼奈斯",
+      "away_cn": "克里恩斯",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.09,
+      "stake": 10,
+      "model_prob": 0.3587,
+      "ev_pct": 46.69,
+      "pin_odds": 2.63,
+      "fair_price": 2.7882,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796411700.0,
+      "created_at": "2026-12-04T01:29:27.943829+00:00",
       "track_only": false
     }
   ],
@@ -18171,8 +18240,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-04",
-    "used": 450.0,
-    "bets": 13
+    "used": 480.0,
+    "bets": 16
   },
   "updated": null
 }
