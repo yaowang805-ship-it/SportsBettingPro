@@ -1,5 +1,5 @@
 {
-  "balance": 13062.53,
+  "balance": 13032.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1035,6 +1035,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796385600.0,
       "created_at": "2026-12-03T23:39:56.237324+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_哥里迪拉_斯帕里_让球主胜(-05)",
+      "sport": "football",
+      "league": "格鲁吉亚甲级联赛",
+      "home_team": "哥里迪拉",
+      "away_team": "斯帕里",
+      "home_cn": "哥里迪拉",
+      "away_cn": "斯帕里",
+      "market": "handicap",
+      "market_type": "让球主胜(-0.5)",
+      "sub_market": "hc",
+      "line": "-0.5",
+      "odds": 1.89,
+      "stake": 30,
+      "model_prob": 0.5548,
+      "ev_pct": 4.86,
+      "pin_odds": 1.7299,
+      "fair_price": 1.8024,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796376600.0,
+      "created_at": "2026-12-04T00:05:14.281030+00:00",
       "track_only": false
     }
   ],
@@ -18056,8 +18079,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-04",
-    "used": 300.0,
-    "bets": 8
+    "used": 330.0,
+    "bets": 9
   },
   "updated": null
 }
