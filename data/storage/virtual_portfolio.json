@@ -1,5 +1,5 @@
 {
-  "balance": 13002.53,
+  "balance": 12942.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1081,6 +1081,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796409000.0,
       "created_at": "2026-12-04T01:00:30.942914+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_沃罗尼卡福尔科夫斯卡_特奥多拉·科斯托维奇_让盘客胜(-15)",
+      "sport": "tennis",
+      "league": "WTA - 昂热公开赛",
+      "home_team": "沃罗尼卡.福尔科夫斯卡",
+      "away_team": "特奥多拉·科斯托维奇",
+      "home_cn": "沃罗尼卡.福尔科夫斯卡",
+      "away_cn": "特奥多拉·科斯托维奇",
+      "market": "handicap",
+      "market_type": "让盘客胜(-1.5)",
+      "sub_market": "hc",
+      "line": "-1.5",
+      "odds": 1.91,
+      "stake": 30,
+      "model_prob": 0.6234,
+      "ev_pct": 19.07,
+      "pin_odds": 1.1546,
+      "fair_price": 1.6041,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796410800.0,
+      "created_at": "2026-12-04T01:20:16.390287+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_沃罗尼卡福尔科夫斯卡_特奥多拉·科斯托维奇_大分(205)",
+      "sport": "tennis",
+      "league": "WTA - 昂热公开赛",
+      "home_team": "沃罗尼卡.福尔科夫斯卡",
+      "away_team": "特奥多拉·科斯托维奇",
+      "home_cn": "沃罗尼卡.福尔科夫斯卡",
+      "away_cn": "特奥多拉·科斯托维奇",
+      "market": "over_under",
+      "market_type": "大分(20.5)",
+      "sub_market": "ou",
+      "line": "20.5",
+      "odds": 1.79,
+      "stake": 30,
+      "model_prob": 0.5765,
+      "ev_pct": 3.19,
+      "pin_odds": 1.6944,
+      "fair_price": 1.7347,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796410800.0,
+      "created_at": "2026-12-04T01:20:16.390354+00:00",
       "track_only": false
     }
   ],
@@ -18102,8 +18148,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-04",
-    "used": 360.0,
-    "bets": 10
+    "used": 420.0,
+    "bets": 12
   },
   "updated": null
 }
