@@ -1,5 +1,5 @@
 {
-  "balance": 12982.53,
+  "balance": 12932.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1150,6 +1150,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796460000.0,
       "created_at": "2026-12-04T14:05:28.455474+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_卡尔加里火焰_华盛顿首都_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "卡尔加里火焰",
+      "away_team": "华盛顿首都",
+      "home_cn": "卡尔加里火焰",
+      "away_cn": "华盛顿首都",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 1.92,
+      "stake": 40,
+      "model_prob": 0.543,
+      "ev_pct": 4.26,
+      "pin_odds": 1.8,
+      "fair_price": 1.8416,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796502600.0,
+      "created_at": "2026-12-04T22:40:40.928983+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_辛卓老虎_贝鲁姆_小分(1775)",
+      "sport": "basketball",
+      "league": "挪威BLNO篮球联赛",
+      "home_team": "辛卓老虎",
+      "away_team": "贝鲁姆",
+      "home_cn": "辛卓老虎",
+      "away_cn": "贝鲁姆",
+      "market": "over_under",
+      "market_type": "小分(177.5)",
+      "sub_market": "ou",
+      "line": "177.5",
+      "odds": 1.84,
+      "stake": 10,
+      "model_prob": 0.5667,
+      "ev_pct": 4.27,
+      "pin_odds": 1.6369,
+      "fair_price": 1.7647,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796482800.0,
+      "created_at": "2026-12-04T22:40:40.929027+00:00",
       "track_only": false
     }
   ],
@@ -18215,9 +18261,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-04",
-    "used": 510.0,
-    "bets": 17
+    "date": "2026-12-05",
+    "used": 50.0,
+    "bets": 2
   },
   "updated": null
 }
