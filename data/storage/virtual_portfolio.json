@@ -1,5 +1,5 @@
 {
-  "balance": 12332.53,
+  "balance": 12292.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2024,6 +2024,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796482800.0,
       "created_at": "2026-12-04T22:46:21.080162+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_彼德堡联_牛津联_让球主胜(+05)",
+      "sport": "football",
+      "league": "英格兰甲级联赛",
+      "home_team": "彼德堡联",
+      "away_team": "牛津联",
+      "home_cn": "彼德堡联",
+      "away_cn": "牛津联",
+      "market": "handicap",
+      "market_type": "让球主胜(+0.5)",
+      "sub_market": "hc",
+      "line": "+0.5",
+      "odds": 1.83,
+      "stake": 40,
+      "model_prob": 0.5937,
+      "ev_pct": 8.64,
+      "pin_odds": 1.641,
+      "fair_price": 1.6844,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796482800.0,
+      "created_at": "2026-12-04T23:51:16.381533+00:00",
       "track_only": false
     }
   ],
@@ -19090,8 +19113,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-05",
-    "used": 650.0,
-    "bets": 38
+    "used": 690.0,
+    "bets": 39
   },
   "updated": null
 }
