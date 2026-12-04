@@ -1,5 +1,5 @@
 {
-  "balance": 12932.53,
+  "balance": 12892.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1196,6 +1196,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796482800.0,
       "created_at": "2026-12-04T22:40:40.929027+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_温哥华加人_水牛城军刀_大分(65)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "温哥华加人",
+      "away_team": "水牛城军刀",
+      "home_cn": "温哥华加人",
+      "away_cn": "水牛城军刀",
+      "market": "over_under",
+      "market_type": "大分(6.5)",
+      "sub_market": "ou",
+      "line": "6.5",
+      "odds": 2.03,
+      "stake": 40,
+      "model_prob": 0.535,
+      "ev_pct": 8.6,
+      "pin_odds": 1.8264,
+      "fair_price": 1.8693,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796436000.0,
+      "created_at": "2026-12-04T22:42:03.591137+00:00",
       "track_only": false
     }
   ],
@@ -18262,8 +18285,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-05",
-    "used": 50.0,
-    "bets": 2
+    "used": 90.0,
+    "bets": 3
   },
   "updated": null
 }
