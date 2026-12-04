@@ -52234,9 +52234,9 @@
   "spread": null,
   "bb_ts": 1796416876.374274,
   "stake": 20,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -20.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -52246,7 +52246,11 @@
   "clv_elapsed_s": 9.07,
   "clv": -40.47,
   "_not_found": 3,
-  "_unresolvable": true
+  "_unresolvable": true,
+  "final_score": [
+   99,
+   104
+  ]
  },
  {
   "ts": 1796416900.374486,
@@ -52269,9 +52273,9 @@
   "spread": null,
   "bb_ts": 1796416899.54804,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -52281,7 +52285,11 @@
   "clv_elapsed_s": 15.97,
   "clv": 2.98,
   "_not_found": 3,
-  "_unresolvable": true
+  "_unresolvable": true,
+  "final_score": [
+   1,
+   1
+  ]
  },
  {
   "ts": 1796416941.651582,
@@ -52304,9 +52312,9 @@
   "spread": null,
   "bb_ts": 1796416940.10109,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -52315,7 +52323,11 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 8.22,
-  "_not_found": 2
+  "_not_found": 2,
+  "final_score": [
+   102,
+   107
+  ]
  },
  {
   "ts": 1796417008.9735649,
@@ -52338,9 +52350,9 @@
   "spread": null,
   "bb_ts": 1796417007.852961,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -60.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -52349,7 +52361,11 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 37.82,
   "clv": -5.5,
-  "_not_found": 1
+  "_not_found": 1,
+  "final_score": [
+   1,
+   1
+  ]
  },
  {
   "ts": 1796417126.5647528,
@@ -54093,7 +54109,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": 4.41
  },
  {
   "ts": 1796424243.055083,
