@@ -1,5 +1,5 @@
 {
-  "balance": 12942.53,
+  "balance": 12912.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1127,6 +1127,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796410800.0,
       "created_at": "2026-12-04T01:20:16.390354+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_索奈卡塔尔_克拉拉伯尔_大分(205)",
+      "sport": "tennis",
+      "league": "WTA - 昂热公开赛",
+      "home_team": "索奈.卡塔尔",
+      "away_team": "克拉拉.伯尔",
+      "home_cn": "索奈.卡塔尔",
+      "away_cn": "克拉拉.伯尔",
+      "market": "over_under",
+      "market_type": "大分(20.5)",
+      "sub_market": "ou",
+      "line": "20.5",
+      "odds": 1.8,
+      "stake": 30,
+      "model_prob": 0.5753,
+      "ev_pct": 3.56,
+      "pin_odds": 1.6993,
+      "fair_price": 1.7381,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796405400.0,
+      "created_at": "2026-12-04T01:23:21.315238+00:00",
       "track_only": false
     }
   ],
@@ -18148,8 +18171,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-04",
-    "used": 420.0,
-    "bets": 12
+    "used": 450.0,
+    "bets": 13
   },
   "updated": null
 }
