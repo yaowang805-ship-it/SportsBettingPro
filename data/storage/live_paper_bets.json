@@ -54490,9 +54490,9 @@
   "spread": null,
   "bb_ts": 1796424805.642721,
   "stake": 30,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -30.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -54500,7 +54500,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 0.84
+  "clv": 0.84,
+  "final_score": [
+   50,
+   43
+  ]
  },
  {
   "ts": 1796424867.494315,
@@ -54523,9 +54527,9 @@
   "spread": null,
   "bb_ts": 1796424866.9754188,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -54533,7 +54537,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 7.25
+  "clv": 7.25,
+  "final_score": [
+   3,
+   2
+  ]
  },
  {
   "ts": 1796424959.4955678,
@@ -56414,5 +56422,38 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -10.2
+ },
+ {
+  "ts": 1796432024.884341,
+  "match_id": 5617594,
+  "market_id": 150526042,
+  "option_type": 2,
+  "sport": 3,
+  "home": "TEC MTY托卢卡",
+  "away": "蒙特雷科技大学圣达菲分校",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": 5.5,
+  "bsc": [
+   47,
+   37
+  ],
+  "bb_odds": 1.84,
+  "fair": 1.7312,
+  "ev": 6.28,
+  "spread": null,
+  "bb_ts": 1796431999.1814241,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -19.47
  }
 ]
