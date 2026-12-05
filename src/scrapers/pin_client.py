@@ -393,10 +393,22 @@ class PinWSClient:
                     dg = p.get("designation")
                     out["ml"][dg] = _am_to_dec(p.get("price"))
             elif mtype == "spread":
+                # 2026-12-05 修符号翻转 bug: Pin 让球盘 home/away 各带 points 且符号相反
+                # (home points=主队让分线, away points=客队让分线=-home points)。
+                # 之前取「第一个有 points 的 price」, 而 WS 帧第一个常是 away → key/hdp 整体取反,
+                # 下游 _select_line 按翻转 key 匹配到反方向线(主让↔主受让), 系统性假 EV + 下错方向
+                # (实测 1729 场全线翻转, Morais vs Jade 客胜-1.5 被配成受让1.5 的 1.15 即此 bug)。
+                # 改为取 home 侧的 points, 对齐 REST 原生 periods 的 hdp key(正=主队受让, 负=主队让)。
                 line = None
                 for p in prices:
-                    if p.get("points") is not None:
+                    if p.get("designation") == "home" and p.get("points") is not None:
                         line = p["points"]
+                        break
+                if line is None:  # 兜底: 无 home designation(异常)退回第一个有 points 的
+                    for p in prices:
+                        if p.get("points") is not None:
+                            line = p["points"]
+                            break
                 if line is not None:
                     # 2026-11-04 补 hdp: 对齐 REST 原生 periods 结构(pinnacle_fair_price 用 o.get('hdp') 取线值),
                     # 之前 WS 归一化内层 dict 无 hdp → line 恒 None → 早盘 hc 被静默丢弃 / 滚球线校验被跳过
