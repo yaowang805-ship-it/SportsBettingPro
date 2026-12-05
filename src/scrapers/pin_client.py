@@ -404,10 +404,10 @@ class PinWSClient:
                     if p.get("designation") == "home" and p.get("points") is not None:
                         line = p["points"]
                         break
-                if line is None:  # 兜底: 无 home designation(异常)退回第一个有 points 的
+                if line is None:  # 兜底: 无 home designation(异常)。取第一个 points，若明确是 away 侧则取反
                     for p in prices:
                         if p.get("points") is not None:
-                            line = p["points"]
+                            line = -p["points"] if p.get("designation") == "away" else p["points"]
                             break
                 if line is not None:
                     # 2026-11-04 补 hdp: 对齐 REST 原生 periods 结构(pinnacle_fair_price 用 o.get('hdp') 取线值),
