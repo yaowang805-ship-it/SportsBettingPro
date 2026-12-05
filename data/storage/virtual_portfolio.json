@@ -1,5 +1,5 @@
 {
-  "balance": 12502.53,
+  "balance": 12442.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1932,6 +1932,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796499000.0,
       "created_at": "2026-12-05T02:53:43.924680+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_真果汁_阿内特加登斯_大球(30)",
+      "sport": "football",
+      "league": "牙买加超级联赛",
+      "home_team": "真果汁",
+      "away_team": "阿内特加登斯",
+      "home_cn": "真果汁",
+      "away_cn": "阿内特加登斯",
+      "market": "over_under",
+      "market_type": "大球(3.0)",
+      "sub_market": "ou",
+      "line": "3.0",
+      "odds": 1.97,
+      "stake": 40,
+      "model_prob": 0.5233,
+      "ev_pct": 3.08,
+      "pin_odds": 1.8333,
+      "fair_price": 1.9111,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796587200.0,
+      "created_at": "2026-12-05T22:40:04.027613+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_中央德国_艾巴柏林_大分(1705)",
+      "sport": "basketball",
+      "league": "德国篮球甲级联赛",
+      "home_team": "中央德国",
+      "away_team": "艾巴柏林",
+      "home_cn": "中央德国",
+      "away_cn": "艾巴柏林",
+      "market": "over_under",
+      "market_type": "大分(170.5)",
+      "sub_market": "ou",
+      "line": "170.5",
+      "odds": 1.86,
+      "stake": 10,
+      "model_prob": 0.5774,
+      "ev_pct": 7.4,
+      "pin_odds": 1.7092,
+      "fair_price": 1.7318,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796565600.0,
+      "created_at": "2026-12-05T22:40:04.027696+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_喀山尤尼克斯_库班火车头_大分(1715)",
+      "sport": "basketball",
+      "league": "VTB联合联赛",
+      "home_team": "喀山尤尼克斯",
+      "away_team": "库班火车头",
+      "home_cn": "喀山尤尼克斯",
+      "away_cn": "库班火车头",
+      "market": "over_under",
+      "market_type": "大分(171.5)",
+      "sub_market": "ou",
+      "line": "171.5",
+      "odds": 1.8,
+      "stake": 10,
+      "model_prob": 0.5773,
+      "ev_pct": 3.91,
+      "pin_odds": 1.6536,
+      "fair_price": 1.7322,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796558400.0,
+      "created_at": "2026-12-05T22:40:04.027733+00:00",
       "track_only": false
     }
   ],
@@ -19117,9 +19186,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-05",
-    "used": 860.0,
-    "bets": 60
+    "date": "2026-12-06",
+    "used": 60.0,
+    "bets": 3
   },
   "updated": null
 }
