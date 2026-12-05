@@ -21,43 +21,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-import numpy as np
 
 STORAGE = ROOT / 'data' / 'storage'
 WIDE_CSV = STORAGE / 'calibration_wide.csv'
 DEST = STORAGE / 'fair_calibration_prematch.json'
-
-MIN_TOTAL = 400     # 每盘口已结算样本 ≥400(8 桶 × 50) 才拟合
-MIN_BUCKET = 50     # 每桶最少样本
-N_BINS = 8
-
-
-def empirical_calibrate(p, y, n_bins=N_BINS):
-    """分桶经验校准(与 refit_power_devig 同款): 分位数分桶 + 单调约束(PAV) + 滑动平均(窗3)。"""
-    rows = sorted(zip(p, y))
-    p = np.array([r[0] for r in rows])
-    y = np.array([r[1] for r in rows])
-    edges = list(np.percentile(p, np.linspace(0, 100, n_bins + 1)[1:-1]))
-    centers, rates = [], []
-    lo = 0.0
-    for e in edges + [1.0 + 1e-9]:
-        mask = (p >= lo) & (p < e)
-        if mask.sum() >= MIN_BUCKET:
-            centers.append(float(p[mask].mean()))
-            rates.append(float(y[mask].mean()))
-        lo = e
-    if len(centers) < 3:
-        return None
-    centers = np.array(centers)
-    rates = np.array(rates)
-    for i in range(1, len(rates)):
-        if rates[i] < rates[i - 1]:
-            rates[i] = rates[i - 1]  # 单调不减(低概率段校准概率不能更高=方向错)
-    sm = rates.copy()
-    for i in range(1, len(rates) - 1):
-        sm[i] = (rates[i - 1] + rates[i] + rates[i + 1]) / 3.0
-    return [{"p_implied": round(float(c), 4), "p_cal": round(float(r), 4)}
-            for c, r in zip(centers, sm)]
 
 
 def main():
