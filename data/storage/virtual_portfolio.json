@@ -1,5 +1,5 @@
 {
-  "balance": 12102.53,
+  "balance": 12052.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2369,6 +2369,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796558400.0,
       "created_at": "2026-12-05T22:52:17.833452+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_特鲁果汁_FC_阿内特加登斯_大球(30)",
+      "sport": "football",
+      "league": "牙买加超级联赛",
+      "home_team": "特鲁果汁 FC",
+      "away_team": "阿内特加登斯",
+      "home_cn": "特鲁果汁 FC",
+      "away_cn": "阿内特加登斯",
+      "market": "over_under",
+      "market_type": "大球(3.0)",
+      "sub_market": "ou",
+      "line": "3.0",
+      "odds": 1.97,
+      "stake": 40,
+      "model_prob": 0.5233,
+      "ev_pct": 3.08,
+      "pin_odds": 1.8333,
+      "fair_price": 1.9111,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796587200.0,
+      "created_at": "2026-12-05T22:55:55.835298+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_蒂沃利加登斯_沃特豪斯_让球主胜(+05)",
+      "sport": "football",
+      "league": "牙买加超级联赛",
+      "home_team": "蒂沃利加登斯",
+      "away_team": "沃特豪斯",
+      "home_cn": "蒂沃利加登斯",
+      "away_cn": "沃特豪斯",
+      "market": "handicap",
+      "market_type": "让球主胜(+0.5)",
+      "sub_market": "hc",
+      "line": "+0.5",
+      "odds": 1.94,
+      "stake": 10,
+      "model_prob": 0.6054,
+      "ev_pct": 17.44,
+      "pin_odds": 1.5714,
+      "fair_price": 1.6519,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796587200.0,
+      "created_at": "2026-12-05T22:55:55.835415+00:00",
       "track_only": false
     }
   ],
@@ -19555,8 +19601,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-06",
-    "used": 400.0,
-    "bets": 19
+    "used": 450.0,
+    "bets": 21
   },
   "updated": null
 }
