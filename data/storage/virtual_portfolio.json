@@ -2462,6 +2462,29 @@
       "commence_time": 1796587200.0,
       "created_at": "2026-12-05T22:58:57.589141+00:00",
       "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_亚利桑那红雀_费城老鹰_主胜",
+      "sport": "american_football",
+      "league": "NFL 美国职业美式足球",
+      "home_team": "亚利桑那红雀",
+      "away_team": "费城老鹰",
+      "home_cn": "亚利桑那红雀",
+      "away_cn": "费城老鹰",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.7,
+      "stake": 0,
+      "model_prob": 0.4023,
+      "ev_pct": 8.62,
+      "pin_odds": 2.23,
+      "fair_price": 2.4856,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796591100.0,
+      "created_at": "2026-12-05T23:03:03.332179+00:00",
+      "track_only": true
     }
   ],
   "settled": {
@@ -19648,7 +19671,7 @@
   "daily_budget": {
     "date": "2026-12-06",
     "used": 510.0,
-    "bets": 23
+    "bets": 24
   },
   "updated": null
 }

@@ -122433,9 +122433,9 @@
   "spread": null,
   "bb_ts": 1796504293.4594371,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -60.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -122443,7 +122443,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 7.43
+  "clv": 7.43,
+  "final_score": [
+   1,
+   2
+  ]
  },
  {
   "ts": 1796504314.756707,
@@ -122466,9 +122470,9 @@
   "spread": null,
   "bb_ts": 1796504313.006506,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -80.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -122476,7 +122480,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 6.71
+  "clv": 6.71,
+  "final_score": [
+   3,
+   1
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1796504509.9172611,
@@ -122509,7 +122518,8 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 2.32
+  "clv": 2.32,
+  "_not_found": 2
  },
  {
   "ts": 1796504540.396918,
@@ -122542,7 +122552,8 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 9.23
+  "clv": 9.23,
+  "_not_found": 1
  },
  {
   "ts": 1796504583.617814,
@@ -125573,5 +125584,37 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 13.19,
   "clv": -10.38
+ },
+ {
+  "ts": 1796511741.740354,
+  "match_id": 6020179,
+  "market_id": 150933895,
+  "option_type": 2,
+  "sport": 1,
+  "home": "绿城FC",
+  "away": "格林贝料斗FC",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": 0.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.69,
+  "fair": 1.5787,
+  "ev": 7.05,
+  "spread": null,
+  "bb_ts": 1796511740.036733,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
