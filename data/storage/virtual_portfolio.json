@@ -1,5 +1,5 @@
 {
-  "balance": 12162.53,
+  "balance": 12112.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2323,6 +2323,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796558400.0,
       "created_at": "2026-12-05T22:46:38.263614+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_拉达托格里蒂_莫斯科中央陆军_小分(50)",
+      "sport": "ice_hockey",
+      "league": "KHL冰球联赛",
+      "home_team": "拉达托格里蒂",
+      "away_team": "莫斯科中央陆军",
+      "home_cn": "拉达托格里蒂",
+      "away_cn": "莫斯科中央陆军",
+      "market": "over_under",
+      "market_type": "小分(5.0)",
+      "sub_market": "ou",
+      "line": "5.0",
+      "odds": 1.91,
+      "stake": 50,
+      "model_prob": 0.5456,
+      "ev_pct": 4.2,
+      "pin_odds": 1.7194,
+      "fair_price": 1.833,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796562000.0,
+      "created_at": "2026-12-05T22:51:15.691886+00:00",
       "track_only": false
     }
   ],
@@ -19509,8 +19532,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-06",
-    "used": 340.0,
-    "bets": 17
+    "used": 390.0,
+    "bets": 18
   },
   "updated": null
 }
