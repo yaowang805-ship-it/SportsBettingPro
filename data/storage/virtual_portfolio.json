@@ -1,5 +1,5 @@
 {
-  "balance": 12442.53,
+  "balance": 12402.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2162,6 +2162,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796504400.0,
       "created_at": "2026-12-05T02:17:11.336013+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_汉诺威96_柏林赫塔_大球(30)",
+      "sport": "football",
+      "league": "德国乙级联赛",
+      "home_team": "汉诺威96",
+      "away_team": "柏林赫塔",
+      "home_cn": "汉诺威96",
+      "away_cn": "柏林赫塔",
+      "market": "over_under",
+      "market_type": "大球(3.0)",
+      "sub_market": "ou",
+      "line": "3.0",
+      "odds": 1.94,
+      "stake": 40,
+      "model_prob": 0.5273,
+      "ev_pct": 2.3,
+      "pin_odds": 1.8929,
+      "fair_price": 1.8963,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796499000.0,
+      "created_at": "2026-12-05T02:53:43.924680+00:00",
       "track_only": false
     }
   ],
@@ -19318,8 +19341,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-05",
-    "used": 820.0,
-    "bets": 59
+    "used": 860.0,
+    "bets": 60
   },
   "updated": null
 }
