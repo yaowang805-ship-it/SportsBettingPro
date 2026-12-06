@@ -53,6 +53,15 @@ def _logloss(pts):
     return ll / len(pts), len(pts)
 
 
+def _brier(pts):
+    if len(pts) < 30:
+        return float('nan')
+    s = 0.0
+    for p, y in pts:
+        s += (p - y) ** 2
+    return s / len(pts)
+
+
 def _fit_platt(pts):
     """logit 空间逻辑回归: logit(p_cal) = a + b·logit(p_implied)。返回 (a, b) 或 None。"""
     if len(pts) < MIN_N:
@@ -115,8 +124,10 @@ def main():
         ll_raw, n = _logloss(pts)
         cal_pts = [(_pred(a, b, p), y) for p, y in pts]
         ll_cal, _ = _logloss(cal_pts)
+        br_raw = _brier(pts)
+        br_cal = _brier(cal_pts)
         report.append((key, n, ll_raw, ll_cal))
-        print(f"[{key}] n={n} a={a:+.3f} b={b:.3f} ll {ll_raw:.4f}→{ll_cal:.4f} (改善 {ll_raw-ll_cal:+.4f})")
+        print(f"[{key}] n={n} a={a:+.3f} b={b:.3f} ll {ll_raw:.4f}→{ll_cal:.4f} brier {br_raw:.4f}→{br_cal:.4f}")
 
     # 父层
     for pk in sorted(by_parent):
