@@ -1,5 +1,5 @@
 {
-  "balance": 11952.53,
+  "balance": 11922.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2531,6 +2531,29 @@
       "commence_time": 1796587200.0,
       "created_at": "2026-12-06T00:12:10.178254+00:00",
       "track_only": true
+    },
+    {
+      "id": "bb_vs_pin_handicap_ADO_希姆斯克_HVV荷兰迪亚_让球主胜(-05)",
+      "sport": "football",
+      "league": "荷兰丁级联赛",
+      "home_team": "ADO 希姆斯克",
+      "away_team": "HVV荷兰迪亚",
+      "home_cn": "ADO 希姆斯克",
+      "away_cn": "HVV荷兰迪亚",
+      "market": "handicap",
+      "market_type": "让球主胜(-0.5)",
+      "sub_market": "hc",
+      "line": "-0.5",
+      "odds": 1.86,
+      "stake": 30,
+      "model_prob": 0.5879,
+      "ev_pct": 9.35,
+      "pin_odds": 1.5952,
+      "fair_price": 1.701,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796562000.0,
+      "created_at": "2026-12-06T01:20:45.969179+00:00",
+      "track_only": false
     }
   ],
   "settled": {
@@ -19716,8 +19739,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-06",
-    "used": 550.0,
-    "bets": 26
+    "used": 580.0,
+    "bets": 27
   },
   "updated": null
 }
