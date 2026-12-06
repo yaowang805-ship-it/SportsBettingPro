@@ -81,11 +81,6 @@ def calibrate_fair(fair, market="live", sub_market=None, raw=None, side=None, sp
         return fair
     if fair is None or fair <= 1.0:
         return fair
-    # 2026-12-05 停用让盘校准: hc/hc_games/ht_hc 的校准表被「让球线符号翻转bug」污染(历史样本方向
-    # 全记成反方向赛果), 校准会把正常价也压偏(如 tennis|hc|away 把 71% 压到 62%, 制造假 EV)。
-    # 修复线符号后需用干净数据重拟合再启用。1x2/ou/dc 不受影响, 保留校准。
-    if sub_market in ("hc", "hc_games", "ht_hc"):
-        return fair
     # 2026-12-02 三层查表: 「运动|盘口|方向」→「盘口|方向」→「盘口」
     tbl = _load_table(market, f"{sport}|{sub_market}|{side}") if (sport and sub_market and side) else None
     if not tbl and sub_market and side:
