@@ -1482,7 +1482,7 @@ class SecondLevelMonitor:
             else:
                 sig["market_id"] = None
                 sig["option_type"] = None
-            print(f"⚡滚球+EV {ev:+.2f}% | {tag} | BB {bb:.2f} vs 公平 {fair_p:.2f}", flush=True)
+            print(f"⚡滚球+EV {ev:+.2f}% | {tag} | BB {bb:.2f} vs 公平 {fair_cal:.2f}(校前 {fair_p:.2f})", flush=True)
             if self.on_signal:
                 try:
                     self.on_signal(sig)
@@ -2004,6 +2004,7 @@ class SecondLevelMonitor:
             _bf_t = datetime.fromtimestamp(float(_pin_ts)).strftime("%H:%M:%S") if _pin_ts else "--"
             _pin_raw = sig.get("pin_raw")
             _pin_raw_str = f" | Pin原价 {float(_pin_raw):.2f}" if _pin_raw else ""
+            _fair_cal = sig.get("fair_cal") or sig.get("fair")  # 2026-12-07 显示校准公平价(与 ev 同口径)
             # 2026-11-10 补线值: 让球/大小球推送带线(让多少/大多少小多少)。
             _line = sig.get("line")
             _desig_full = f"{_desig} {_line}" if _line else _desig
@@ -2011,7 +2012,7 @@ class SecondLevelMonitor:
                 "🟦 滚球已下单",
                 f"{_sport_cn} | {_league} | 滚球{_clock} | 下单 {_bj}\n"
                 f"{sig['match']['home']} vs {sig['match']['away']} | {_desig_full}\n"
-                f"{_platform} {sig['bb_odds']:.2f} | Pin公平价 {sig['fair']:.2f}{_pin_raw_str} | 溢价 {sig['ev']:+.2f}% | 置信度:滚球\n"
+                f"{_platform} {sig['bb_odds']:.2f} | 公平价 {_fair_cal:.2f}(校前 {sig['fair']:.2f}){_pin_raw_str} | 溢价 {sig['ev']:+.2f}% | 置信度:滚球\n"
                 f"拉取 BB {_bb_t} | Pin {_bf_t}\n"
                 f"单注 ¥{stake} | 余额 ¥{_bal} | 今日已投 ¥{self._live_spent:.0f} | 未结 ¥{self._live_outstanding:.0f} | 总耗时 {_total_time:.1f}s")
         else:
@@ -2062,7 +2063,7 @@ class SecondLevelMonitor:
                        "sub": sub, "desig": desig, "bb_odds": bb, "fair": fair, "ev": ev,
                        "fair_cal": fair_cal, "ev_raw": ev_raw,  # 2026-10-18 校准公平价/原始EV 落盘对照
                        "match": match}
-                print(f"⚡秒级+EV {ev:+.2f}% | {tag} | BB {bb:.2f} vs 公平 {fair:.2f}", flush=True)
+                print(f"⚡秒级+EV {ev:+.2f}% | {tag} | BB {bb:.2f} vs 公平 {fair_cal:.2f}(校前 {fair:.2f})", flush=True)
                 if self.on_signal:
                     try:
                         self.on_signal(sig)
@@ -2071,7 +2072,7 @@ class SecondLevelMonitor:
                 if self.auto_bet:
                     self._try_auto_bet(sig)
             elif ev >= self.threshold - 2.0:
-                print(f"  接近 {ev:+.2f}% | {tag} | BB {bb:.2f} vs {fair:.2f}", flush=True)
+                print(f"  接近 {ev:+.2f}% | {tag} | BB {bb:.2f} vs {fair_cal:.2f}(校前 {fair:.2f})", flush=True)
 
     def _reverify_live_ev(self, sig, allow_closed=False, nearest=False):
         """下注前重拉 Pin 滚球价, 重算该方向 EV(1x2/让球/大小球)。返回新 EV(或 None=盘口已关)。
