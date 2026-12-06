@@ -1,5 +1,5 @@
 {
-  "balance": 11992.53,
+  "balance": 11952.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2484,6 +2484,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796591100.0,
       "created_at": "2026-12-05T23:03:03.332179+00:00",
+      "track_only": true
+    },
+    {
+      "id": "bb_vs_pin_1x2_帕森拉_北干巴鲁龙卷风_客胜",
+      "sport": "football",
+      "league": "印尼冠军联赛",
+      "home_team": "帕森拉",
+      "away_team": "北干巴鲁龙卷风",
+      "home_cn": "帕森拉",
+      "away_cn": "北干巴鲁龙卷风",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.86,
+      "stake": 40,
+      "model_prob": 0.3797,
+      "ev_pct": 8.59,
+      "pin_odds": 2.4,
+      "fair_price": 2.6337,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796558400.0,
+      "created_at": "2026-12-06T00:12:10.178213+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_哈特福德狼群_普罗维登斯褐熊_小分(55)",
+      "sport": "ice_hockey",
+      "league": "AHL 美国冰球联盟",
+      "home_team": "哈特福德狼群",
+      "away_team": "普罗维登斯褐熊",
+      "home_cn": "哈特福德狼群",
+      "away_cn": "普罗维登斯褐熊",
+      "market": "over_under",
+      "market_type": "小分(5.5)",
+      "sub_market": "ou",
+      "line": "5.5",
+      "odds": 1.81,
+      "stake": 0,
+      "model_prob": 0.5765,
+      "ev_pct": 4.35,
+      "pin_odds": 1.6494,
+      "fair_price": 1.7345,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796587200.0,
+      "created_at": "2026-12-06T00:12:10.178254+00:00",
       "track_only": true
     }
   ],
@@ -19670,8 +19716,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-06",
-    "used": 510.0,
-    "bets": 24
+    "used": 550.0,
+    "bets": 26
   },
   "updated": null
 }
