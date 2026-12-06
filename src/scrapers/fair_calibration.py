@@ -81,6 +81,11 @@ def calibrate_fair(fair, market="live", sub_market=None, raw=None, side=None, sp
         return fair
     if fair is None or fair <= 1.0:
         return fair
+    # 2026-12-06 归一化 sub_market: 滚球消费侧(second_level_monitor)用 opportunities/handicap/over_under,
+    # 而校准表按 1x2/hc/ou 分, 之前口径不一致 → live 校准匹配不上 no-op。统一归一化。
+    if sub_market:
+        sub_market = {"opportunities": "1x2", "handicap": "hc", "over_under": "ou",
+                      "hc_games": "hc_games", "ht_hc": "ht_hc", "ht_ou": "ht_ou"}.get(sub_market, sub_market)
     # 2026-12-02 三层查表: 「运动|盘口|方向」→「盘口|方向」→「盘口」
     tbl = _load_table(market, f"{sport}|{sub_market}|{side}") if (sport and sub_market and side) else None
     if not tbl and sub_market and side:

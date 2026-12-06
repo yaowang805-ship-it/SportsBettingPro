@@ -1431,7 +1431,10 @@ class SecondLevelMonitor:
             from src.scrapers.fair_calibration import calibrated_ev
             # 2026-11-29 方向级校准: 传方向(home/away/draw/over/under)供 calibrate_fair 查「盘口|方向」表
             _side = {"主": "home", "客": "away", "和": "draw", "大": "over", "小": "under"}.get(d)
-            ev, ev_raw, fair_cal = calibrated_ev(bb, fair_p, raw=raw[i], side=_side)  # 2026-10-18 校准热门高估
+            # 2026-12-06 补传 sub_market: 滚球 live 校准表按「盘口|方向」分(1x2/hc/ou),
+            # 之前漏传 sub_market → 查表 sub_market=None 匹配不上 → live 校准一直 no-op。
+            _sm = {"opportunities": "1x2", "handicap": "hc", "over_under": "ou"}.get(sub, sub)
+            ev, ev_raw, fair_cal = calibrated_ev(bb, fair_p, raw=raw[i], side=_side, sub_market=_sm)  # 2026-10-18 校准热门高估
             fair_cal = fair_cal or fair_p
             # 2026-10-13 原始 tick 普查(补分母): 比价后、ev 过滤前落一条, 一行一条。
             # 有了它才能算覆盖率/base rate("BB 到底有多少时候错"), 不被下注样本条件化。
