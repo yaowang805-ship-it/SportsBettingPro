@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 # 2026-11-16 重开早盘 1x2 校准: refit 分桶经验校准(方向天然对=全段压低), 只 1x2(表只含1x2,
 # hc/ou 无表 → calibrate_fair no-op)。hc/ou 中间段抬升是样本噪声(每桶<20), 等每桶 n≥50 再拟合。
 # 滚球样本不够(结算bug刚修), 仍关。
-CALIBRATE_FAIR = {"prematch": True, "live": False}
+CALIBRATE_FAIR = {"prematch": True, "live": True}
 
 _TABLE_FILES = {
     "live": "fair_calibration.json",

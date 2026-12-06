@@ -17,12 +17,14 @@ platt 单曲线(不分盘口/方向)。正确做法跟早盘 calibration_wide �
 """
 import csv
 import json
+import math
 import sys
 import time
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
+from sklearn.linear_model import LogisticRegression
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -38,6 +40,38 @@ MIN_BUCKET = 50
 N_BINS = 8
 
 _DIR_TO_SIDE = {"主": "home", "客": "away", "和": "draw", "大": "over", "小": "under"}
+
+MIN_N = 50          # platt 2 参数, 50 样本即可拟合
+BINS = np.linspace(0.03, 0.97, 48)
+
+
+def _logit(p):
+    p = np.clip(p, 1e-6, 1 - 1e-6)
+    return np.log(p / (1 - p))
+
+
+def _sigmoid(x):
+    return 1 / (1 + np.exp(-x))
+
+
+def _fit_platt(pts):
+    """logit 空间逻辑回归: logit(p_cal) = a + b·logit(p_implied)。返回 (a, b) 或 None。"""
+    if len(pts) < MIN_N:
+        return None
+    p = np.array([x[0] for x in pts])
+    y = np.array([x[1] for x in pts])
+    lr = LogisticRegression(C=1e6, max_iter=10000)
+    lr.fit(_logit(p).reshape(-1, 1), y)
+    a = float(lr.intercept_[0])
+    b = float(lr.coef_[0][0])
+    if b <= 0.01:  # 反单调或无区分度 → 拒绝
+        return None
+    return a, b
+
+
+def _platt_table(a, b):
+    return [{"p_implied": round(float(x), 4),
+             "p_cal": round(float(_sigmoid(a + b * _logit(np.array([x]))[0])), 4)} for x in BINS]
 
 
 def _live_result(sport, sub, direction, line, bsc_h, bsc_a, home, away, games_home, games_away):
@@ -154,11 +188,15 @@ def _empirical_calibrate(p, y, n_bins=N_BINS):
 
 
 def fit(save=False):
-    """分层收缩拟合(运动|盘口|方向), 产出 fair_calibration.json (live 表)。"""
+    """platt 平滑校准(运动|盘口|方向 + 盘口|方向), 产出 fair_calibration.json (live 表)。
+
+    2026-12-06 改: 分桶分层校准在概率集中方向塌缩失效(与早盘同病), 换成 platt(逻辑回归)。
+    """
     if not LIVE_CAL_CSV.exists():
         print("live_calibration_wide.csv 不存在, 无法拟合")
         return
-    by_cell = defaultdict(list)
+    by_cell = defaultdict(list)     # 运动|盘口|方向
+    by_parent = defaultdict(list)   # 盘口|方向
     with open(LIVE_CAL_CSV, newline="") as f:
         for r in csv.DictReader(f):
             if r.get("y") not in ("0", "1"):
@@ -172,14 +210,11 @@ def fit(save=False):
                 continue
             side = _DIR_TO_SIDE.get(r.get("direction", ""), "")
             sport = r.get("sport", "")
-            if not side or not sport:
+            sub = r.get("sub", "")
+            if not side or not sport or not sub:
                 continue
-            # 2026-12-02 分层: 按「运动|盘口|方向」分格(滚球 sport 是数字 id, 与消费侧 pinnacle_live 对齐)
-            by_cell[f"{sport}|{r['sub']}|{side}"].append((p, y))
-
-    # 分层收缩(partial pooling): 格子(运动|盘口|方向) 向父层(盘口|方向) 收缩
-    from calibration_core import hierarchical_calibrate
-    tables = hierarchical_calibrate(by_cell)
+            by_cell[f"{sport}|{sub}|{side}"].append((p, y))
+            by_parent[f"{sub}|{side}"].append((p, y))
 
     old = {}
     if OUT_JSON.exists():
@@ -189,23 +224,25 @@ def fit(save=False):
             old = {}
 
     new_tables = {}
-    for cell in sorted(tables):
-        table = tables[cell]
-        # 方向护栏: 超半数桶抬升概率(方向错=选择bias/噪声) → 拒绝
-        n_raise = sum(1 for t in table if t["p_cal"] > t["p_implied"] + 0.005)
-        if n_raise >= max(2, len(table) // 2):
-            print(f"[{cell}] ⚠️ {n_raise}/{len(table)} 桶抬升(方向错), 拒绝")
-            continue
-        new_tables[cell] = {"table": table}
-        print(f"[{cell}] 拟合:")
-        for t in table:
-            arrow = "↑抬" if t["p_cal"] > t["p_implied"] + 0.005 else ("↓压" if t["p_cal"] < t["p_implied"] - 0.005 else "=")
-            print(f"  隐含 {t['p_implied']*100:4.0f}% → 校准 {t['p_cal']*100:5.1f}% ({arrow} {(t['p_cal']-t['p_implied'])*100:+.1f}pp)")
+
+    def fit_key(key, pts):
+        fit = _fit_platt(pts)
+        if not fit:
+            return
+        a, b = fit
+        new_tables[key] = {"table": _platt_table(a, b)}
+        print(f"[{key}] n={len(pts)} a={a:+.3f} b={b:.3f}")
+
+    # 先父层(盘口|方向), 再运动格子(样本够才覆盖父层)
+    for pk in sorted(by_parent):
+        fit_key(pk, by_parent[pk])
+    for ck in sorted(by_cell):
+        fit_key(ck, by_cell[ck])
 
     merged = dict(old)
     merged.update(new_tables)
     if save and new_tables:
-        out = {"model": "empirical_bucket_hier_live", "tables": merged}
+        out = {"model": "platt_hier_live", "tables": merged}
         json.dump(out, open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
         print(f"\n已保存滚球校准表 -> {OUT_JSON} (新增 {len(new_tables)} 格子, 共 {len(merged)})")
     elif not new_tables:
