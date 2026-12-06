@@ -1,5 +1,5 @@
 {
-  "balance": 11922.53,
+  "balance": 11882.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2553,6 +2553,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796562000.0,
       "created_at": "2026-12-06T01:20:45.969179+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_艾拉华特_诺亚FC_大球(30)",
+      "sport": "football",
+      "league": "亚美尼亚超级联赛",
+      "home_team": "艾拉华特",
+      "away_team": "诺亚FC",
+      "home_cn": "艾拉华特",
+      "away_cn": "诺亚FC",
+      "market": "over_under",
+      "market_type": "大球(3.0)",
+      "sub_market": "ou",
+      "line": "3.0",
+      "odds": 1.99,
+      "stake": 40,
+      "model_prob": 0.5244,
+      "ev_pct": 4.36,
+      "pin_odds": 1.7813,
+      "fair_price": 1.9068,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796558400.0,
+      "created_at": "2026-12-06T01:36:00.167019+00:00",
       "track_only": false
     }
   ],
@@ -19739,8 +19762,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-06",
-    "used": 580.0,
-    "bets": 27
+    "used": 620.0,
+    "bets": 28
   },
   "updated": null
 }
