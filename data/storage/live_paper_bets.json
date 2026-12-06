@@ -11761,6 +11761,39 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 0.47
+ },
+ {
+  "ts": 1796600613.225232,
+  "match_id": 5994203,
+  "market_id": 151092088,
+  "option_type": 2,
+  "sport": 3,
+  "home": "克利夫兰骑士",
+  "away": "奥兰多魔术",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": -1.5,
+  "bsc": [
+   27,
+   31
+  ],
+  "bb_odds": 1.8,
+  "fair": 1.7633,
+  "ev": 3.75,
+  "spread": null,
+  "bb_ts": 1796600612.3937888,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
   "clv_elapsed_s": null
  }
 ]
