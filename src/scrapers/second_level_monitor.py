@@ -2054,7 +2054,7 @@ class SecondLevelMonitor:
             if bb <= 0 or fair <= 0:
                 continue
             from src.scrapers.fair_calibration import calibrated_ev
-            ev, ev_raw, fair_cal = calibrated_ev(bb, fair)  # 2026-10-18 校准热门高估
+            ev, ev_raw, fair_cal = calibrated_ev(bb, fair, sub_market=sub)  # 2026-10-18 校准热门高估
             fair_cal = fair_cal or fair
             tag = f"{match['home_cn']} vs {match['away_cn']} [{match['sport']}/{match['league_cn']}] {desig}"
             if LIVE_INGEST_EV_MIN <= ev <= LIVE_MAX_EV:
@@ -2119,7 +2119,7 @@ class SecondLevelMonitor:
         if i is None or not fair or len(fair) <= i or fair[i] <= 0:
             return None
         from src.scrapers.fair_calibration import calibrated_ev
-        ev_cal, _, _ = calibrated_ev(sig["bb_odds"], fair[i], raw=raw[i])  # 2026-10-18 校准热门高估
+        ev_cal, _, _ = calibrated_ev(sig["bb_odds"], fair[i], raw=raw[i], sub_market=sub)  # 2026-10-18 校准热门高估
         return ev_cal
 
     def _reverify_live_ev_oa(self, sig):
@@ -2169,7 +2169,8 @@ class SecondLevelMonitor:
                         if _fp and _fp > 1:
                             from src.scrapers.fair_calibration import calibrated_ev
                             ev_cal, _, _ = calibrated_ev(sig["bb_odds"], _fp,
-                                                         raw=(_pfair.get("_raw") or {}).get(k))  # 2026-10-18 校准热门高估
+                                                         raw=(_pfair.get("_raw") or {}).get(k),
+                                                         sub_market=sub)  # 2026-10-18 校准热门高估
                             return ev_cal
                 except Exception:
                     pass
