@@ -273,11 +273,20 @@ def _fetch_close_odds_pinnapi(entries):
         if raw_p is None or raw_p <= 1:
             raw_p = fair_p  # dc/dnb 等推导盘无 _raw, 回退去水价
 
+        # 2026-12-06 CLV 同口径: 收盘公平价也用 platt 校准(和下注侧 fair_cal 同口径)。
+        # 之前收盘价用未校准去水价(客胜方向虚高), 下注侧用校准后价 → 两侧口径不一致,
+        # CLV 对客胜方向虚高 = "CLV 也骗人"的根源之一。校准后两侧同口径, CLV 才真实。
+        from src.scrapers.fair_calibration import calibrate_fair
+        _side = {"主": "home", "客": "away", "和": "draw", "大": "over", "小": "under"}.get(_dir_of(designation))
+        fair_p_cal = calibrate_fair(fair_p, market='prematch', sub_market=sub_market,
+                                    raw=fair_p, side=_side, sport=e.get("sport"))
+
         bb_odds = float(e.get("bb_odds", 0))
         push_ev = float(e.get("ev_pct", 0))
         # 2026-11-16 改回公平价口径(用户要求): CLV = BB下注价 vs Pin收盘公平价, 正才证明拿到优势赔率。
         # (11-09 曾改成原始价防去水bias污染CLV, 但原始价含margin分母小→CLV虚高全正, 掩盖真实edge)
-        true_clv = round((bb_odds - fair_p) / fair_p * 100, 2)
+        # 2026-12-06 分母改用 platt 校准后的收盘公平价(同口径, 不再用未校准去水价)。
+        true_clv = round((bb_odds - fair_p_cal) / fair_p_cal * 100, 2)
         clv_delta = round(true_clv - push_ev, 2)
 
         # 2026-11-14 BB 收盘价采集: 用 bb_match_id 拉 BB 开赛前最终价, 算 BB CLV。

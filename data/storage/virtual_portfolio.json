@@ -1,30 +1,7 @@
 {
-  "balance": 12312.53,
+  "balance": 12362.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_handicap_狮城水手_大埔_让球主胜(-35)",
-      "sport": "football",
-      "league": "亚足联冠军联赛二级联赛",
-      "home_team": "狮城水手",
-      "away_team": "大埔",
-      "home_cn": "狮城水手",
-      "away_cn": "大埔",
-      "market": "handicap",
-      "market_type": "让球主胜(-3.5)",
-      "sub_market": "hc",
-      "line": "-3.5",
-      "odds": 1.84,
-      "stake": 50,
-      "model_prob": 0.5728,
-      "ev_pct": 5.39,
-      "pin_odds": 1.6289,
-      "fair_price": 1.7459,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1796292000.0,
-      "created_at": "2026-12-03T06:38:11.910672+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_handicap_伊蒂哈德连姆沙_阿喀巴_让球主胜(-3)",
       "sport": "football",
@@ -19692,6 +19669,21 @@
       "home_cn": "埃门",
       "away_cn": "乌德勒支",
       "market_type": "让球主胜(+1)"
+    },
+    {
+      "id": "bb_vs_pin_handicap_狮城水手_大埔_让球主胜(-35)",
+      "match": "50¥ @ 1.84 (超时作废)",
+      "date": "2026-12-06T08:30:52.216235+00:00",
+      "stake": 50,
+      "odds": 1.84,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "亚足联冠军联赛二级联赛",
+      "sport": "football",
+      "home_cn": "狮城水手",
+      "away_cn": "大埔",
+      "market_type": "让球主胜(-3.5)"
     }
   ],
   "daily_budget": {
