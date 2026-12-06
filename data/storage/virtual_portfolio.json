@@ -1,5 +1,5 @@
 {
-  "balance": 11882.53,
+  "balance": 11842.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2576,6 +2576,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796558400.0,
       "created_at": "2026-12-06T01:36:00.167019+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_波斯拉加班达亚齐_三宝垄_客胜",
+      "sport": "football",
+      "league": "印尼冠军联赛",
+      "home_team": "波斯拉加班达亚齐",
+      "away_team": "三宝垄",
+      "home_cn": "波斯拉加班达亚齐",
+      "away_cn": "三宝垄",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.07,
+      "stake": 40,
+      "model_prob": 0.5102,
+      "ev_pct": 5.61,
+      "pin_odds": 1.813,
+      "fair_price": 1.96,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796563800.0,
+      "created_at": "2026-12-06T01:43:07.106278+00:00",
       "track_only": false
     }
   ],
@@ -19762,8 +19785,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-06",
-    "used": 620.0,
-    "bets": 28
+    "used": 660.0,
+    "bets": 29
   },
   "updated": null
 }
