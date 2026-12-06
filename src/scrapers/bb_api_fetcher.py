@@ -65,6 +65,7 @@ BB_DOMAIN_CANDIDATES = [
     "https://api.x-vip8.com",
     "https://api.nsvip9.com",
     "https://api.invf1.com",
+    "https://api.x-asia.net",  # 2026-12-07 st-domain 已切到此域(token 验证有效)
 ]
 
 

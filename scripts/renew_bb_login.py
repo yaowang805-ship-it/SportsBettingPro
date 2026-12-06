@@ -67,6 +67,7 @@ BB_DOMAIN_CANDIDATES = [
     "https://api.x-vip8.com",
     "https://api.nsvip9.com",
     "https://api.invf1.com",
+    "https://api.x-asia.net",  # 2026-12-07 st-domain 已切到此域(token 验证有效)
 ]
 
 
@@ -120,10 +121,15 @@ def _click_login(pg):
             pg.goto(BB_URL.rstrip("/") + "/login", wait_until="domcontentloaded", timeout=25000)
         except Exception:
             pass
-        pg.wait_for_timeout(3000)
+        # 2026-12-07 修: 固定 3s 不够(SPA 登录表单异步渲染, domcontentloaded 时 form 未出,
+        # 致点登录返回 none 续期失败)。改 wait_for_selector 等 form 渲染, 失败再兜底 sleep。
+        try:
+            pg.wait_for_selector("form.el-form, form.main-container", timeout=10000)
+        except Exception:
+            pg.wait_for_timeout(5000)
     # 2. 点账户登录表单里的「登录」按钮
     clicked = pg.evaluate("""() => {
-        const form = document.querySelector('form.main-container.account, form.account, form.el-form');
+        const form = document.querySelector('form.account-login, form.main-container.account-login, form.el-form');
         if (form) {
             for (const b of form.querySelectorAll('button')) {
                 if (b.innerText.trim() === '登录') { b.click(); return 'account'; }
