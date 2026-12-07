@@ -1,5 +1,5 @@
 {
-  "balance": 12462.53,
+  "balance": 12442.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2346,6 +2346,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796716800.0,
       "created_at": "2026-12-07T22:44:37.727829+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_丘里亚娜·德拉维加_拉曼恰竞技_主胜",
+      "sport": "football",
+      "league": "西班牙丙级联赛",
+      "home_team": "丘里亚娜·德拉维加",
+      "away_team": "拉曼恰竞技",
+      "home_cn": "丘里亚娜·德拉维加",
+      "away_cn": "拉曼恰竞技",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.95,
+      "stake": 10,
+      "model_prob": 0.5624,
+      "ev_pct": 9.67,
+      "pin_odds": 1.7463,
+      "fair_price": 1.7781,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796729400.0,
+      "created_at": "2026-12-07T22:56:46.824688+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_安阳KGC_蔚山现代摩比斯太阳神_小分(1645)",
+      "sport": "basketball",
+      "league": "韩国篮球联赛",
+      "home_team": "安阳KGC",
+      "away_team": "蔚山现代摩比斯太阳神",
+      "home_cn": "安阳KGC",
+      "away_cn": "蔚山现代摩比斯太阳神",
+      "market": "over_under",
+      "market_type": "小分(164.5)",
+      "sub_market": "ou",
+      "line": "164.5",
+      "odds": 1.91,
+      "stake": 10,
+      "model_prob": 0.5643,
+      "ev_pct": 7.78,
+      "pin_odds": 1.7692,
+      "fair_price": 1.7722,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796724000.0,
+      "created_at": "2026-12-07T22:56:46.824749+00:00",
       "track_only": false
     }
   ],
@@ -20147,8 +20193,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-08",
-    "used": 330.0,
-    "bets": 15
+    "used": 350.0,
+    "bets": 17
   },
   "updated": null
 }
