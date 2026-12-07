@@ -11315,7 +11315,8 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 24.45
+  "clv": 24.45,
+  "_not_found": 2
  },
  {
   "ts": 1796676248.050802,
@@ -12521,6 +12522,39 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -11.37
+ },
+ {
+  "ts": 1796683391.7200599,
+  "match_id": 6038118,
+  "market_id": 151568896,
+  "option_type": 1,
+  "sport": 5,
+  "home": "维克多·雨果·雷蒙迪·帕戈托 (巴西)",
+  "away": "朱利安·坎多姆 (阿根廷)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": 1.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.92,
+  "fair": 1.9288,
+  "ev": 3.06,
+  "spread": null,
+  "bb_ts": 1796683391.279347,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
   "clv_elapsed_s": null
  }
 ]
