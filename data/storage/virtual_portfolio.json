@@ -1,5 +1,5 @@
 {
-  "balance": 12512.53,
+  "balance": 12462.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2277,6 +2277,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796691600.0,
       "created_at": "2026-12-07T22:44:25.129032+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_丘里亚娜·德拉维加_拉曼恰竞技_让球主胜(-05)",
+      "sport": "football",
+      "league": "西班牙丙级联赛",
+      "home_team": "丘里亚娜·德拉维加",
+      "away_team": "拉曼恰竞技",
+      "home_cn": "丘里亚娜·德拉维加",
+      "away_cn": "拉曼恰竞技",
+      "market": "handicap",
+      "market_type": "让球主胜(-0.5)",
+      "sub_market": "hc",
+      "line": "-0.5",
+      "odds": 1.95,
+      "stake": 30,
+      "model_prob": 0.5567,
+      "ev_pct": 8.56,
+      "pin_odds": 1.7353,
+      "fair_price": 1.7962,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796729400.0,
+      "created_at": "2026-12-07T22:44:37.727721+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_西维勒_德班城_和局",
+      "sport": "football",
+      "league": "南非超级联赛",
+      "home_team": "西维勒",
+      "away_team": "德班城",
+      "home_cn": "西维勒",
+      "away_cn": "德班城",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.89,
+      "stake": 10,
+      "model_prob": 0.3671,
+      "ev_pct": 6.08,
+      "pin_odds": 2.56,
+      "fair_price": 2.7243,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796751000.0,
+      "created_at": "2026-12-07T22:44:37.727777+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_本迪高精灵_(女)_珀斯山猫_(女)_小分(1745)",
+      "sport": "basketball",
+      "league": "澳大利亚女子国家篮球联赛",
+      "home_team": "本迪高精灵 (女)",
+      "away_team": "珀斯山猫 (女)",
+      "home_cn": "本迪高精灵 (女)",
+      "away_cn": "珀斯山猫 (女)",
+      "market": "over_under",
+      "market_type": "小分(174.5)",
+      "sub_market": "ou",
+      "line": "174.5",
+      "odds": 1.96,
+      "stake": 10,
+      "model_prob": 0.5537,
+      "ev_pct": 8.53,
+      "pin_odds": 1.7042,
+      "fair_price": 1.806,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796716800.0,
+      "created_at": "2026-12-07T22:44:37.727829+00:00",
       "track_only": false
     }
   ],
@@ -20078,8 +20147,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-08",
-    "used": 280.0,
-    "bets": 12
+    "used": 330.0,
+    "bets": 15
   },
   "updated": null
 }
