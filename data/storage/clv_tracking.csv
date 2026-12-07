@@ -6655,7 +6655,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-06T23:42:37Z,basketball,China CBA,Shanxi Loongs,Beijing Ducks,,,主胜,1x2,2.1,1.7874,2.0063,4.67,40,3,1796643300.0,BB,,,,push,,,,,
 2026-12-06T23:42:37Z,football,Spain LaLiga,Sevilla FC,Malaga CF,,,和局,1x2,4.63,2.53,2.6311,75.97,10,1,1796673600.0,BB,,,,push,,,,,
 2026-12-06T23:44:38Z,ice_hockey,MHL Junior Hockey League,Loko 76 Yaroslavl,Omskie Yastreby,,,小分,ou,1.91,1.7299,1.7614,8.44,40,3,1796657400.0,BB/FB,,,,push,,5.5,,,
-2026-12-06T23:46:01Z,basketball,Japan B.League Premier,Shinshu Brave Warriors,Chiba Jets Funabashi,,,客胜,1x2,1.95,0,1.9043,2.4,0,2,1796637900,BB,pinnacle,,,ws_scan,,,5357610,,
+2026-12-06T23:46:01Z,basketball,Japan B.League Premier,Shinshu Brave Warriors,Chiba Jets Funabashi,,,客胜,1x2,1.95,0,1.9043,2.4,0,2,1796637900,BB,pinnacle,,,ws_scan,,,5357610,1,odds_changed
 2026-12-06T23:49:27Z,tennis,ATP Challenger - La Paz Open,Matteo Covato (ITA),Andrey Chepelev (RUS),,,主胜,1x2,4.28,0,3.9377,8.69,0,3,1796666400,BB,pinnacle,,,ws_scan,,,6031527,,
 2026-12-06T23:50:12Z,ice_hockey,Vysshaya Hokkeinaya Liga,HC Kaluga,Zauralye Kurgan,,,小分,ou,2.09,1.9346,1.9567,6.81,50,3,1796659200.0,BB/FB,,,,push,,3.5,,,
 2026-12-06T23:53:46Z,football,Israel Leumit League,Maccabi Kiryat Gat FC,Hapoel Kfar Shalem FC,,,让球主胜,hc,1.98,1.6024,1.6839,17.58,40,2,1796662800.0,FB,,,,push,,+0.5,,,
@@ -6675,7 +6675,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-07T00:05:41Z,football,Spain LaLiga,FC Barcelona,Real Sociedad,,,和局,1x2,13.3,0,7.6119,74.73,0,1,1797710400,ALL,pinnacle,,,pin_drop,,,5192440,,
 2026-12-07T00:05:41Z,football,Spain LaLiga,FC Barcelona,Real Sociedad,,,客胜,1x2,27.0,0,15.6004,73.07,0,1,1797710400,ALL,pinnacle,,,pin_drop,,,5192440,,
 2026-12-07T00:05:54Z,football,Spain LaLiga,FC Barcelona,Real Sociedad,,,小球,ou,1.89,0,1.8384,2.81,0,1,1797710400,ALL,pinnacle,,,ws_scan,,4.5,5192440,,
-2026-12-07T00:08:07Z,football,Peru Liga 1-Playoff,Universitario de Deportes,Alianza Lima,,,让球主胜,hc,1.96,0,1.8931,3.53,0,2,1796770800,BB,pinnacle,,,ws_scan,,-0.5,6025763,,
+2026-12-07T00:08:07Z,football,Peru Liga 1-Playoff,Universitario de Deportes,Alianza Lima,,,让球主胜,hc,1.96,0,1.8931,3.53,0,2,1796770800,BB,pinnacle,,,ws_scan,,-0.5,6025763,1,odds_changed
 2026-12-07T00:10:51Z,basketball,Turkey TKBL Basketball Women,Istanbul UTKU (w),Darica Basketbol Feneri (w),,,大分,ou,1.88,0,1.7387,8.12,0,4,1796655600,BB,pinnacle,,,ws_scan,,137.5,6027932,1,odds_changed
 2026-12-07T00:11:00Z,ice_hockey,Vysshaya Hokkeinaya Liga,HC Kaluga,Zauralye Kurgan,,,小分,ou,2.09,1.9346,1.9567,6.81,50,3,1796659200.0,BB/FB,,,,push,,3.5,,,
 2026-12-07T00:11:00Z,ice_hockey,MHL Junior Hockey League,Loko 76 Yaroslavl,Omskie Yastreby,,,小分,ou,1.91,1.7519,1.7699,7.92,40,3,1796657400.0,BB/FB,,,,push,,5.5,,,
@@ -6683,3 +6683,10 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-07T00:13:32Z,football,Spain LaLiga,Sevilla FC,Malaga CF,,,和局,1x2,4.63,2.53,2.6311,75.97,10,1,1796673600.0,BB,,,,push,,,,,
 2026-12-07T00:13:32Z,football,AFC Champions League Elite,Al Sadd SC,AL Quwa AL Jawiya,,,和局,1x2,5.5,2.97,3.078,78.69,10,3,1796667300.0,BB,,,,push,,,,,
 2026-12-07T00:13:32Z,football,Netherlands Eerste Divisie,Jong AZ Alkmaar,TOP Oss,,,和局,1x2,4.45,2.8,2.9809,49.28,10,3,1796670000.0,BB,,,,push,,,,,
+2026-12-07T00:18:08Z,basketball,Austria Basketball Superliga,BK Dukes Klosterneuburg,Oberwart Gunners,,,主胜,1x2,3.49,0,3.3659,3.69,0,2,1796757600,ALL,pinnacle,,,ws_scan,,,5868120,,
+2026-12-07T00:24:59Z,football,Netherlands Eerste Divisie,Heracles Almelo,FC Volendam,,,客胜,1x2,8.6,0,8.3564,2.92,0,3,1797015600,BB,pinnacle,,,ws_scan,,,5084972,,
+2026-12-07T00:30:35Z,volleyball,Poland Tauron Liga Women,Budowlani Lodz (w),Chemik Police (w),,,客胜,1x2,2.99,0,2.742,9.05,0,2,1796661000,ALL,pinnacle,,,ws_scan,,,6011179,,
+2026-12-07T00:30:46Z,ice_hockey,Vysshaya Hokkeinaya Liga,HC Kaluga,Zauralye Kurgan,,,小分,ou,2.09,1.9346,1.9567,6.81,50,3,1796659200.0,BB/FB,,,,push,,3.5,,,
+2026-12-07T00:30:46Z,football,Bolivia Division Profesional,CA Nacional Potosi,San Antonio Bulo Bulo,,,让球主胜,hc,1.91,1.813,1.8548,2.98,40,2,1796684400.0,FB,,,,push,,-2,,,
+2026-12-07T00:30:46Z,ice_hockey,MHL Junior Hockey League,Loko 76 Yaroslavl,Omskie Yastreby,,,小分,ou,1.91,1.7519,1.7699,7.92,40,3,1796657400.0,BB/FB,,,,push,,5.5,,,
+2026-12-07T00:30:46Z,football,Hong Kong League Cup,Tai Po FC,Kitchee SC,,,主胜,1x2,5.05,4.13,4.2376,19.17,10,3,1796644800.0,BB/FB,,,,push,,,,,

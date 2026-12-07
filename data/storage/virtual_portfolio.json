@@ -1,5 +1,5 @@
 {
-  "balance": 12762.53,
+  "balance": 12752.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2070,6 +2070,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796673600.0,
       "created_at": "2026-12-06T23:42:37.745450+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_大埔_杰志_主胜",
+      "sport": "football",
+      "league": "香港联赛杯",
+      "home_team": "大埔",
+      "away_team": "杰志",
+      "home_cn": "大埔",
+      "away_cn": "杰志",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 5.05,
+      "stake": 10,
+      "model_prob": 0.236,
+      "ev_pct": 19.17,
+      "pin_odds": 4.13,
+      "fair_price": 4.2376,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796644800.0,
+      "created_at": "2026-12-07T00:30:46.150309+00:00",
       "track_only": false
     }
   ],
@@ -19751,8 +19774,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-07",
-    "used": 300.0,
-    "bets": 10
+    "used": 310.0,
+    "bets": 11
   },
   "updated": null
 }
