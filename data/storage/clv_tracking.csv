@@ -6324,7 +6324,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-06T10:01:58Z,tennis,ATP Challenger - Chisinau 2 Open,Luka Talan Lopatic (SLO),Thomas Faurel (FRA),,,主胜,1x2,3.89,0,3.7026,5.06,0,3,1796554800,BB,pinnacle,,,ws_scan,,,6027780,1,odds_changed
 2026-12-06T10:02:14Z,american_football,NFL,Tennessee Titans,Washington Commanders,,,小分,ou,1.88,0,1.8375,2.32,0,1,1796580000,BB,pinnacle,,,ws_scan,,42.5,5484142,1,odds_changed
 2026-12-06T10:10:39Z,football,Ukraine Premier League,FC Dynamo Kyiv,FC Kharkiv,,,小球,ou,1.97,0,1.9265,2.26,0,2,1796554800,BB,pinnacle,,,ws_scan,,2.5,5995850,1,odds_changed
-2026-12-06T10:14:03Z,football,Argentina Primera Nacional-Playoff,Tristan Suarez,Colon de Santa Fe,,,和局,1x2,2.43,0,1.8333,32.55,0,2,1796601600,ALL,pinnacle,,,pin_drop,,,6022887,,
+2026-12-06T10:14:03Z,football,Argentina Primera Nacional-Playoff,Tristan Suarez,Colon de Santa Fe,,,和局,1x2,2.43,0,1.8333,32.55,0,2,1796601600,ALL,pinnacle,,,pin_drop,,,6022887,1,odds_changed
 2026-12-06T10:16:00Z,football,San Marino Campionato Sammarinese,AC Juvenes/Dogana,FC Domagnano,,,主胜,1x2,2.85,0,2.7665,3.02,0,2,1796565600,ALL,pinnacle,,,ws_scan,,,5992876,,
 2026-12-06T10:22:55Z,basketball,China CBA,Shandong Hi Speed Kirin,Jilin Northeast Tigers,,,让分主胜,hc,1.94,0,1.8921,2.53,0,3,1796556900,ALL,pinnacle,,,ws_scan,,-5.5,5928622,,
 2026-12-06T10:25:38Z,tennis,ATP Challenger - La Paz Open,Robin Eldin (FRA),Brandon Perez (VEN),,,主胜,1x2,3.34,0,3.2393,3.11,0,3,1796575200,BB,pinnacle,,,ws_scan,,,6031556,,
@@ -6662,3 +6662,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-06T23:53:46Z,football,Spain LaLiga,Sevilla FC,Malaga CF,,,和局,1x2,4.63,2.53,2.6311,75.97,10,1,1796673600.0,BB,,,,push,,,,,
 2026-12-06T23:53:46Z,football,AFC Champions League Elite,Al Sadd SC,AL Quwa AL Jawiya,,,和局,1x2,5.5,2.97,3.078,78.69,10,3,1796667300.0,BB,,,,push,,,,,
 2026-12-06T23:53:46Z,football,Netherlands Eerste Divisie,Jong AZ Alkmaar,TOP Oss,,,和局,1x2,4.45,2.8,2.9809,49.28,10,3,1796670000.0,BB,,,,push,,,,,
+2026-12-06T23:54:29Z,football,England National League South,Dagenham and Redbridge FC,Dorking Wanderers,,,让球客胜,hc,1.8,0,1.7409,3.39,0,3,1796759100,ALL,pinnacle,,,ws_scan,,+0.5,5322290,,
+2026-12-06T23:54:53Z,tennis,ATP Challenger - La Paz Open,Ryan Dickerson (USA),Franco Agamenone (ITA),,,让盘主胜,hc,2.41,0,2.3521,2.46,0,3,1796742000,BB,pinnacle,,,ws_scan,,+1.5,6031520,,
+2026-12-06T23:58:07Z,basketball,China CBA,Shenzhen Leopards,Zhejiang Golden Bulls,,,小分,ou,1.88,0,1.8083,3.97,0,3,1796643300,ALL,pinnacle,,,ws_scan,,166.5,6194786,,
+2026-12-07T00:00:21Z,ice_hockey,Vysshaya Hokkeinaya Liga,HC Kaluga,Zauralye Kurgan,,,小分,ou,2.09,1.9346,1.9567,6.81,50,3,1796659200.0,BB/FB,,,,push,,3.5,,,
+2026-12-07T00:00:21Z,ice_hockey,MHL Junior Hockey League,Loko 76 Yaroslavl,Omskie Yastreby,,,小分,ou,1.91,1.7519,1.7699,7.92,40,3,1796657400.0,BB/FB,,,,push,,5.5,,,
