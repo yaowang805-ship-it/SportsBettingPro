@@ -6642,8 +6642,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-06T23:34:20Z,tennis,ATP Challenger - Rio de Janeiro Open,Javier Barranco Cosano (ESP),Joaquin Aguilar Cardozo (URU),,,让盘主胜,hc,1.72,0,1.6671,3.18,0,3,1796734800,BB,pinnacle,,,ws_scan,,+1.5,6031648,,
 2026-12-06T23:35:05Z,tennis,ATP Challenger - Rio de Janeiro Open,Vladyslav Orlov (UKR),Franco Ribero (ARG),,,让盘主胜,hc,2.0,0,1.9458,2.79,0,3,1796734800,BB,pinnacle,,,ws_scan,,-1.5,6031650,,
 2026-12-06T23:35:29Z,tennis,ATP Challenger - Trnava 2 Open,Ivan Ivanov (BUL),Jack Loge (BEL),,,让盘主胜,hc,1.56,0,1.497,4.21,0,3,1796634000,BB,pinnacle,,,ws_scan,,+1.5,6031617,,
-2026-12-06T23:35:58Z,basketball,Austria Basketball Superliga,SKN St. Polten Basketball,UBSC Graz,,,客胜,1x2,1.93,0,1.892,2.01,0,2,1796747400,ALL,pinnacle,,,ws_scan,,,6025405,,
-2026-12-06T23:35:58Z,basketball,Austria Basketball Superliga,SKN St. Polten Basketball,UBSC Graz,,,让分客胜,hc,1.81,0,1.7089,5.92,0,2,1796747400,ALL,pinnacle,,,ws_scan,,+1.5,6025405,,
+2026-12-06T23:35:58Z,basketball,Austria Basketball Superliga,SKN St. Polten Basketball,UBSC Graz,,,客胜,1x2,1.93,0,1.892,2.01,0,2,1796747400,ALL,pinnacle,,,ws_scan,,,6025405,1,odds_changed
+2026-12-06T23:35:58Z,basketball,Austria Basketball Superliga,SKN St. Polten Basketball,UBSC Graz,,,让分客胜,hc,1.81,0,1.7089,5.92,0,2,1796747400,ALL,pinnacle,,,ws_scan,,+1.5,6025405,1,odds_changed
 2026-12-06T23:36:03Z,tennis,ATP Challenger - Trnava 2 Open,Lukas Pokorny (SVK),Benito Sanchez Martinez (GER),,,让盘客胜,hc,2.48,0,2.4212,2.43,0,3,1796724000,BB,pinnacle,,,ws_scan,,-1.5,6031622,,
 2026-12-06T23:36:28Z,tennis,ATP Challenger - Trnava 2 Open,Ivan Ivanov (BUL),Jack Loge (BEL),,,主胜,1x2,2.36,0,2.2301,5.83,0,3,1796634000,BB,pinnacle,,,ws_scan,,,6031617,,
 2026-12-06T23:36:39Z,football,England National League South,Maidenhead United FC,Truro City FC,,,客胜,1x2,1.97,0,1.8383,7.16,0,3,1796759100,ALL,pinnacle,,,ws_scan,,,5201235,,
@@ -6690,7 +6690,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-07T00:30:46Z,football,Bolivia Division Profesional,CA Nacional Potosi,San Antonio Bulo Bulo,,,让球主胜,hc,1.91,1.813,1.8548,2.98,40,2,1796684400.0,FB,,,,push,,-2,,,
 2026-12-07T00:30:46Z,ice_hockey,MHL Junior Hockey League,Loko 76 Yaroslavl,Omskie Yastreby,,,小分,ou,1.91,1.7519,1.7699,7.92,40,3,1796657400.0,BB/FB,,,,push,,5.5,,,
 2026-12-07T00:30:46Z,football,Hong Kong League Cup,Tai Po FC,Kitchee SC,,,主胜,1x2,5.05,4.13,4.2376,19.17,10,3,1796644800.0,BB/FB,,,,push,,,,,
-2026-12-07T00:34:22Z,football,Bolivia Division Profesional,Independiente Petrolero,The Strongest,,,主胜,1x2,1.66,0,1.6137,2.87,0,2,1796684400,ALL,pinnacle,,,ws_scan,,,6013731,,
+2026-12-07T00:34:22Z,football,Bolivia Division Profesional,Independiente Petrolero,The Strongest,,,主胜,1x2,1.66,0,1.6137,2.87,0,2,1796684400,ALL,pinnacle,,,ws_scan,,,6013731,1,odds_changed
 2026-12-07T00:34:50Z,football,Hong Kong League Cup,Tai Po FC,Kitchee SC,,,主胜,1x2,4.61,0,4.2376,8.79,0,3,1796644800,BB,pinnacle,,,ws_scan,,,6024316,,
 2026-12-07T00:34:50Z,football,Colombia Primera A-Playoff,Independiente Santa Fe,Independiente Medellin,,,主胜,1x2,2.0,0,1.9556,2.27,0,2,1796862600,ALL,pinnacle,,,ws_scan,,,6163215,,
 2026-12-07T00:35:19Z,football,Bolivia Division Profesional,Independiente Petrolero,The Strongest,,,主胜,1x2,1.71,1.5747,1.6137,5.97,50,2,1796684400.0,FB,,,,push,,,,,
@@ -6702,3 +6702,6 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-07T00:37:14Z,basketball,China CBA,Xinjiang Flying Tigers,Qingdao Eagles,,,客胜,1x2,1.81,0,1.7404,4.0,0,3,1796644800,ALL,pinnacle,,,ws_scan,,,5626276,,
 2026-12-07T00:44:12Z,football,Australia A-League Women,Central Coast Mariners FC (w),Brisbane Roar FC (w),,,小球,ou,1.98,0,1.8049,9.7,0,4,1797141600,ALL,pinnacle,,,ws_scan,,3.0,6030330,,
 2026-12-07T00:49:34Z,football,Bolivia Division Profesional,Independiente Petrolero,The Strongest,,,让球主胜,hc,1.93,1.8264,1.8675,3.35,40,2,1796684400.0,BB,,,,push,,-1,,,
+2026-12-07T01:01:07Z,american_football,NFL,San Francisco 49ers,Los Angeles Rams,,,客胜,1x2,2.73,0,2.4447,11.67,0,1,1797197100,BB,pinnacle,,,ws_scan,,,5484189,,
+2026-12-07T01:01:40Z,ice_hockey,MHL Junior Hockey League,Loko 76 Yaroslavl,Omskie Yastreby,,,小分,ou,1.91,1.7519,1.7699,7.92,40,3,1796657400.0,BB/FB,,,,push,,5.5,,,
+2026-12-07T01:01:40Z,ice_hockey,Vysshaya Hokkeinaya Liga,HC Kaluga,Zauralye Kurgan,,,小分,ou,2.09,1.9346,1.9567,6.81,20,3,1796659200.0,BB/FB,,,,push,,3.5,,,
