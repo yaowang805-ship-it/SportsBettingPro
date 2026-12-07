@@ -1,5 +1,5 @@
 {
-  "balance": 12792.53,
+  "balance": 12712.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2001,6 +2001,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796659200.0,
       "created_at": "2026-12-07T08:39:58.669846+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_李斯顿_哈索威_让球主胜(+05)",
+      "sport": "football",
+      "league": "英格兰南部超级联赛中部",
+      "home_team": "李斯顿",
+      "away_team": "哈索威",
+      "home_cn": "李斯顿",
+      "away_cn": "哈索威",
+      "market": "handicap",
+      "market_type": "让球主胜(+0.5)",
+      "sub_market": "hc",
+      "line": "+0.5",
+      "odds": 1.87,
+      "stake": 40,
+      "model_prob": 0.5491,
+      "ev_pct": 2.69,
+      "pin_odds": 1.7634,
+      "fair_price": 1.8211,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796759100.0,
+      "created_at": "2026-12-07T22:40:23.034633+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_东方联队_拉西萨莱联_让球主胜(-05)",
+      "sport": "football",
+      "league": "泰国联赛杯",
+      "home_team": "东方联队",
+      "away_team": "拉西萨莱联",
+      "home_cn": "东方联队",
+      "away_cn": "拉西萨莱联",
+      "market": "handicap",
+      "market_type": "让球主胜(-0.5)",
+      "sub_market": "hc",
+      "line": "-0.5",
+      "odds": 1.95,
+      "stake": 40,
+      "model_prob": 0.535,
+      "ev_pct": 4.32,
+      "pin_odds": 1.8,
+      "fair_price": 1.8693,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796724000.0,
+      "created_at": "2026-12-07T22:40:23.034694+00:00",
       "track_only": false
     }
   ],
@@ -19801,9 +19847,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-07",
-    "used": 470.0,
-    "bets": 16
+    "date": "2026-12-08",
+    "used": 80.0,
+    "bets": 2
   },
   "updated": null
 }
