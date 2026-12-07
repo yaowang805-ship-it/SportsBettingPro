@@ -12490,5 +12490,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 1.94
+ },
+ {
+  "ts": 1796683296.0475252,
+  "match_id": 6020023,
+  "market_id": 150226629,
+  "option_type": 2,
+  "sport": 3,
+  "home": "防卫者体育",
+  "away": "阿瓜达",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   31,
+   38
+  ],
+  "bb_odds": 1.15,
+  "fair": 1.1195,
+  "ev": 3.85,
+  "spread": null,
+  "bb_ts": 1796683295.017298,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
