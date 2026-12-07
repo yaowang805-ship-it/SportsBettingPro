@@ -11691,7 +11691,8 @@
   "clv_sign": null,
   "clv_anchor": "no_outcome",
   "clv_elapsed_s": null,
-  "_not_found": 1
+  "_not_found": 3,
+  "_unresolvable": true
  },
  {
   "ts": 1796678069.6247401,
@@ -11723,7 +11724,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "_not_found": 1
  },
  {
   "ts": 1796678572.998574,
