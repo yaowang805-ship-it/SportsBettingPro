@@ -6606,7 +6606,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-06T22:50:00Z,football,Czech Republic 1. Liga,FC Hradec Kralove,FC Zbrojovka Brno,,,主胜,1x2,1.83,0,1.7938,2.02,0,2,1797094800,ALL,pinnacle,,,ws_scan,,,6023997,1,odds_changed
 2026-12-06T22:51:59Z,football,Austria Bundesliga,FC Salzburg,Wolfsberger AC,,,客胜,1x2,11.2,0,10.6698,4.97,0,2,1797168600,ALL,pinnacle,,,ws_scan,,,5165822,,
 2026-12-06T22:54:46Z,football,USA Major League Soccer-Playoff,Vancouver Whitecaps FC,San Jose Earthquakes,,,和局,1x2,5.4,0,3.0906,74.72,0,1,1796599800,ALL,pinnacle,,,pin_drop,,,6015274,1,odds_changed
-2026-12-06T23:04:19Z,tennis,ATP Challenger - Nonthaburi 3 Open,S D Prajwal Dev (IND),Veerawit Kamput (THA),,,让盘主胜,hc,1.54,0,1.5015,2.56,0,3,1796612400,BB,pinnacle,,,ws_scan,,-1.5,6031701,,
+2026-12-06T23:04:19Z,tennis,ATP Challenger - Nonthaburi 3 Open,S D Prajwal Dev (IND),Veerawit Kamput (THA),,,让盘主胜,hc,1.54,0,1.5015,2.56,0,3,1796612400,BB,pinnacle,,,ws_scan,,-1.5,6031701,1,odds_changed
 2026-12-06T23:04:19Z,tennis,ATP Challenger - Trnava 2 Open,Janos Fekete (SVK),Michal Krajci (SVK),,,主胜,1x2,5.15,0,4.9919,3.17,0,3,1796637600,BB,pinnacle,,,ws_scan,,,6032913,1,odds_changed
 2026-12-06T23:04:22Z,tennis,ATP Challenger - Trnava 2 Open,John Sperle (GER),Michael Vrbensky (CZE),,,主胜,1x2,4.15,0,3.8078,8.99,0,3,1796641800,BB,pinnacle,,,ws_scan,,,6033736,,
 2026-12-06T23:05:22Z,basketball,Japan B.League Premier,Shinshu Brave Warriors,Chiba Jets Funabashi,,,让分客胜,hc,1.84,0,1.801,2.17,0,2,1796637900,BB,pinnacle,,,ws_scan,,+1.5,5357610,1,odds_changed
@@ -6698,3 +6698,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-07T00:35:19Z,football,Spain LaLiga,Sevilla FC,Malaga CF,,,和局,1x2,4.63,2.53,2.6311,75.97,10,1,1796673600.0,BB,,,,push,,,,,
 2026-12-07T00:35:19Z,football,AFC Champions League Elite,Al Sadd SC,AL Quwa AL Jawiya,,,和局,1x2,5.5,2.97,3.078,78.69,10,3,1796667300.0,BB,,,,push,,,,,
 2026-12-07T00:35:19Z,football,Netherlands Eerste Divisie,Jong AZ Alkmaar,TOP Oss,,,和局,1x2,4.45,2.76,2.9356,51.59,0,3,1796670000.0,BB,,,,push,,,,,
+2026-12-07T00:36:29Z,football,Jamaica Premier League,Molynes United FC,Humble Lions FC,,,客胜,1x2,5.1,0,4.956,2.91,0,2,1796681100,ALL,pinnacle,,,ws_scan,,,5585148,1,odds_changed
+2026-12-07T00:37:14Z,basketball,China CBA,Xinjiang Flying Tigers,Qingdao Eagles,,,客胜,1x2,1.81,0,1.7404,4.0,0,3,1796644800,ALL,pinnacle,,,ws_scan,,,5626276,,
+2026-12-07T00:44:12Z,football,Australia A-League Women,Central Coast Mariners FC (w),Brisbane Roar FC (w),,,小球,ou,1.98,0,1.8049,9.7,0,4,1797141600,ALL,pinnacle,,,ws_scan,,3.0,6030330,,
+2026-12-07T00:49:34Z,football,Bolivia Division Profesional,Independiente Petrolero,The Strongest,,,让球主胜,hc,1.93,1.8264,1.8675,3.35,40,2,1796684400.0,BB,,,,push,,-1,,,

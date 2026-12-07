@@ -1,5 +1,5 @@
 {
-  "balance": 12702.53,
+  "balance": 12662.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2116,6 +2116,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796684400.0,
       "created_at": "2026-12-07T00:35:19.253153+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_佩特罗独立_最强者_让球主胜(-1)",
+      "sport": "football",
+      "league": "玻利维亚甲级联赛",
+      "home_team": "佩特罗独立",
+      "away_team": "最强者",
+      "home_cn": "佩特罗独立",
+      "away_cn": "最强者",
+      "market": "handicap",
+      "market_type": "让球主胜(-1)",
+      "sub_market": "hc",
+      "line": "-1",
+      "odds": 1.93,
+      "stake": 40,
+      "model_prob": 0.5355,
+      "ev_pct": 3.35,
+      "pin_odds": 1.8264,
+      "fair_price": 1.8675,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796684400.0,
+      "created_at": "2026-12-07T00:49:30.595829+00:00",
       "track_only": false
     }
   ],
@@ -19797,8 +19820,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-07",
-    "used": 360.0,
-    "bets": 12
+    "used": 400.0,
+    "bets": 13
   },
   "updated": null
 }
