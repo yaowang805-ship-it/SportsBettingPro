@@ -11595,9 +11595,9 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 1257.11
  },
  {
   "ts": 1796600476.933132,
@@ -12023,9 +12023,9 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null,
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 850.54,
   "clv": -31.3
  },
  {
@@ -12489,5 +12489,70 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 14.11,
   "clv": -14.82
+ },
+ {
+  "ts": 1796601575.530658,
+  "match_id": 5949906,
+  "market_id": 151256969,
+  "option_type": 4,
+  "sport": 2,
+  "home": "圣路易斯蓝调",
+  "away": "纳什维尔掠夺者",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 7.0,
+  "bsc": [
+   3,
+   2
+  ],
+  "bb_odds": 1.66,
+  "fair": 1.4217,
+  "ev": 3.18,
+  "spread": null,
+  "bb_ts": 1796601575.100877,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 16.76
+ },
+ {
+  "ts": 1796601759.2002728,
+  "match_id": 5816010,
+  "market_id": 151289957,
+  "option_type": 2,
+  "sport": 3,
+  "home": "圣尼古拉斯",
+  "away": "佩尔加米诺篮球",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": 17.5,
+  "bsc": [
+   35,
+   20
+  ],
+  "bb_odds": 1.83,
+  "fair": 1.7047,
+  "ev": 7.77,
+  "spread": null,
+  "bb_ts": 1796601758.377912,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
