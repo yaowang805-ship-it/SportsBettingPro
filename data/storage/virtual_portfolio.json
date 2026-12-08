@@ -1,5 +1,5 @@
 {
-  "balance": 12502.53,
+  "balance": 12452.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2001,6 +2001,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796815800.0,
       "created_at": "2026-12-08T23:37:17.551956+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_利耶帕亚_科卡斯亚BC_主胜",
+      "sport": "basketball",
+      "league": "欧洲北部篮球联赛",
+      "home_team": "利耶帕亚",
+      "away_team": "科卡斯亚BC",
+      "home_cn": "利耶帕亚",
+      "away_cn": "科卡斯亚BC",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.05,
+      "stake": 40,
+      "model_prob": 0.5113,
+      "ev_pct": 4.82,
+      "pin_odds": 1.8696,
+      "fair_price": 1.9558,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796835600.0,
+      "created_at": "2026-12-08T23:39:52.144469+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_上海久事_山西汾酒股份_小分(1915)",
+      "sport": "basketball",
+      "league": "中国男子篮球职业联赛",
+      "home_team": "上海久事",
+      "away_team": "山西汾酒股份",
+      "home_cn": "上海久事",
+      "away_cn": "山西汾酒股份",
+      "market": "over_under",
+      "market_type": "小分(191.5)",
+      "sub_market": "ou",
+      "line": "191.5",
+      "odds": 1.88,
+      "stake": 10,
+      "model_prob": 0.5665,
+      "ev_pct": 6.51,
+      "pin_odds": 1.7143,
+      "fair_price": 1.7651,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796816100.0,
+      "created_at": "2026-12-08T23:39:52.144511+00:00",
       "track_only": false
     }
   ],
@@ -20447,8 +20493,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 370.0,
-    "bets": 16
+    "used": 420.0,
+    "bets": 18
   },
   "updated": null
 }
