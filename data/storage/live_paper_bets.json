@@ -1534,7 +1534,8 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 283.26,
-  "clv": -10.64
+  "clv": -10.64,
+  "_not_found": 1
  },
  {
   "ts": 1796690983.498865,
@@ -1567,7 +1568,8 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 283.26,
-  "clv": -12.83
+  "clv": -12.83,
+  "_not_found": 1
  },
  {
   "ts": 1796691057.8494122,
@@ -5060,5 +5062,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 6.92
+ },
+ {
+  "ts": 1796698157.510647,
+  "match_id": 6037030,
+  "market_id": 151452477,
+  "option_type": 1,
+  "sport": 5,
+  "home": "西胁一树 (日本)",
+  "away": "亚历山大·张 (美国)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": 5.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.9,
+  "fair": 1.8235,
+  "ev": 8.0,
+  "spread": null,
+  "bb_ts": 1796698157.053774,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]
