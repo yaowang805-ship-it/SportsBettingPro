@@ -1,5 +1,5 @@
 {
-  "balance": 12592.53,
+  "balance": 12582.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1886,6 +1886,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796814000.0,
       "created_at": "2026-12-08T23:16:00.282651+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_巴杨卡拉泗水联_加鲁达雅克萨_和局",
+      "sport": "football",
+      "league": "印尼超级联赛",
+      "home_team": "巴杨卡拉泗水联",
+      "away_team": "加鲁达雅克萨",
+      "home_cn": "巴杨卡拉泗水联",
+      "away_cn": "加鲁达雅克萨",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.76,
+      "stake": 10,
+      "model_prob": 0.3937,
+      "ev_pct": 48.03,
+      "pin_odds": 2.41,
+      "fair_price": 2.54,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796817600.0,
+      "created_at": "2026-12-08T23:24:40.144800+00:00",
       "track_only": false
     }
   ],
@@ -20332,8 +20355,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 280.0,
-    "bets": 11
+    "used": 290.0,
+    "bets": 12
   },
   "updated": null
 }
