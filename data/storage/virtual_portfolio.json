@@ -3,29 +3,6 @@
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
-      "id": "bb_vs_pin_over_under_汉诺威96_柏林赫塔_大球(30)",
-      "sport": "football",
-      "league": "德国乙级联赛",
-      "home_team": "汉诺威96",
-      "away_team": "柏林赫塔",
-      "home_cn": "汉诺威96",
-      "away_cn": "柏林赫塔",
-      "market": "over_under",
-      "market_type": "大球(3.0)",
-      "sub_market": "ou",
-      "line": "3.0",
-      "odds": 1.94,
-      "stake": 40,
-      "model_prob": 0.5273,
-      "ev_pct": 2.3,
-      "pin_odds": 1.8929,
-      "fair_price": 1.8963,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1796499000.0,
-      "created_at": "2026-12-05T02:53:43.924680+00:00",
-      "track_only": false
-    },
-    {
       "id": "bb_vs_pin_over_under_真果汁_阿内特加登斯_大球(30)",
       "sport": "football",
       "league": "牙买加超级联赛",
@@ -1590,52 +1567,6 @@
       "track_only": false
     },
     {
-      "id": "bb_vs_pin_1x2_斯旺西_博尔顿_和局",
-      "sport": "football",
-      "league": "英格兰冠军联赛",
-      "home_team": "斯旺西",
-      "away_team": "博尔顿",
-      "home_cn": "斯旺西",
-      "away_cn": "博尔顿",
-      "market": "1x2",
-      "market_type": "和局",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 3.98,
-      "stake": 10,
-      "model_prob": 0.3772,
-      "ev_pct": 50.13,
-      "pin_odds": 2.54,
-      "fair_price": 2.6511,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1796759100.0,
-      "created_at": "2026-12-08T02:50:09.426958+00:00",
-      "track_only": false
-    },
-    {
-      "id": "bb_vs_pin_1x2_伯明翰_沃特福德_和局",
-      "sport": "football",
-      "league": "英格兰冠军联赛",
-      "home_team": "伯明翰",
-      "away_team": "沃特福德",
-      "home_cn": "伯明翰",
-      "away_cn": "沃特福德",
-      "market": "1x2",
-      "market_type": "和局",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 4.47,
-      "stake": 10,
-      "model_prob": 0.3592,
-      "ev_pct": 60.55,
-      "pin_odds": 2.65,
-      "fair_price": 2.7841,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1796760000.0,
-      "created_at": "2026-12-08T02:50:09.426997+00:00",
-      "track_only": false
-    },
-    {
       "id": "bb_vs_pin_1x2_披集府_春武里_主胜",
       "sport": "football",
       "league": "泰国联赛杯",
@@ -1657,6 +1588,29 @@
       "commence_time": 1796729400.0,
       "created_at": "2026-12-08T02:50:09.427083+00:00",
       "track_only": true
+    },
+    {
+      "id": "bb_vs_pin_handicap_贝西克塔斯_(女)_1207安塔利亚_(女)_让球主胜(-3)",
+      "sport": "football",
+      "league": "土耳其女子超级联赛",
+      "home_team": "贝西克塔斯 (女)",
+      "away_team": "1207安塔利亚 (女)",
+      "home_cn": "贝西克塔斯 (女)",
+      "away_cn": "1207安塔利亚 (女)",
+      "market": "handicap",
+      "market_type": "让球主胜(-3)",
+      "sub_market": "hc",
+      "line": "-3",
+      "odds": 1.8,
+      "stake": 40,
+      "model_prob": 0.5901,
+      "ev_pct": 6.22,
+      "pin_odds": 1.5747,
+      "fair_price": 1.6946,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796727600.0,
+      "created_at": "2026-12-08T07:55:08.045519+00:00",
+      "track_only": false
     }
   ],
   "settled": {
@@ -20083,12 +20037,27 @@
       "home_cn": "杰帕拉",
       "away_cn": "阿雷马",
       "market_type": "让球主胜(+0.5)"
+    },
+    {
+      "id": "bb_vs_pin_over_under_汉诺威96_柏林赫塔_大球(30)",
+      "match": "40¥ @ 1.94 (超时作废)",
+      "date": "2026-12-08T06:01:02.103564+00:00",
+      "stake": 40,
+      "odds": 1.94,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "德国乙级联赛",
+      "sport": "football",
+      "home_cn": "汉诺威96",
+      "away_cn": "柏林赫塔",
+      "market_type": "大球(3.0)"
     }
   ],
   "daily_budget": {
     "date": "2026-12-08",
-    "used": 570.0,
-    "bets": 29
+    "used": 610.0,
+    "bets": 30
   },
   "updated": null
 }
