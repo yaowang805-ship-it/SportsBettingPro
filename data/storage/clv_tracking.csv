@@ -6671,7 +6671,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-07T00:03:25Z,football,Spain LaLiga,Sevilla FC,Malaga CF,,,和局,1x2,4.63,2.53,2.6311,75.97,10,1,1796673600.0,BB,,,,push,,,,,
 2026-12-07T00:03:25Z,football,AFC Champions League Elite,Al Sadd SC,AL Quwa AL Jawiya,,,和局,1x2,5.5,2.97,3.078,78.69,10,3,1796667300.0,BB,,,,push,,,,,
 2026-12-07T00:03:25Z,football,Netherlands Eerste Divisie,Jong AZ Alkmaar,TOP Oss,,,和局,1x2,4.45,2.8,2.9809,49.28,10,3,1796670000.0,BB,,,,push,,,,,
-2026-12-07T00:05:06Z,football,Japan J.League,Sanfrecce Hiroshima,Kashima Antlers,,,让球客胜,hc,1.82,0,1.6904,7.67,0,2,1797138000,ALL,pinnacle,,,ws_scan,,+0.5,5156782,,
+2026-12-07T00:05:06Z,football,Japan J.League,Sanfrecce Hiroshima,Kashima Antlers,,,让球客胜,hc,1.82,0,1.6904,7.67,0,2,1797138000,ALL,pinnacle,,,ws_scan,,+0.5,5156782,1,odds_changed
 2026-12-07T00:05:41Z,football,Spain LaLiga,FC Barcelona,Real Sociedad,,,和局,1x2,13.3,0,7.6119,74.73,0,1,1797710400,ALL,pinnacle,,,pin_drop,,,5192440,1,odds_changed
 2026-12-07T00:05:41Z,football,Spain LaLiga,FC Barcelona,Real Sociedad,,,客胜,1x2,27.0,0,15.6004,73.07,0,1,1797710400,ALL,pinnacle,,,pin_drop,,,5192440,1,odds_changed
 2026-12-07T00:05:54Z,football,Spain LaLiga,FC Barcelona,Real Sociedad,,,小球,ou,1.89,0,1.8384,2.81,0,1,1797710400,ALL,pinnacle,,,ws_scan,,4.5,5192440,1,odds_changed
@@ -7533,3 +7533,4 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-08T23:13:29Z,football,Japan Emperor Cup,Kashima Antlers,Cerezo Osaka,,,和局,1x2,4.9,2.85,3.0053,63.05,10,3,1796810400.0,BB,,,,push,,,,,
 2026-12-08T23:13:29Z,ice_hockey,Sweden Hockey Allsvenskan,Almtuna IS,IK Oskarshamn,,,让球主胜,hc,1.76,1.1795,1.4679,19.9,0,2,1796839200.0,BB/FB,,,,push,,+1,,,
 2026-12-08T23:13:29Z,ice_hockey,Germany Eishockey Liga,Lowen Frankfurt,Augsburger Panther,,,让球主胜,hc,1.58,1.1695,1.4372,9.93,0,3,1796841000.0,BB/FB,,,,push,,+1,,,
+2026-12-08T23:15:01Z,baseball,Mexican Pacific League,Tomateros De Culiacan,Naranjeros de Hermosillo,,,小分,ou,1.83,1.5155,1.5961,14.65,50,3,1796781900.0,BB/FB,,,,push,,11.5,,,
