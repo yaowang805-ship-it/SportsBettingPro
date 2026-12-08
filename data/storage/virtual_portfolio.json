@@ -1,5 +1,5 @@
 {
-  "balance": 12582.53,
+  "balance": 12532.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1909,6 +1909,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796817600.0,
       "created_at": "2026-12-08T23:24:40.144800+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_库利亚坎蕃茄队_埃莫西利洛纳兰赫罗_小分(105)",
+      "sport": "baseball",
+      "league": "墨西哥太平洋联盟",
+      "home_team": "库利亚坎蕃茄队",
+      "away_team": "埃莫西利洛纳兰赫罗",
+      "home_cn": "库利亚坎蕃茄队",
+      "away_cn": "埃莫西利洛纳兰赫罗",
+      "market": "over_under",
+      "market_type": "小分(10.5)",
+      "sub_market": "ou",
+      "line": "10.5",
+      "odds": 1.82,
+      "stake": 50,
+      "model_prob": 0.572,
+      "ev_pct": 4.1,
+      "pin_odds": 1.6757,
+      "fair_price": 1.7484,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796781900.0,
+      "created_at": "2026-12-08T23:29:44.592855+00:00",
       "track_only": false
     }
   ],
@@ -20355,8 +20378,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 290.0,
-    "bets": 12
+    "used": 340.0,
+    "bets": 13
   },
   "updated": null
 }
