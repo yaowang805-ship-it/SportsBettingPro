@@ -1,5 +1,5 @@
 {
-  "balance": 12602.53,
+  "balance": 12592.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1863,6 +1863,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796810400.0,
       "created_at": "2026-12-08T23:13:29.146753+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_宋卡_帕塔尼_让球主胜(+05)",
+      "sport": "football",
+      "league": "泰国联赛杯",
+      "home_team": "宋卡",
+      "away_team": "帕塔尼",
+      "home_cn": "宋卡",
+      "away_cn": "帕塔尼",
+      "market": "handicap",
+      "market_type": "让球主胜(+0.5)",
+      "sub_market": "hc",
+      "line": "+0.5",
+      "odds": 1.82,
+      "stake": 10,
+      "model_prob": 0.6002,
+      "ev_pct": 9.24,
+      "pin_odds": 1.5682,
+      "fair_price": 1.6661,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796814000.0,
+      "created_at": "2026-12-08T23:16:00.282651+00:00",
       "track_only": false
     }
   ],
@@ -20309,8 +20332,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 270.0,
-    "bets": 10
+    "used": 280.0,
+    "bets": 11
   },
   "updated": null
 }
