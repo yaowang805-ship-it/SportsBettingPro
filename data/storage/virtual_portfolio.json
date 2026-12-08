@@ -1,5 +1,5 @@
 {
-  "balance": 12532.53,
+  "balance": 12512.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1932,6 +1932,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796781900.0,
       "created_at": "2026-12-08T23:29:44.592855+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_浙江稠州金租_宁波富邦_小分(1725)",
+      "sport": "basketball",
+      "league": "中国男子篮球职业联赛",
+      "home_team": "浙江稠州金租",
+      "away_team": "宁波富邦",
+      "home_cn": "浙江稠州金租",
+      "away_cn": "宁波富邦",
+      "market": "over_under",
+      "market_type": "小分(172.5)",
+      "sub_market": "ou",
+      "line": "172.5",
+      "odds": 1.88,
+      "stake": 10,
+      "model_prob": 0.5583,
+      "ev_pct": 4.96,
+      "pin_odds": 1.7463,
+      "fair_price": 1.7912,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796816100.0,
+      "created_at": "2026-12-08T23:31:43.231779+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_上海久事_山西汾酒股份_小分(1925)",
+      "sport": "basketball",
+      "league": "中国男子篮球职业联赛",
+      "home_team": "上海久事",
+      "away_team": "山西汾酒股份",
+      "home_cn": "上海久事",
+      "away_cn": "山西汾酒股份",
+      "market": "over_under",
+      "market_type": "小分(192.5)",
+      "sub_market": "ou",
+      "line": "192.5",
+      "odds": 1.88,
+      "stake": 10,
+      "model_prob": 0.5565,
+      "ev_pct": 4.62,
+      "pin_odds": 1.7519,
+      "fair_price": 1.7969,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796816100.0,
+      "created_at": "2026-12-08T23:31:43.231819+00:00",
       "track_only": false
     }
   ],
@@ -20378,8 +20424,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 340.0,
-    "bets": 13
+    "used": 360.0,
+    "bets": 15
   },
   "updated": null
 }

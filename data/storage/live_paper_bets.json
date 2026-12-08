@@ -21489,9 +21489,9 @@
   "spread": null,
   "bb_ts": 1796765414.939431,
   "stake": 0,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -0.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -21499,7 +21499,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -13.33
+  "clv": -13.33,
+  "final_score": [
+   2,
+   0
+  ]
  },
  {
   "ts": 1796765454.345335,
@@ -21522,9 +21526,9 @@
   "spread": null,
   "bb_ts": 1796765452.571917,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -21532,7 +21536,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 16.85,
-  "clv": -17.4
+  "clv": -17.4,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1796765514.348073,
@@ -22318,5 +22326,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -0.67
+ },
+ {
+  "ts": 1796772619.0644732,
+  "match_id": 6025763,
+  "market_id": 150749333,
+  "option_type": 3,
+  "sport": 1,
+  "home": "秘鲁体育大学",
+  "away": "利马联盟",
+  "designation": "和局",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.67,
+  "fair": 1.5321,
+  "ev": 3.22,
+  "spread": null,
+  "bb_ts": 1796772618.964994,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
