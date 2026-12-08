@@ -1,5 +1,5 @@
 {
-  "balance": 12902.53,
+  "balance": 12872.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1610,6 +1610,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796727600.0,
       "created_at": "2026-12-08T07:55:08.045519+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_贝西克塔斯_(女)_1207安塔利亚_(女)_让球主胜(-35)",
+      "sport": "football",
+      "league": "土耳其女子超级联赛",
+      "home_team": "贝西克塔斯 (女)",
+      "away_team": "1207安塔利亚 (女)",
+      "home_cn": "贝西克塔斯 (女)",
+      "away_cn": "1207安塔利亚 (女)",
+      "market": "handicap",
+      "market_type": "让球主胜(-3.5)",
+      "sub_market": "hc",
+      "line": "-3.5",
+      "odds": 1.93,
+      "stake": 30,
+      "model_prob": 0.5696,
+      "ev_pct": 9.93,
+      "pin_odds": 1.6494,
+      "fair_price": 1.7557,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796727600.0,
+      "created_at": "2026-12-08T08:09:46.512674+00:00",
       "track_only": false
     }
   ],
@@ -20056,8 +20079,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-08",
-    "used": 610.0,
-    "bets": 30
+    "used": 640.0,
+    "bets": 31
   },
   "updated": null
 }
