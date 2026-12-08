@@ -7119,7 +7119,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-08T01:12:30Z,tennis,ATP Challenger - Monastir 3 Open,Alberto Barroso Campos (ESP),Gilles Arnaud Bailly (BEL),,,主胜,1x2,4.08,0,3.8143,6.96,0,3,1796742000,BB,pinnacle,,,ws_scan,,,6038144,,
 2026-12-08T01:12:30Z,tennis,ATP Challenger - Monastir 3 Open,Alberto Barroso Campos (ESP),Gilles Arnaud Bailly (BEL),,,让盘主胜,hc,2.23,0,2.1836,2.12,0,3,1796742000,BB,pinnacle,,,ws_scan,,+1.5,6038144,,
 2026-12-08T01:14:58Z,tennis,ATP Challenger - Copenhagen Open,Arthur Cazaux (FRA),Mert Alkaya (TUR),,,让盘主胜,hc,1.64,0,1.5926,2.98,0,3,1796728800,BB,pinnacle,,,ws_scan,,-1.5,6038013,,
-2026-12-08T01:19:33Z,tennis,ATP Challenger - Copenhagen Open,Jacopo Vasami (ITA),Filip Pieczonka (POL),,,主胜,1x2,3.02,0,2.9394,2.74,0,3,1796724600,BB,pinnacle,,,ws_scan,,,6037989,,
+2026-12-08T01:19:33Z,tennis,ATP Challenger - Copenhagen Open,Jacopo Vasami (ITA),Filip Pieczonka (POL),,,主胜,1x2,3.02,0,2.9394,2.74,0,3,1796724600,BB,pinnacle,,,ws_scan,,,6037989,1,odds_changed
 2026-12-08T01:24:34Z,football,AFC Champions League Two,Al Nahda,Al Faisaly Amman,,,和局,1x2,3.47,0,3.329,4.24,0,2,1796832000,ALL,pinnacle,,,ws_scan,,,6016492,,
 2026-12-08T01:24:39Z,football,Thailand League Cup,Thapluang United,Bangkok United,,,让球客胜,hc,1.9,0,1.7458,8.83,0,3,1796727600,ALL,pinnacle,,,ws_scan,,-1,6191015,,
 2026-12-08T01:25:08Z,tennis,ATP Challenger - La Paz Open,Victor Bini (BRA),Stefan Horia Haita (ROU),,,主胜,1x2,5.55,0,5.2666,5.38,0,3,1796746200,BB,pinnacle,,,ws_scan,,,6039231,,
@@ -7133,3 +7133,5 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-08T02:06:26Z,football,England National League South,Maidenhead United FC,Truro City FC,,,小球,ou,1.91,0,1.8283,4.47,0,3,1796759100,ALL,pinnacle,,,ws_scan,,3.0,5322299,,
 2026-12-08T02:15:36Z,football,AGCFF Gulf Club Champions League,Kazma SC,Al Ettifaq FC,,,让球主胜,hc,1.8,0,1.6367,9.98,0,2,1796738400,BB,pinnacle,,,ws_scan,,+1.5,5626751,,
 2026-12-08T02:16:38Z,football,England Southern League Premier Division South,Malvern Town,Bath City FC,,,让球主胜,hc,1.97,1.5714,1.6672,18.16,40,2,1796759100.0,FB,,,,push,,+0.5,,,
+2026-12-08T02:24:52Z,ice_hockey,NHL,Pittsburgh Penguins,Chicago Blackhawks,,,让球客胜,hc,1.82,0,1.7621,3.29,0,1,1796776200,BB,pinnacle,,,ws_scan,,+1,5950859,,
+2026-12-08T02:49:55Z,football,Indonesia Championship League,Persiba Balikpapan,Persis Solo,,,让球主胜,hc,2.01,1.5814,1.6805,19.61,40,3,1796718600.0,BB/FB,,,,push,,+0.5,,,
