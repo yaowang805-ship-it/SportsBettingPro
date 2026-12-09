@@ -1,5 +1,5 @@
 {
-  "balance": 12452.53,
+  "balance": 12412.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2047,6 +2047,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796816100.0,
       "created_at": "2026-12-08T23:39:52.144511+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_科切拉谷地火鸟_卡尔加里牧马人_小分(55)",
+      "sport": "ice_hockey",
+      "league": "AHL 美国冰球联盟",
+      "home_team": "科切拉谷地火鸟",
+      "away_team": "卡尔加里牧马人",
+      "home_cn": "科切拉谷地火鸟",
+      "away_cn": "卡尔加里牧马人",
+      "market": "over_under",
+      "market_type": "小分(5.5)",
+      "sub_market": "ou",
+      "line": "5.5",
+      "odds": 1.81,
+      "stake": 40,
+      "model_prob": 0.6013,
+      "ev_pct": 8.84,
+      "pin_odds": 1.6024,
+      "fair_price": 1.663,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796785200.0,
+      "created_at": "2026-12-09T00:03:15.174461+00:00",
       "track_only": false
     }
   ],
@@ -20493,8 +20516,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 420.0,
-    "bets": 18
+    "used": 460.0,
+    "bets": 19
   },
   "updated": null
 }
