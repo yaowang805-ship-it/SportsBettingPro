@@ -1,5 +1,5 @@
 {
-  "balance": 12412.53,
+  "balance": 12362.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2070,6 +2070,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796785200.0,
       "created_at": "2026-12-09T00:03:15.174461+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_町田泽维亚_东京绿茵_主胜",
+      "sport": "football",
+      "league": "日本天皇杯",
+      "home_team": "町田泽维亚",
+      "away_team": "东京绿茵",
+      "home_cn": "町田泽维亚",
+      "away_cn": "东京绿茵",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.62,
+      "stake": 50,
+      "model_prob": 0.6593,
+      "ev_pct": 6.81,
+      "pin_odds": 1.3003,
+      "fair_price": 1.5167,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796808600.0,
+      "created_at": "2026-12-09T01:33:30.250986+00:00",
       "track_only": false
     }
   ],
@@ -20516,8 +20539,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-09",
-    "used": 460.0,
-    "bets": 19
+    "used": 510.0,
+    "bets": 20
   },
   "updated": null
 }
