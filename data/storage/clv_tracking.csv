@@ -8119,7 +8119,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T08:32:46Z,football,Thailand League 1,Rasisalai United,Sisaket United FC,,,让球主胜,hc,1.8,0,1.6484,9.19,0,2,1797163200,ALL,pinnacle,,,ws_scan,,+0.5,5294085,,
 2026-12-10T08:35:16Z,tennis,World Tennis - M15 Santiago Men Singles,Valentin Guadagno (ARG),Diego Fernandez Flores (CHI),,,主胜,1x2,4.69,0,4.1738,12.37,0,3,1796911200,BB,pinnacle,,,pin_drop,,,6048538,,
 2026-12-10T08:36:51Z,football,Indian Super League,Kerala Blasters FC,Sporting Club Delhi,,,和局,1x2,3.75,0,2.6278,42.7,0,2,1796902200,ALL,pinnacle,,,pin_drop,,,5639713,,
-2026-12-10T08:37:33Z,basketball,Finland Basketball Division 1A,Jyvaskyla Basketball Academy,Raholan Pyrkiva,,,让分主胜,hc,1.86,0,1.7789,4.56,0,3,1796920200,ALL,pinnacle,,,ws_scan,,-4.5,6013943,,
+2026-12-10T08:37:33Z,basketball,Finland Basketball Division 1A,Jyvaskyla Basketball Academy,Raholan Pyrkiva,,,让分主胜,hc,1.86,0,1.7789,4.56,0,3,1796920200,ALL,pinnacle,,,ws_scan,,-4.5,6013943,1,odds_changed
 2026-12-10T08:44:11Z,football,UEFA Champions League,Aston Villa FC,Borussia Dortmund,,,让球主胜,hc,1.99,0,1.9471,2.2,0,2,1800388800,ALL,pinnacle,,,ws_scan,,-0.5,5526444,1,odds_changed
 2026-12-10T08:44:13Z,football,Indian Super League,Chennaiyin FC,Churchill Brothers SC,,,让球主胜,hc,1.92,1.8547,1.8602,3.21,40,2,1796911200.0,FB,,,,push,,-1,,,
 2026-12-10T08:45:55Z,basketball,Australia NBL,New Zealand Breakers,Sydney Kings,,,主胜,1x2,2.25,2.12,2.1532,4.5,40,3,1796970600.0,BB,,,,push,,,,,
@@ -8130,3 +8130,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T08:51:34Z,basketball,Australia NBL,New Zealand Breakers,Sydney Kings,,,主胜,1x2,2.25,2.12,2.1532,4.5,30,3,1796970600.0,BB,,,,push,,,,,
 2026-12-10T08:51:34Z,football,Saudi Arabia Professional League,Al Diriyah,AL Fayha FC,,,和局,1x2,3.83,2.41,2.5292,51.43,10,3,1796923800.0,BB/FB,,,,push,,,,,
 2026-12-10T08:51:34Z,football,UEFA Europa Conference League,Lincoln Red Imps FC,FC Midtjylland,,,和局,1x2,6.25,3.04,3.1396,99.07,10,3,1796924700.0,BB,,,,push,,,,,
+2026-12-10T08:54:05Z,basketball,Finland Basketball Division 1A,Jyvaskyla Basketball Academy,Raholan Pyrkiva,,,主胜,1x2,1.61,0,1.5307,5.18,0,3,1796920200,ALL,pinnacle,,,ws_scan,,,6163767,,
+2026-12-10T08:54:05Z,basketball,Czech Republic Basketball 1 Liga,USK Prague B,Sokol Prazsky,,,客胜,1x2,3.59,0,3.4218,4.92,0,2,1796925600,ALL,pinnacle,,,ws_scan,,,6166196,,
+2026-12-10T09:02:00Z,basketball,Australia NBL,New Zealand Breakers,Sydney Kings,,,让分主胜,hc,1.97,0,1.8554,6.18,0,3,1796970600,ALL,pinnacle,,,ws_scan,,+3.5,5969392,,
+2026-12-10T09:05:13Z,football,Chile Cup,Colo Colo,O Higgins,,,让球主胜,hc,1.95,1.813,1.8755,3.97,40,3,1796936400.0,BB,,,,push,,-1.5,,,
+2026-12-10T09:05:13Z,basketball,Croatia Basketball Premier League,KK Cibona,KK Zadar,,,主胜,1x2,2.13,1.9615,2.056,3.6,0,2,1796925600.0,BB,,,,push,,,,,
