@@ -1,5 +1,5 @@
 {
-  "balance": 13162.53,
+  "balance": 13122.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1357,6 +1357,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796922000.0,
       "created_at": "2026-12-10T03:49:37.757243+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_马哈拉_艾阿里_让球主胜(+1)",
+      "sport": "football",
+      "league": "埃及超级联赛",
+      "home_team": "马哈拉",
+      "away_team": "艾阿里",
+      "home_cn": "马哈拉",
+      "away_cn": "艾阿里",
+      "market": "handicap",
+      "market_type": "让球主胜(+1)",
+      "sub_market": "hc",
+      "line": "+1",
+      "odds": 1.91,
+      "stake": 40,
+      "model_prob": 0.5374,
+      "ev_pct": 2.65,
+      "pin_odds": 1.8475,
+      "fair_price": 1.8607,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796925600.0,
+      "created_at": "2026-12-10T04:27:12.665430+00:00",
       "track_only": false
     }
   ],
@@ -20433,8 +20456,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-10",
-    "used": 310.0,
-    "bets": 10
+    "used": 350.0,
+    "bets": 11
   },
   "updated": null
 }
