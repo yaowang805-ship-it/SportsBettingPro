@@ -1333,5 +1333,37 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 76.29,
   "clv": -4.86
+ },
+ {
+  "ts": 1796892314.295578,
+  "match_id": 6048404,
+  "market_id": 152345075,
+  "option_type": 2,
+  "sport": 5,
+  "home": "尤利娅·佩拉佩基娜 (白俄罗斯)",
+  "away": "卡米拉·扎诺利尼 (意大利)",
+  "designation": "让局客胜",
+  "sub": "handicap_games",
+  "line": 3.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.9,
+  "fair": 1.7512,
+  "ev": 7.91,
+  "spread": null,
+  "bb_ts": 1796892313.538362,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]

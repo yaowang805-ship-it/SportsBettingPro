@@ -8056,15 +8056,15 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T05:50:07Z,tennis,World Tennis - W15 Lima Women Singles,Luciana Moyano (ARG),Luciana Luna (PER),,,让盘主胜,hc,1.76,0,1.6536,6.43,0,3,1796920200,BB,pinnacle,,,pin_drop,,-1.5,6050547,,
 2026-12-10T06:08:12Z,basketball,FIBA Asia Cup Division B Women Qualification,Sri Lanka (w),Maldives (w),,,让分主胜,hc,1.86,0,1.7259,7.77,0,4,1796884200,BB,pinnacle,,,pin_drop,,-16.5,6047006,1,odds_changed
 2026-12-10T06:08:12Z,basketball,FIBA Asia Cup Division B Women Qualification,Sri Lanka (w),Maldives (w),,,小分,ou,1.84,0,1.7679,4.08,0,4,1796884200,BB,pinnacle,,,pin_drop,,110.5,6047006,1,odds_changed
-2026-12-10T06:12:06Z,football,UEFA Champions League,Aston Villa FC,Borussia Dortmund,,,主胜,1x2,2.14,0,2.0665,3.56,0,2,1800388800,ALL,pinnacle,,,drop,,,5526444,,
+2026-12-10T06:12:06Z,football,UEFA Champions League,Aston Villa FC,Borussia Dortmund,,,主胜,1x2,2.14,0,2.0665,3.56,0,2,1800388800,ALL,pinnacle,,,drop,,,5526444,1,odds_changed
 2026-12-10T06:14:13Z,football,Germany Bundesliga,FC Augsburg,SC Paderborn,,,和局,1x2,4.34,0,2.8722,51.1,0,1,1797690600,ALL,pinnacle,,,pin_drop,,,6058028,,
 2026-12-10T06:14:13Z,football,UEFA Champions League,Aston Villa FC,Borussia Dortmund,,,和局,1x2,3.9,0,2.6569,46.79,0,2,1800388800,ALL,pinnacle,,,pin_drop,,,6220938,,
 2026-12-10T06:51:31Z,american_football,NFL,New England Patriots,Minnesota Vikings,,,主胜,1x2,2.91,2.39,2.6936,8.03,40,1,1796951700.0,BB/FB,,,,push,,,,,
 2026-12-10T06:58:32Z,football,Egypt Second Division A,Haras El Hodood,Tersana SC,,,让球客胜,hc,1.77,0,1.6143,9.65,0,3,1796905800,ALL,pinnacle,,,ws_scan,,+0.5,5287903,,
 2026-12-10T06:58:39Z,football,Japan Football League,Honda FC,Reinmeer Aomori,,,小球,ou,1.85,0,1.8134,2.02,0,3,1797048000,ALL,pinnacle,,,ws_scan,,2.5,6024609,,
 2026-12-10T07:01:21Z,basketball,Serbia Basketball League,KK Dynamic,KK Sloboda Uzice,,,小分,ou,1.83,0,1.7759,3.05,0,3,1797012000,ALL,pinnacle,,,ws_scan,,164.5,6048796,,
-2026-12-10T07:02:48Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,客胜,1x2,5.55,0,5.4121,2.55,0,2,1800388800,ALL,pinnacle,,,drop,,,5526439,,
-2026-12-10T07:03:07Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,和局,1x2,4.59,0,2.7445,67.24,0,2,1800388800,ALL,pinnacle,,,pin_drop,,,5526439,,
+2026-12-10T07:02:48Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,客胜,1x2,5.55,0,5.4121,2.55,0,2,1800388800,ALL,pinnacle,,,drop,,,5526439,1,odds_changed
+2026-12-10T07:03:07Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,和局,1x2,4.59,0,2.7445,67.24,0,2,1800388800,ALL,pinnacle,,,pin_drop,,,5526439,1,odds_changed
 2026-12-10T07:03:18Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,小球,ou,2.03,0,1.9491,4.15,0,2,1800388800,ALL,pinnacle,,,ws_scan,,3.0,6220940,,
 2026-12-10T07:06:27Z,ice_hockey,NHL,Montreal Canadiens,Anaheim Ducks,,,大分,ou,1.97,0,1.8361,7.29,0,1,1796947200,BB,pinnacle,,,ws_scan,,6.5,5949179,,
 2026-12-10T07:08:08Z,football,Kuwait Division 1,Sporty FC,Al Shamiya FC,,,让球主胜,hc,1.96,0,1.9164,2.27,0,2,1796912400,BB,pinnacle,,,ws_scan,,+2,6018920,,
@@ -8105,8 +8105,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T08:22:08Z,football,Germany Bundesliga,FC Augsburg,SC Paderborn,,,主胜,1x2,1.79,0,1.7531,2.1,0,1,1797690600,ALL,pinnacle,,,ws_scan,,,5202675,,
 2026-12-10T08:22:08Z,football,Spain Segunda Division RFEF,CD Alcoyano,Yeclano Deportivo,,,小球,ou,1.99,0,1.9106,4.16,0,3,1797177600,ALL,pinnacle,,,ws_scan,,2.0,6029460,,
 2026-12-10T08:23:14Z,football,Cyprus 1st Division,Pafos FC,Karmiotissa FC,,,客胜,1x2,16.6,0,15.6637,5.98,0,2,1797267600,ALL,pinnacle,,,ws_scan,,,6034330,,
-2026-12-10T08:24:00Z,football,UEFA Champions League,Sporting CP,FC Barcelona,,,让球主胜,hc,2.03,0,1.9817,2.44,0,2,1800475200,ALL,pinnacle,,,ws_scan,,+1,5526434,,
-2026-12-10T08:24:00Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,让球主胜,hc,1.98,0,1.9368,2.23,0,2,1800388800,ALL,pinnacle,,,ws_scan,,-1,5526439,,
+2026-12-10T08:24:00Z,football,UEFA Champions League,Sporting CP,FC Barcelona,,,让球主胜,hc,2.03,0,1.9817,2.44,0,2,1800475200,ALL,pinnacle,,,ws_scan,,+1,5526434,1,odds_changed
+2026-12-10T08:24:00Z,football,UEFA Champions League,FC Porto,Slavia Prague,,,让球主胜,hc,1.98,0,1.9368,2.23,0,2,1800388800,ALL,pinnacle,,,ws_scan,,-1,5526439,1,odds_changed
 2026-12-10T08:24:50Z,tennis,World Tennis - M15 San Diego Men Singles,Alan Fernando Rubio Fierros (MEX),Olaf Pieczkowski (POL),,,让盘主胜,hc,1.67,0,1.6355,2.11,0,3,1796931300,BB,pinnacle,,,ws_scan,,+1.5,6050548,,
 2026-12-10T08:25:08Z,basketball,Australia NBL,New Zealand Breakers,Sydney Kings,,,主胜,1x2,2.25,0,2.1532,4.5,0,3,1796970600,ALL,pinnacle,,,ws_scan,,,5074456,,
 2026-12-10T08:25:38Z,basketball,Puerto Rico Baloncesto Superior Nacional Women,Pollitas de Isabela (w),Criollos de Caguas (w),,,让分主胜,hc,1.86,0,1.8081,2.87,0,4,1796947200,ALL,pinnacle,,,ws_scan,,-4.5,6048732,,
@@ -8120,5 +8120,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T08:35:16Z,tennis,World Tennis - M15 Santiago Men Singles,Valentin Guadagno (ARG),Diego Fernandez Flores (CHI),,,主胜,1x2,4.69,0,4.1738,12.37,0,3,1796911200,BB,pinnacle,,,pin_drop,,,6048538,,
 2026-12-10T08:36:51Z,football,Indian Super League,Kerala Blasters FC,Sporting Club Delhi,,,和局,1x2,3.75,0,2.6278,42.7,0,2,1796902200,ALL,pinnacle,,,pin_drop,,,5639713,,
 2026-12-10T08:37:33Z,basketball,Finland Basketball Division 1A,Jyvaskyla Basketball Academy,Raholan Pyrkiva,,,让分主胜,hc,1.86,0,1.7789,4.56,0,3,1796920200,ALL,pinnacle,,,ws_scan,,-4.5,6013943,,
-2026-12-10T08:44:11Z,football,UEFA Champions League,Aston Villa FC,Borussia Dortmund,,,让球主胜,hc,1.99,0,1.9471,2.2,0,2,1800388800,ALL,pinnacle,,,ws_scan,,-0.5,5526444,,
+2026-12-10T08:44:11Z,football,UEFA Champions League,Aston Villa FC,Borussia Dortmund,,,让球主胜,hc,1.99,0,1.9471,2.2,0,2,1800388800,ALL,pinnacle,,,ws_scan,,-0.5,5526444,1,odds_changed
 2026-12-10T08:44:13Z,football,Indian Super League,Chennaiyin FC,Churchill Brothers SC,,,让球主胜,hc,1.92,1.8547,1.8602,3.21,40,2,1796911200.0,FB,,,,push,,-1,,,
+2026-12-10T08:45:55Z,basketball,Australia NBL,New Zealand Breakers,Sydney Kings,,,主胜,1x2,2.25,2.12,2.1532,4.5,40,3,1796970600.0,BB,,,,push,,,,,
+2026-12-10T08:45:55Z,football,Saudi Arabia Professional League,Al Diriyah,AL Fayha FC,,,和局,1x2,3.83,2.41,2.5292,51.43,10,3,1796923800.0,BB/FB,,,,push,,,,,
+2026-12-10T08:45:55Z,football,UEFA Europa Conference League,Lincoln Red Imps FC,FC Midtjylland,,,和局,1x2,6.25,3.04,3.1396,99.07,10,3,1796924700.0,BB,,,,push,,,,,
