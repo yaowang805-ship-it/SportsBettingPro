@@ -1132,9 +1132,9 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null,
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 683.91,
   "clv": -1.79
  },
  {
@@ -1358,8 +1358,8 @@
   "settled": false,
   "result": null,
   "profit": null,
-  "sim_rejected": false,
-  "sim_reject_reason": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
