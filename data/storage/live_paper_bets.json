@@ -4241,9 +4241,9 @@
   "spread": null,
   "bb_ts": 1796868164.809804,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 46.2,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -4251,7 +4251,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 2512.26,
-  "clv": 7.43
+  "clv": 7.43,
+  "final_score": [
+   3,
+   0
+  ]
  },
  {
   "ts": 1796868320.103192,
@@ -5433,5 +5437,70 @@
   "clv_sign": null,
   "clv_anchor": "no_outcome",
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1796875023.457191,
+  "match_id": 6047019,
+  "market_id": 152296682,
+  "option_type": 2,
+  "sport": 5,
+  "home": "皮埃尔·伊夫·贝利 (比利时)",
+  "away": "维涅什·戈吉尼 (美国)",
+  "designation": "让局客胜",
+  "sub": "handicap_games",
+  "line": -4.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.81,
+  "fair": 1.7205,
+  "ev": 4.98,
+  "spread": null,
+  "bb_ts": 1796875020.869968,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1796875157.7682712,
+  "match_id": 6008017,
+  "market_id": 152283411,
+  "option_type": 2,
+  "sport": 7,
+  "home": "洛斯莫奇斯蔗糖农夫队",
+  "away": "纳亚里特美洲虎",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": 2.5,
+  "bsc": [
+   4,
+   1
+  ],
+  "bb_odds": 1.94,
+  "fair": 1.3948,
+  "ev": 6.48,
+  "spread": null,
+  "bb_ts": 1796875157.328821,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -52.4
  }
 ]
