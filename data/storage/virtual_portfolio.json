@@ -1,5 +1,5 @@
 {
-  "balance": 13032.53,
+  "balance": 12982.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1472,6 +1472,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796923800.0,
       "created_at": "2026-12-10T08:04:13.802013+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_新西兰破坏者_悉尼国王_主胜",
+      "sport": "basketball",
+      "league": "澳大利亚国家篮球联赛",
+      "home_team": "新西兰破坏者",
+      "away_team": "悉尼国王",
+      "home_cn": "新西兰破坏者",
+      "away_cn": "悉尼国王",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.33,
+      "stake": 40,
+      "model_prob": 0.4685,
+      "ev_pct": 9.15,
+      "pin_odds": 2.1,
+      "fair_price": 2.1346,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796970600.0,
+      "created_at": "2026-12-10T08:11:52.947637+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_汤斯维尔火力_(女)_南方飞人_(女)_小分(1655)",
+      "sport": "basketball",
+      "league": "澳大利亚女子国家篮球联赛",
+      "home_team": "汤斯维尔火力 (女)",
+      "away_team": "南方飞人 (女)",
+      "home_cn": "汤斯维尔火力 (女)",
+      "away_cn": "南方飞人 (女)",
+      "market": "over_under",
+      "market_type": "小分(165.5)",
+      "sub_market": "ou",
+      "line": "165.5",
+      "odds": 1.89,
+      "stake": 10,
+      "model_prob": 0.5574,
+      "ev_pct": 5.35,
+      "pin_odds": 1.7519,
+      "fair_price": 1.7941,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796976000.0,
+      "created_at": "2026-12-10T08:11:52.947683+00:00",
       "track_only": false
     }
   ],
@@ -20548,8 +20594,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-10",
-    "used": 440.0,
-    "bets": 15
+    "used": 490.0,
+    "bets": 17
   },
   "updated": null
 }
