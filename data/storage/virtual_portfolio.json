@@ -1,5 +1,5 @@
 {
-  "balance": 12912.53,
+  "balance": 12832.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1541,6 +1541,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796923800.0,
       "created_at": "2026-12-10T01:27:11.316041+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_迈阿密热火_克利夫兰骑士_小分(2365)",
+      "sport": "basketball",
+      "league": "NBA 美国职业篮球联赛",
+      "home_team": "迈阿密热火",
+      "away_team": "克利夫兰骑士",
+      "home_cn": "迈阿密热火",
+      "away_cn": "克利夫兰骑士",
+      "market": "over_under",
+      "market_type": "小分(236.5)",
+      "sub_market": "ou",
+      "line": "236.5",
+      "odds": 1.96,
+      "stake": 40,
+      "model_prob": 0.5206,
+      "ev_pct": 2.03,
+      "pin_odds": 1.8772,
+      "fair_price": 1.921,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796949000.0,
+      "created_at": "2026-12-10T01:37:52.869055+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_达拉斯独行侠_波特兰开拓者_小分(2255)",
+      "sport": "basketball",
+      "league": "NBA 美国职业篮球联赛",
+      "home_team": "达拉斯独行侠",
+      "away_team": "波特兰开拓者",
+      "home_cn": "达拉斯独行侠",
+      "away_cn": "波特兰开拓者",
+      "market": "over_under",
+      "market_type": "小分(225.5)",
+      "sub_market": "ou",
+      "line": "225.5",
+      "odds": 1.92,
+      "stake": 40,
+      "model_prob": 0.5312,
+      "ev_pct": 2.0,
+      "pin_odds": 1.8547,
+      "fair_price": 1.8824,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796950800.0,
+      "created_at": "2026-12-10T01:37:52.869098+00:00",
       "track_only": false
     }
   ],
@@ -20437,8 +20483,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-10",
-    "used": 180.0,
-    "bets": 6
+    "used": 260.0,
+    "bets": 8
   },
   "updated": null
 }
