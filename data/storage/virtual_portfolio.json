@@ -1,5 +1,5 @@
 {
-  "balance": 12962.53,
+  "balance": 12932.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1565,6 +1565,29 @@
       "commence_time": 1796925600.0,
       "created_at": "2026-12-10T09:05:10.258305+00:00",
       "track_only": true
+    },
+    {
+      "id": "bb_vs_pin_1x2_伊若尼内瑟_米格代尔哈曼_主胜",
+      "sport": "football",
+      "league": "以色列乙级联赛",
+      "home_team": "伊若尼内瑟",
+      "away_team": "米格代尔哈曼",
+      "home_cn": "伊若尼内瑟",
+      "away_cn": "米格代尔哈曼",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.48,
+      "stake": 30,
+      "model_prob": 0.7017,
+      "ev_pct": 3.85,
+      "pin_odds": 1.365,
+      "fair_price": 1.4251,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796984700.0,
+      "created_at": "2026-12-10T22:40:26.526549+00:00",
+      "track_only": false
     }
   ],
   "settled": {
@@ -20669,9 +20692,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-10",
-    "used": 580.0,
-    "bets": 21
+    "date": "2026-12-11",
+    "used": 30.0,
+    "bets": 1
   },
   "updated": null
 }
