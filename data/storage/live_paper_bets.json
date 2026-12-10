@@ -4652,9 +4652,9 @@
   "spread": null,
   "bb_ts": 1796870294.437695,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 46.2,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -4662,7 +4662,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -7.65
+  "clv": -7.65,
+  "final_score": [
+   3,
+   1
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1796870298.386821,
@@ -4685,9 +4690,9 @@
   "spread": null,
   "bb_ts": 1796870294.437695,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 51.8,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -4695,7 +4700,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 4.74
+  "clv": 4.74,
+  "final_score": [
+   3,
+   1
+  ]
  },
  {
   "ts": 1796871036.437247,

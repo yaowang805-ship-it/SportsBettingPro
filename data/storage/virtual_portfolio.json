@@ -1,5 +1,5 @@
 {
-  "balance": 13122.53,
+  "balance": 13082.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1380,6 +1380,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796925600.0,
       "created_at": "2026-12-10T04:27:12.665430+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_伊拉瓦拉老鹰_塔斯马尼亚杰克跳蚁_主胜",
+      "sport": "basketball",
+      "league": "澳大利亚国家篮球联赛",
+      "home_team": "伊拉瓦拉老鹰",
+      "away_team": "塔斯马尼亚杰克跳蚁",
+      "home_cn": "伊拉瓦拉老鹰",
+      "away_cn": "塔斯马尼亚杰克跳蚁",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.16,
+      "stake": 40,
+      "model_prob": 0.4814,
+      "ev_pct": 3.98,
+      "pin_odds": 2.02,
+      "fair_price": 2.0773,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796891400.0,
+      "created_at": "2026-12-10T04:43:13.851233+00:00",
       "track_only": false
     }
   ],
@@ -20456,8 +20479,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-10",
-    "used": 350.0,
-    "bets": 11
+    "used": 390.0,
+    "bets": 12
   },
   "updated": null
 }
