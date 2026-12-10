@@ -7843,8 +7843,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-09T15:16:47Z,basketball,Australia NBL,Illawarra Hawks,Tasmania Jackjumpers,,,让分主胜,hc,1.93,0,1.828,5.58,0,3,1796891400,ALL,pinnacle,,,ws_scan,,+1.5,5074516,1,odds_changed
 2026-12-09T15:16:47Z,basketball,China CBA,Tianjin Pioneers,Liaoning Flying Leopards,,,让分主胜,hc,1.94,0,1.8631,4.13,0,3,1796902500,ALL,pinnacle,,,ws_scan,,+3.5,5626208,1,odds_changed
 2026-12-09T15:16:53Z,basketball,Finland Korisliiga Basketball League,Helsinki Seagulls,Salon Vilpas Vikings,,,大分,ou,1.85,0,1.8035,2.58,0,3,1796833800,ALL,pinnacle,,,drop,,169.5,6008517,1,odds_changed
-2026-12-09T15:18:27Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,让分主胜,hc,1.92,0,1.8593,3.27,0,3,1796902500,ALL,pinnacle,,,drop,,-13.5,5626275,,
-2026-12-09T15:18:42Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,客胜,1x2,6.4,0,5.39,18.74,0,3,1796902500,ALL,pinnacle,,,pin_drop,,,5626275,,
+2026-12-09T15:18:27Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,让分主胜,hc,1.92,0,1.8593,3.27,0,3,1796902500,ALL,pinnacle,,,drop,,-13.5,5626275,1,odds_changed
+2026-12-09T15:18:42Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,客胜,1x2,6.4,0,5.39,18.74,0,3,1796902500,ALL,pinnacle,,,pin_drop,,,5626275,1,odds_changed
 2026-12-09T15:23:40Z,volleyball,CEV Cup,Modena Volley,Halkbank Ankara,,,主胜,1x2,1.72,0,1.6798,2.39,0,3,1796842800,ALL,pinnacle,,,ws_scan,,,6007449,,
 2026-12-09T15:28:27Z,american_football,NFL,Baltimore Ravens,Tampa Bay Buccaneers,,,让分客胜,hc,1.87,0,1.8268,2.37,0,1,1797184800,BB,pinnacle,,,ws_scan,,+2.5,5484184,,
 2026-12-09T15:29:05Z,ice_hockey,Vysshaya Hokkeinaya Liga,Zvezda Moscow,Toros Neftekamsk,,,让球主胜,hc,1.73,0,1.6953,2.04,0,3,1796830200,BB,pinnacle,,,ws_scan,,+1,5877801,,
@@ -7892,7 +7892,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-09T17:29:37Z,basketball,Norway BLNO Basketball League,Froya,Fyllingen BK,,,让分主胜,hc,1.87,0,1.8215,2.66,0,3,1796837400,ALL,pinnacle,,,ws_scan,,+5.5,6158886,,
 2026-12-09T17:30:03Z,basketball,ABA League Division 1,KK Crvena Zvezda,KK Borac Cacak,,,客胜,1x2,9.2,0,8.2496,11.52,0,2,1797163200,ALL,pinnacle,,,ws_scan,,,6125805,,
 2026-12-09T17:31:00Z,football,Israel Premier League,Bnei Sakhnin FC,Maccabi Netanya FC,,,小球,ou,1.97,0,1.8762,5.0,0,2,1797080400,ALL,pinnacle,,,ws_scan,,2.5,6179931,,
-2026-12-09T17:38:47Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,大分,ou,1.87,0,1.7894,4.51,0,3,1796902500,ALL,pinnacle,,,pin_drop,,185.5,5626275,,
+2026-12-09T17:38:47Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,大分,ou,1.87,0,1.7894,4.51,0,3,1796902500,ALL,pinnacle,,,pin_drop,,185.5,5626275,1,odds_changed
 2026-12-09T17:40:45Z,football,England Southern League Division One,Exmouth Town,Willand Rovers FC,,,小球,ou,1.94,0,1.7767,9.19,0,2,1796845500,ALL,pinnacle,,,ws_scan,,2.5,6209568,,
 2026-12-09T17:41:31Z,basketball,Hungary NB I,KTE Duna Aszfalt,BC Kormend,,,大分,ou,1.84,0,1.7943,2.54,0,3,1797008400,ALL,pinnacle,,,ws_scan,,170.5,6174774,,
 2026-12-09T17:43:31Z,basketball,Lithuania National Basketball League,BC Olimpas Palanga,BC Jurbarkas Karys,,,大分,ou,1.84,0,1.7262,6.59,0,3,1796922000,ALL,pinnacle,,,ws_scan,,178.5,6194797,,
@@ -8014,3 +8014,4 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T03:49:37Z,american_football,NFL,New England Patriots,Minnesota Vikings,,,让分主胜,hc,1.94,1.625,1.6939,14.53,50,1,1796951700.0,BB/FB,,,,push,,+4.5,,,
 2026-12-10T03:49:37Z,basketball,Lithuania National Basketball League,BC Olimpas Palanga,BC Jurbarkas Karys,,,小分,ou,1.84,1.641,1.7659,4.2,10,3,1796922000.0,BB/FB,,,,push,,182.5,,,
 2026-12-10T03:52:43Z,basketball,China CBA,Beijing Ducks,Jilin Northeast Tigers,,,小分,ou,1.94,1.7634,1.858,4.41,40,3,1796902500.0,BB/FB,,,,push,,185.5,,,
+2026-12-10T03:56:14Z,american_football,NFL,New England Patriots,Minnesota Vikings,,,让分主胜,hc,1.94,1.625,1.6939,14.53,50,1,1796951700.0,BB/FB,,,,push,,+4.5,,,
