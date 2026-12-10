@@ -1,5 +1,5 @@
 {
-  "balance": 12962.53,
+  "balance": 12912.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1495,6 +1495,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796951700.0,
       "created_at": "2026-12-10T01:15:58.642777+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_迈阿密热火_克利夫兰骑士_小分(2375)",
+      "sport": "basketball",
+      "league": "NBA 美国职业篮球联赛",
+      "home_team": "迈阿密热火",
+      "away_team": "克利夫兰骑士",
+      "home_cn": "迈阿密热火",
+      "away_cn": "克利夫兰骑士",
+      "market": "over_under",
+      "market_type": "小分(237.5)",
+      "sub_market": "ou",
+      "line": "237.5",
+      "odds": 1.92,
+      "stake": 40,
+      "model_prob": 0.5466,
+      "ev_pct": 4.94,
+      "pin_odds": 1.7752,
+      "fair_price": 1.8296,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796949000.0,
+      "created_at": "2026-12-10T01:27:11.315958+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_迪雷禾_费哈_和局",
+      "sport": "football",
+      "league": "沙特阿拉伯职业联赛",
+      "home_team": "迪雷禾",
+      "away_team": "费哈",
+      "home_cn": "迪雷禾",
+      "away_cn": "费哈",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.6,
+      "stake": 10,
+      "model_prob": 0.3972,
+      "ev_pct": 42.99,
+      "pin_odds": 2.39,
+      "fair_price": 2.5177,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796923800.0,
+      "created_at": "2026-12-10T01:27:11.316041+00:00",
       "track_only": false
     }
   ],
@@ -20391,8 +20437,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-10",
-    "used": 130.0,
-    "bets": 4
+    "used": 180.0,
+    "bets": 6
   },
   "updated": null
 }
