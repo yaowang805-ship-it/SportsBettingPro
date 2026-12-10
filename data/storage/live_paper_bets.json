@@ -779,5 +779,37 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 29.6,
   "clv": -2.86
+ },
+ {
+  "ts": 1796890079.477325,
+  "match_id": 6048671,
+  "market_id": 152281552,
+  "option_type": 2,
+  "sport": 5,
+  "home": "Katarina Kuzmova (SVK)",
+  "away": "Alisa Terentyeva (RUS)",
+  "designation": "让局客胜",
+  "sub": "handicap_games",
+  "line": 5.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.02,
+  "fair": 1.9073,
+  "ev": 3.49,
+  "spread": null,
+  "bb_ts": 1796890076.914419,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]
