@@ -7921,7 +7921,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-09T19:40:00Z,baseball,Mexican Pacific League,Venados de Mazatlan,Aguilas de Mexicali,,,客胜,1x2,1.72,0,1.6155,6.47,0,3,1796869800,BB,pinnacle,,,ws_scan,,,6008016,,
 2026-12-09T19:43:47Z,basketball,Romania Basketball National League,CS Dinamo Bucuresti,CSM Targu Mures,,,主胜,1x2,1.53,0,1.4982,2.12,0,3,1797012000,BB,pinnacle,,,ws_scan,,,6038337,,
 2026-12-09T19:43:47Z,basketball,Romania Basketball National League,CS Dinamo Bucuresti,CSM Targu Mures,,,让分主胜,hc,1.82,0,1.7051,6.74,0,3,1797012000,BB,pinnacle,,,ws_scan,,-3.5,6038337,,
-2026-12-09T19:54:10Z,basketball,Czech Republic Basketball 1 Liga,BC Novy Jicin,BK Pardubice II,,,客胜,1x2,7.2,0,6.9714,3.28,0,2,1797012000,ALL,pinnacle,,,ws_scan,,,6019367,,
+2026-12-09T19:54:10Z,basketball,Czech Republic Basketball 1 Liga,BC Novy Jicin,BK Pardubice II,,,客胜,1x2,7.2,0,6.9714,3.28,0,2,1797012000,ALL,pinnacle,,,ws_scan,,,6019367,1,odds_changed
 2026-12-09T20:00:40Z,basketball,Italy Basketball Serie A1 Women,ASD San Martino di Lupari (w),PF Schio (w),,,让分主胜,hc,1.87,0,1.8286,2.26,0,2,1796931000,ALL,pinnacle,,,ws_scan,,+29.5,6155651,,
 2026-12-09T20:07:52Z,basketball,Finland Basketball Division 1A,Jyvaskyla Basketball Academy,Raholan Pyrkiva,,,让分客胜,hc,1.82,0,1.6947,7.39,0,3,1796920200,ALL,pinnacle,,,ws_scan,,+9.5,6163767,,
 2026-12-09T20:11:31Z,basketball,Czech Republic Basketball 1 Liga,Valecnici Decin,CZ Academy,,,客胜,1x2,4.44,0,4.342,2.26,0,2,1797015600,ALL,pinnacle,,,ws_scan,,,6171816,,
@@ -8543,3 +8543,6 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-11T11:11:56Z,football,Spain Segunda Division RFEF,San Sebastian Reyes,CD Atletico Paso,,,客胜,1x2,6.05,0,5.5462,9.08,0,3,1797157800,ALL,pinnacle,,,ws_scan,,,6029417,,
 2026-12-11T11:11:56Z,football,Spain Segunda Division RFEF,San Sebastian Reyes,CD Atletico Paso,,,小球,ou,1.89,0,1.7081,10.65,0,3,1797157800,ALL,pinnacle,,,ws_scan,,2.5,6029417,,
 2026-12-11T11:11:58Z,football,Vietnam League 1,Hai Phong FC,Bac Ninh FC,,,客胜,1x2,3.21,2.67,2.8657,12.02,40,2,1797073200.0,FB,,,,push,,,,,
+2026-12-11T11:12:42Z,basketball,Czech Republic Basketball 1 Liga Women,BA Sparta Praha (w),Sokol Nusle (w),,,主胜,1x2,2.11,0,2.0573,2.56,0,2,1797012000,ALL,pinnacle,,,ws_scan,,,6018680,,
+2026-12-11T11:13:30Z,football,Turkey 2nd Lig,Hatayspor,Adana Demirspor,,,客胜,1x2,2.78,2.48,2.6941,3.19,40,3,1797073200.0,BB,,,,push,,,,,
+2026-12-11T11:13:30Z,football,Netherlands Eerste Divisie,Vitesse Arnhem,Helmond Sport,,,让球主胜,hc,2.0,1.9259,1.9367,3.27,0,3,1797015600.0,FB,,,,push,,-0.5,,,
