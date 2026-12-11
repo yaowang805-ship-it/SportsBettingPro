@@ -7967,7 +7967,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-09T23:29:36Z,ice_hockey,NHL,Seattle Kraken,Washington Capitals,,,让球主胜,hc,1.72,0,1.5666,9.79,0,1,1796956200,BB,pinnacle,,,ws_scan,,+1,5950838,,
 2026-12-09T23:34:12Z,ice_hockey,NHL,Seattle Kraken,Washington Capitals,,,大分,ou,2.04,0,1.8714,9.01,0,1,1796956200,BB,pinnacle,,,ws_scan,,6.5,5950838,,
 2026-12-09T23:34:41Z,basketball,Argentina La Liga,La Union Colon Entre Rios,Union de Mar Del Plata,,,客胜,1x2,4.8,0,4.2862,11.99,0,1,1796860800,ALL,pinnacle,,,ws_scan,,,6191012,,
-2026-12-09T23:37:35Z,ice_hockey,NHL,Buffalo Sabres,Edmonton Oilers,,,大分,ou,1.89,0,1.8449,2.45,0,1,1796947200,BB,pinnacle,,,pin_drop,,6.0,5949183,,
+2026-12-09T23:37:35Z,ice_hockey,NHL,Buffalo Sabres,Edmonton Oilers,,,大分,ou,1.89,0,1.8449,2.45,0,1,1796947200,BB,pinnacle,,,pin_drop,,6.0,5949183,1,odds_changed
 2026-12-09T23:39:37Z,tennis,World Tennis - W35 Sharm El Sheikh Women Singles,Laima Vladson (UZB),Sabine Rutlauka (LAT),,,让盘主胜,hc,1.62,0,1.5774,2.7,0,3,1796889600,BB,pinnacle,,,ws_scan,,-1.5,6048672,,
 2026-12-09T23:41:38Z,tennis,World Tennis - W50 Punta Cana Women Singles,Dune Vaissaud (FRA),Nahia Berecoechea (FRA),,,让盘主胜,hc,1.91,0,1.7768,7.5,0,3,1796911200,BB,pinnacle,,,ws_scan,,+1.5,6049304,,
 2026-12-09T23:48:32Z,football,UEFA Europa Conference League,Lincoln Red Imps FC,FC Midtjylland,,,和局,1x2,6.05,0,3.1894,89.69,0,3,1796924700,ALL,pinnacle,,,pin_drop,,,5941387,,
@@ -8244,7 +8244,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-10T13:54:38Z,basketball,NBA,Phoenix Suns,Oklahoma City Thunder,,,让分主胜,hc,1.89,0,1.6992,11.23,0,1,1796954400,ALL,pinnacle,,,drop,,+3.5,5994258,1,odds_changed
 2026-12-10T13:54:38Z,basketball,NBA,Phoenix Suns,Oklahoma City Thunder,,,让分主胜,hc,1.89,0,1.6992,11.23,0,1,1796954400,ALL,pinnacle,,,ws_scan,,+3.5,5994258,1,odds_changed
 2026-12-10T13:55:30Z,basketball,Iceland Basketball Premier League,IR Reykjavik,UMF Grindavik,,,客胜,1x2,1.49,0,1.4127,5.47,0,2,1796930100,ALL,pinnacle,,,ws_scan,,,6174909,,
-2026-12-10T13:56:36Z,basketball,NBA,Charlotte Hornets,New York Knicks,,,主胜,1x2,2.5,0,2.3018,8.61,0,1,1796947200,ALL,pinnacle,,,ws_scan,,,5994245,,
+2026-12-10T13:56:36Z,basketball,NBA,Charlotte Hornets,New York Knicks,,,主胜,1x2,2.5,0,2.3018,8.61,0,1,1796947200,ALL,pinnacle,,,ws_scan,,,5994245,1,odds_changed
 2026-12-10T13:57:42Z,basketball,NBA,Golden State Warriors,Denver Nuggets,,,让分客胜,hc,1.87,0,1.6973,10.17,0,1,1796958000,ALL,pinnacle,,,ws_scan,,+1.5,6142648,,
 2026-12-10T13:58:05Z,basketball,China CBA,Ningbo Rockets,Jiangsu Dragons,,,大分,ou,1.88,0,1.7817,5.52,0,3,1796988900,ALL,pinnacle,,,drop,,166.5,5970892,,
 2026-12-10T14:05:33Z,basketball,NBA,Sacramento Kings,Minnesota Timberwolves,,,主胜,1x2,3.93,0,2.8286,38.94,0,1,1796958000,ALL,pinnacle,,,pin_drop,,,5994253,1,odds_changed
@@ -8410,3 +8410,9 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-11T00:11:56Z,tennis,ATP - Next Gen Finals,Jan Kumstat (CZE),Pierluigi Basile (ITA),,,客胜,1x2,5.05,0,4.8986,3.09,0,3,1796994000,BB,pinnacle,,,ws_scan,,,6039521,,
 2026-12-11T00:11:57Z,baseball,Mexican Pacific League,Mayos de Navojoa,Yaquis de Obregon,,,让分主胜,hc,1.92,1.6849,1.8476,3.92,50,3,1796956200.0,BB/FB,,,,push,,+2,,,
 2026-12-11T00:11:57Z,ice_hockey,NHL,Seattle Kraken,Washington Capitals,,,让球主胜,hc,1.82,1.3817,1.6129,12.84,0,1,1796956200.0,BB/FB,,,,push,,+1,,,
+2026-12-11T00:13:46Z,football,Indonesia Championship League,Persikad Depok,PSMS Medan,,,客胜,1x2,1.99,0,1.8969,4.91,0,2,1796990400,BB,pinnacle,,,ws_scan,,,6019353,,
+2026-12-11T00:13:46Z,football,Indonesia Championship League,Persikad Depok,PSMS Medan,,,小球,ou,1.91,0,1.7301,10.4,0,2,1796990400,BB,pinnacle,,,ws_scan,,3.0,6019353,,
+2026-12-11T00:16:07Z,football,Israel Liga Alef,Tzeirey Tamra,Maccabi Nujeidat Ahmed,,,主胜,1x2,2.43,0,2.2759,6.77,0,3,1796990400,ALL,pinnacle,,,ws_scan,,,5409524,,
+2026-12-11T00:17:52Z,football,Indonesia Championship League,Persikad Depok,PSMS Medan,,,让球主胜,hc,1.83,0,1.6963,7.88,0,2,1796990400,BB,pinnacle,,,ws_scan,,+0.5,6019353,,
+2026-12-11T00:18:55Z,football,Cyprus 1st Division,Omonia Aradippou,AC Omonia Nicosia,,,小球,ou,1.89,0,1.815,4.13,0,2,1797354000,ALL,pinnacle,,,ws_scan,,3.0,6057571,,
+2026-12-11T00:19:26Z,basketball,Australia WNBL,Townsville Fire (w),Southside Flyers (w),,,小分,ou,1.91,1.7692,1.8421,3.69,40,4,1796976000.0,BB/FB,,,,push,,163.5,,,
