@@ -1,5 +1,5 @@
 {
-  "balance": 13152.53,
+  "balance": 13102.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1196,6 +1196,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797018300.0,
       "created_at": "2026-12-11T10:57:32.937164+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_圣玛丽AFC_米德勒顿_客胜",
+      "sport": "football",
+      "league": "爱尔兰蒙斯特高级联赛",
+      "home_team": "圣玛丽AFC",
+      "away_team": "米德勒顿",
+      "home_cn": "圣玛丽AFC",
+      "away_cn": "米德勒顿",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.99,
+      "stake": 40,
+      "model_prob": 0.5272,
+      "ev_pct": 4.91,
+      "pin_odds": 1.7463,
+      "fair_price": 1.8968,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797017400.0,
+      "created_at": "2026-12-11T11:06:23.599371+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_维特斯_赫尔蒙特_主胜",
+      "sport": "football",
+      "league": "荷兰乙级联赛",
+      "home_team": "维特斯",
+      "away_team": "赫尔蒙特",
+      "home_cn": "维特斯",
+      "away_cn": "赫尔蒙特",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.0,
+      "stake": 10,
+      "model_prob": 0.517,
+      "ev_pct": 3.39,
+      "pin_odds": 1.9259,
+      "fair_price": 1.9344,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797015600.0,
+      "created_at": "2026-12-11T11:06:23.599412+00:00",
       "track_only": false
     }
   ],
@@ -20707,8 +20753,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-11",
-    "used": 410.0,
-    "bets": 11
+    "used": 460.0,
+    "bets": 13
   },
   "updated": null
 }
