@@ -1,5 +1,5 @@
 {
-  "balance": 12982.53,
+  "balance": 12942.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1311,6 +1311,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797012000.0,
       "created_at": "2026-12-11T11:46:40.507441+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_波士顿凯尔特人_圣安东尼奥马刺_主胜",
+      "sport": "basketball",
+      "league": "NBA杯-总决赛",
+      "home_team": "波士顿凯尔特人",
+      "away_team": "圣安东尼奥马刺",
+      "home_cn": "波士顿凯尔特人",
+      "away_cn": "圣安东尼奥马刺",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.18,
+      "stake": 40,
+      "model_prob": 0.4683,
+      "ev_pct": 2.1,
+      "pin_odds": 2.08,
+      "fair_price": 2.1352,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797037200.0,
+      "created_at": "2026-12-11T11:47:40.287899+00:00",
       "track_only": false
     }
   ],
@@ -20822,8 +20845,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-11",
-    "used": 580.0,
-    "bets": 16
+    "used": 620.0,
+    "bets": 17
   },
   "updated": null
 }
