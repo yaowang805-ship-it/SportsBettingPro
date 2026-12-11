@@ -1,5 +1,5 @@
 {
-  "balance": 12842.53,
+  "balance": 12792.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1403,6 +1403,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797079200.0,
       "created_at": "2026-12-11T12:42:24.294533+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_里积斯堡男孩_巴伦查捷特_客胜",
+      "sport": "football",
+      "league": "荷兰丙级联赛",
+      "home_team": "里积斯堡男孩",
+      "away_team": "巴伦查捷特",
+      "home_cn": "里积斯堡男孩",
+      "away_cn": "巴伦查捷特",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.38,
+      "stake": 30,
+      "model_prob": 0.3149,
+      "ev_pct": 6.45,
+      "pin_odds": 2.9,
+      "fair_price": 3.1753,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797082200.0,
+      "created_at": "2026-12-11T13:43:31.021775+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_玛盖斯_希望FC_和局",
+      "sport": "football",
+      "league": "南非甲级联赛",
+      "home_team": "玛盖斯",
+      "away_team": "希望FC",
+      "home_cn": "玛盖斯",
+      "away_cn": "希望FC",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.11,
+      "stake": 10,
+      "model_prob": 0.3309,
+      "ev_pct": 2.92,
+      "pin_odds": 2.78,
+      "fair_price": 3.0217,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797082200.0,
+      "created_at": "2026-12-11T13:43:31.021845+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_维塞乌_阿罗卡_和局",
+      "sport": "football",
+      "league": "葡萄牙超级联赛",
+      "home_team": "维塞乌",
+      "away_team": "阿罗卡",
+      "home_cn": "维塞乌",
+      "away_cn": "阿罗卡",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.42,
+      "stake": 10,
+      "model_prob": 0.3146,
+      "ev_pct": 7.6,
+      "pin_odds": 3.17,
+      "fair_price": 3.1784,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797020100.0,
+      "created_at": "2026-12-11T13:44:30.774633+00:00",
       "track_only": false
     }
   ],
@@ -20914,8 +20983,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-11",
-    "used": 720.0,
-    "bets": 20
+    "used": 770.0,
+    "bets": 23
   },
   "updated": null
 }
