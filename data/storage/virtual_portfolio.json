@@ -1,5 +1,5 @@
 {
-  "balance": 12752.53,
+  "balance": 12712.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1702,6 +1702,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1796976000.0,
       "created_at": "2026-12-10T23:25:38.785719+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_佩尔西卡德_棉兰_客胜",
+      "sport": "football",
+      "league": "印尼冠军联赛",
+      "home_team": "佩尔西卡德",
+      "away_team": "棉兰",
+      "home_cn": "佩尔西卡德",
+      "away_cn": "棉兰",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.99,
+      "stake": 40,
+      "model_prob": 0.518,
+      "ev_pct": 3.09,
+      "pin_odds": 1.7752,
+      "fair_price": 1.9304,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1796990400.0,
+      "created_at": "2026-12-11T00:11:49.649470+00:00",
       "track_only": false
     }
   ],
@@ -20808,8 +20831,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-11",
-    "used": 210.0,
-    "bets": 6
+    "used": 250.0,
+    "bets": 7
   },
   "updated": null
 }
