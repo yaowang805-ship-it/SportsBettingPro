@@ -1,5 +1,5 @@
 {
-  "balance": 12902.53,
+  "balance": 12842.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1357,6 +1357,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797012000.0,
       "created_at": "2026-12-11T12:07:26.837167+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_那空拉查斯马_泰国农业FC_主胜",
+      "sport": "football",
+      "league": "泰国乙级联赛",
+      "home_team": "那空拉查斯马",
+      "away_team": "泰国农业FC",
+      "home_cn": "那空拉查斯马",
+      "away_cn": "泰国农业FC",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.49,
+      "stake": 50,
+      "model_prob": 0.6928,
+      "ev_pct": 3.23,
+      "pin_odds": 1.3937,
+      "fair_price": 1.4434,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797078600.0,
+      "created_at": "2026-12-11T12:42:24.294474+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_迪巴阿尔富吉拉_阿尔富伊拉_客胜",
+      "sport": "football",
+      "league": "阿联酋甲级联赛",
+      "home_team": "迪巴阿尔富吉拉",
+      "away_team": "阿尔富伊拉",
+      "home_cn": "迪巴阿尔富吉拉",
+      "away_cn": "阿尔富伊拉",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.64,
+      "stake": 10,
+      "model_prob": 0.2869,
+      "ev_pct": 4.42,
+      "pin_odds": 3.13,
+      "fair_price": 3.486,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797079200.0,
+      "created_at": "2026-12-11T12:42:24.294533+00:00",
       "track_only": false
     }
   ],
@@ -20868,8 +20914,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-11",
-    "used": 660.0,
-    "bets": 18
+    "used": 720.0,
+    "bets": 20
   },
   "updated": null
 }
