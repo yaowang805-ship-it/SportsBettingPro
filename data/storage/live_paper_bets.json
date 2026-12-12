@@ -32523,5 +32523,37 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1797054368.613935,
+  "match_id": 5156781,
+  "market_id": 152616043,
+  "option_type": 4,
+  "sport": 1,
+  "home": "大阪樱花",
+  "away": "町田泽维亚",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 3.0,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 2.85,
+  "fair": 2.7357,
+  "ev": 4.18,
+  "spread": null,
+  "bb_ts": 1797054367.395818,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
