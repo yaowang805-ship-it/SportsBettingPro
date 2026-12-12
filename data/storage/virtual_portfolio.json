@@ -1,5 +1,5 @@
 {
-  "balance": 12662.53,
+  "balance": 12652.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1771,6 +1771,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797087600.0,
       "created_at": "2026-12-12T05:26:01.068657+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_长白山恩都里_福建晋江文旅_小分(1905)",
+      "sport": "basketball",
+      "league": "中国男子篮球职业联赛",
+      "home_team": "长白山恩都里",
+      "away_team": "福建晋江文旅",
+      "home_cn": "长白山恩都里",
+      "away_cn": "福建晋江文旅",
+      "market": "over_under",
+      "market_type": "小分(190.5)",
+      "sub_market": "ou",
+      "line": "190.5",
+      "odds": 1.86,
+      "stake": 10,
+      "model_prob": 0.5608,
+      "ev_pct": 4.3,
+      "pin_odds": 1.6849,
+      "fair_price": 1.7833,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797075300.0,
+      "created_at": "2026-12-12T05:45:29.774059+00:00",
       "track_only": false
     }
   ],
@@ -21582,8 +21605,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-12",
-    "used": 640.0,
-    "bets": 41
+    "used": 650.0,
+    "bets": 42
   },
   "updated": null
 }
