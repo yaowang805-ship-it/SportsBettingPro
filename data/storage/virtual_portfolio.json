@@ -1,5 +1,5 @@
 {
-  "balance": 12652.53,
+  "balance": 12612.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1794,6 +1794,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797075300.0,
       "created_at": "2026-12-12T05:45:29.774059+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_比利亚雷亚尔_巴列卡诺_主胜",
+      "sport": "football",
+      "league": "西班牙甲级联赛",
+      "home_team": "比利亚雷亚尔",
+      "away_team": "巴列卡诺",
+      "home_cn": "比利亚雷亚尔",
+      "away_cn": "巴列卡诺",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.68,
+      "stake": 40,
+      "model_prob": 0.6075,
+      "ev_pct": 2.05,
+      "pin_odds": 1.625,
+      "fair_price": 1.6462,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797088500.0,
+      "created_at": "2026-12-12T05:59:35.962908+00:00",
       "track_only": false
     }
   ],
@@ -21605,8 +21628,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-12",
-    "used": 650.0,
-    "bets": 42
+    "used": 690.0,
+    "bets": 43
   },
   "updated": null
 }
