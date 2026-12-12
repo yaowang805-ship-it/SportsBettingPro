@@ -1,5 +1,5 @@
 {
-  "balance": 12712.53,
+  "balance": 12702.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1703,6 +1703,52 @@
       "commence_time": 1797087600.0,
       "created_at": "2026-12-12T05:02:09.358359+00:00",
       "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_莫摩斯_拉多米亚克_主胜",
+      "sport": "football",
+      "league": "波兰超级联赛",
+      "home_team": "莫摩斯",
+      "away_team": "拉多米亚克",
+      "home_cn": "莫摩斯",
+      "away_cn": "拉多米亚克",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.89,
+      "stake": 10,
+      "model_prob": 0.5429,
+      "ev_pct": 2.61,
+      "pin_odds": 1.8197,
+      "fair_price": 1.8418,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797083100.0,
+      "created_at": "2026-12-12T05:10:19.517288+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_NKA佩奇大学_德布勒森尼_主胜",
+      "sport": "basketball",
+      "league": "匈牙利NB 1篮球联赛",
+      "home_team": "NKA佩奇大学",
+      "away_team": "德布勒森尼",
+      "home_cn": "NKA佩奇大学",
+      "away_cn": "德布勒森尼",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.07,
+      "stake": 0,
+      "model_prob": 0.5077,
+      "ev_pct": 5.09,
+      "pin_odds": 1.8696,
+      "fair_price": 1.9697,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797094800.0,
+      "created_at": "2026-12-12T05:10:19.517367+00:00",
+      "track_only": true
     }
   ],
   "settled": {
@@ -21513,8 +21559,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-12",
-    "used": 590.0,
-    "bets": 38
+    "used": 600.0,
+    "bets": 40
   },
   "updated": null
 }
