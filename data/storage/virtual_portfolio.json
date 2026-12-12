@@ -1,5 +1,5 @@
 {
-  "balance": 12842.53,
+  "balance": 12792.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1610,6 +1610,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797075300.0,
       "created_at": "2026-12-12T04:06:14.826725+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_长白山恩都里_福建晋江文旅_小分(1895)",
+      "sport": "basketball",
+      "league": "中国男子篮球职业联赛",
+      "home_team": "长白山恩都里",
+      "away_team": "福建晋江文旅",
+      "home_cn": "长白山恩都里",
+      "away_cn": "福建晋江文旅",
+      "market": "over_under",
+      "market_type": "小分(189.5)",
+      "sub_market": "ou",
+      "line": "189.5",
+      "odds": 1.94,
+      "stake": 40,
+      "model_prob": 0.5491,
+      "ev_pct": 6.53,
+      "pin_odds": 1.7634,
+      "fair_price": 1.8211,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797075300.0,
+      "created_at": "2026-12-12T04:27:35.844220+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_北京北汽_天津先行者_小分(1875)",
+      "sport": "basketball",
+      "league": "中国男子篮球职业联赛",
+      "home_team": "北京北汽",
+      "away_team": "天津先行者",
+      "home_cn": "北京北汽",
+      "away_cn": "天津先行者",
+      "market": "over_under",
+      "market_type": "小分(187.5)",
+      "sub_market": "ou",
+      "line": "187.5",
+      "odds": 1.93,
+      "stake": 10,
+      "model_prob": 0.5677,
+      "ev_pct": 9.57,
+      "pin_odds": 1.7353,
+      "fair_price": 1.7614,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797075300.0,
+      "created_at": "2026-12-12T04:27:35.844283+00:00",
       "track_only": false
     }
   ],
@@ -21421,8 +21467,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-12",
-    "used": 460.0,
-    "bets": 34
+    "used": 510.0,
+    "bets": 36
   },
   "updated": null
 }
