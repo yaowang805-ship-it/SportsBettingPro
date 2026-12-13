@@ -9176,7 +9176,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-12T22:50:16Z,basketball,Lithuania LKL Basketball,Gargzdai SC,BC Jonava,,,小分,ou,1.89,0,1.7919,5.48,0,2,1797172200,BB,pinnacle,,,ws_scan,,170.5,6038007,1,odds_changed
 2026-12-12T22:58:45Z,basketball,Japan B.League One,Koshigaya Alphas,Saitama Broncos,,,大分,ou,1.81,0,1.7659,2.5,0,3,1797138300,BB,pinnacle,,,ws_scan,,166.5,5326857,1,odds_changed
 2026-12-12T22:58:45Z,basketball,Norway BLNO Basketball League,Baerums Verk Defenders,Tromso Storm,,,大分,ou,1.87,0,1.8044,3.64,0,3,1797177600,ALL,pinnacle,,,ws_scan,,191.5,5304977,1,odds_changed
-2026-12-12T23:07:09Z,football,Oman Professional League,Al Nahda,Samail,,,客胜,1x2,15.1,0,14.625,3.25,0,3,1797165900,BB,pinnacle,,,ws_scan,,,6040450,,
+2026-12-12T23:07:09Z,football,Oman Professional League,Al Nahda,Samail,,,客胜,1x2,15.1,0,14.625,3.25,0,3,1797165900,BB,pinnacle,,,ws_scan,,,6040450,1,odds_changed
 2026-12-12T23:11:51Z,football,Campeonato de Portugal,AD Castro Daire,AD Machico,,,和局,1x2,3.11,0,2.8691,8.4,0,3,1797159600,ALL,pinnacle,,,ws_scan,,,6038612,,
 2026-12-12T23:11:51Z,football,Campeonato de Portugal,AD Castro Daire,AD Machico,,,客胜,1x2,2.56,0,2.4978,2.49,0,3,1797159600,ALL,pinnacle,,,ws_scan,,,6038612,,
 2026-12-12T23:11:51Z,football,Vietnam League 2,Becamex HCMC,Hung Yen,,,主胜,1x2,1.84,0,1.7411,5.68,0,3,1797159600,BB,pinnacle,,,ws_scan,,,6024486,1,odds_changed
@@ -9261,7 +9261,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T01:01:12Z,football,Zambia Super League,Green Buffaloes,Mutondo Stars,,,主胜,1x2,1.64,1.5155,1.586,3.41,50,2,1797166800.0,FB,,,,push,,,,,
 2026-12-13T01:01:12Z,football,Spain Primera Division Women,Granada CF (w),Athletic Bilbao (w),,,客胜,1x2,1.86,1.6623,1.7718,4.98,10,2,1797159600.0,BB,,,,push,,,,,
 2026-12-13T01:05:29Z,basketball,NBA,Phoenix Suns,Minnesota Timberwolves,,,主胜,1x2,2.05,0,1.9717,3.97,0,1,1797127200,ALL,pinnacle,,,ws_scan,,,5458298,1,odds_changed
-2026-12-13T01:11:53Z,football,Uganda Premier League,Maroons FC,Mbarara City FC,,,让球客胜,hc,1.76,0,1.5724,11.93,0,2,1797166800,ALL,pinnacle,,,ws_scan,,+0.5,6024405,,
+2026-12-13T01:11:53Z,football,Uganda Premier League,Maroons FC,Mbarara City FC,,,让球客胜,hc,1.76,0,1.5724,11.93,0,2,1797166800,ALL,pinnacle,,,ws_scan,,+0.5,6024405,1,odds_changed
 2026-12-13T01:15:05Z,basketball,Japan B.League One,Koshigaya Alphas,Saitama Broncos,,,主胜,1x2,1.34,0,1.3009,3.0,0,3,1797138300,BB,pinnacle,,,ws_scan,,,5326857,1,odds_changed
 2026-12-13T01:17:41Z,basketball,NBA,Phoenix Suns,Minnesota Timberwolves,,,让分客胜,hc,1.87,0,1.7074,9.52,0,1,1797127200,ALL,pinnacle,,,pin_drop,,+1.5,5458298,1,odds_changed
 2026-12-13T01:28:06Z,basketball,China NBL,Shanghai Blackbird,Hubei Culture And Tourism,,,客胜,1x2,4.8,0,4.689,2.37,0,3,1797161400,BB,pinnacle,,,ws_scan,,,6056983,,
@@ -9629,3 +9629,13 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T12:38:21Z,football,Campeonato de Portugal,Amora FC,Santa Clara II,,,让球主胜,hc,1.94,1.7634,1.8496,4.89,0,3,1797174000.0,BB,,,,push,,-0.5,,,
 2026-12-13T12:38:21Z,football,Campeonato de Portugal,AD Ovarense,AD Sanjoanense,,,让球主胜,hc,2.02,1.8621,1.937,4.28,0,3,1797174000.0,BB,,,,push,,-1,,,
 2026-12-13T12:38:21Z,basketball,British Basketball Super League,Manchester Basketball,Surrey 89ers,,,主胜,1x2,1.55,1.3922,1.4991,3.39,0,2,1797177600.0,BB,,,,push,,,,,
+2026-12-13T12:41:34Z,football,UAE Division 1,Gulf United,Al Bataeh,,,主胜,1x2,3.86,0,3.5159,9.79,0,2,1797165900,ALL,pinnacle,,,pin_drop,,,6187158,,
+2026-12-13T12:44:49Z,tennis,ATP Challenger - Guanzate Open,Cem Ilkel (TUR),Giulio Perego (ITA),,,让盘主胜,hc,2.53,0,2.4185,4.61,0,3,1797179400,BB,pinnacle,,,ws_scan,,-1.5,6066003,,
+2026-12-13T12:47:51Z,basketball,FIBA Basketball Africa League Women,Al Ahly (w),FBA (w),,,让分主胜,hc,1.9,0,1.7825,6.59,0,4,1797184800,ALL,pinnacle,,,ws_scan,,-28.5,6067741,,
+2026-12-13T12:50:07Z,football,Austria Bundesliga,FC Salzburg,Wolfsberger AC,,,和局,1x2,7.9,0,4.6,71.74,0,2,1797168600,ALL,pinnacle,,,pin_drop,,,6135734,,
+2026-12-13T12:56:04Z,football,Uganda Premier League,Maroons FC,Mbarara City FC,,,小球,ou,1.94,0,1.7469,11.05,0,2,1797166800,ALL,pinnacle,,,pin_drop,,2.0,6024405,1,odds_changed
+2026-12-13T12:56:08Z,football,Uganda Premier League,Maroons FC,Mbarara City FC,,,和局,1x2,2.91,0,2.7025,7.68,0,2,1797166800,ALL,pinnacle,,,drop,,,6024405,1,odds_changed
+2026-12-13T12:56:54Z,football,Norway Eliteserien,Bodo/Glimt,Sarpsborg 08,,,让球主胜,hc,1.92,0,1.8703,2.66,0,3,1797177600,ALL,pinnacle,,,pin_drop,,-2.5,4253048,1,odds_changed
+2026-12-13T12:57:05Z,football,England FA Cup Women,Chester Le Street Town (w),Halifax FC (w),,,客胜,1x2,1.2,0,1.174,2.21,0,4,1797166800,ALL,pinnacle,,,drop,,,6158661,,
+2026-12-13T13:00:55Z,basketball,NBA,Oklahoma City Thunder,Toronto Raptors,,,让分主胜,hc,1.93,0,1.889,2.17,0,1,1797193800,ALL,pinnacle,,,ws_scan,,-4.5,5458312,,
+2026-12-13T13:04:46Z,ice_hockey,NHL,New York Rangers,Columbus Blue Jackets,,,大分,ou,1.99,1.8696,1.9224,3.52,40,1,1797202800.0,BB/FB,,,,push,,6.0,,,
