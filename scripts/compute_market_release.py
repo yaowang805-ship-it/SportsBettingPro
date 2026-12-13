@@ -203,9 +203,9 @@ MANUAL_OBSERVE_RELEASE = {
     "basketball|1x2|客|<45%|live", "basketball|hc|主|*|early", "basketball|hc|主|45-55%|live",
     "basketball|hc|主|55-65%|live", "basketball|hc|主|65-75%|live", "basketball|hc|客|45-55%|live",
     "basketball|hc|客|55-65%|early", "basketball|hc|客|55-65%|live", "basketball|ou|大|*|live",
-    "basketball|ou|大|45-55%|live", "basketball|ou|大|55-65%|live",
-    "basketball|ou|小|55-65%|live", "football|1x2|主|10-20%|early", "football|1x2|主|10-20%|live",
-    "football|1x2|主|<10%|early", "football|1x2|主|<10%|live", "football|hc|主|40-50%|live",
+    "basketball|ou|大|45-55%|live",
+    "football|1x2|主|10-20%|early", "football|1x2|主|10-20%|live",
+    "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
     "football|hc|主|50-55%|live", "football|hc|主|55-60%|early",
     "football|hc|主|60-70%|live", "football|hc|主|>70%|live",
     "football|hc|客|30-40%|live", "football|hc|客|50-55%|live",
@@ -215,7 +215,7 @@ MANUAL_OBSERVE_RELEASE = {
     "football|ht_ou|大|>70%|live", "football|ht_ou|小|60-70%|live", "football|ht_ou|小|>70%|live",
     "football|ou|大|*|live", "football|ou|大|10-20%|live", "football|ou|大|20-30%|live",
     "football|ou|大|30-40%|live", "football|ou|大|40-50%|live",
-    "football|ou|大|50-55%|live", "football|ou|大|55-60%|live",
+    "football|ou|大|55-60%|live",
     "football|ou|大|60-70%|live", "football|ou|大|>70%|live",
     "football|ou|小|40-50%|live", "football|ou|小|50-55%|live",
     "football|ou|小|55-60%|live", "football|ou|小|>70%|live",
@@ -285,7 +285,6 @@ MANUAL_FULL_RELEASE_BLOCK = {
 # 手动拦截(observe_blocked), 见 main() 里 DOUBLE_POSITIVE_CELLS 处理块。
 DOUBLE_POSITIVE_CELLS = {
     # ── 双正 + 实盘正 (cap 100) ──
-    "basketball|1x2|主|45-55%|early": 100,
     "basketball|1x2|主|55-65%|early": 100,
     "basketball|1x2|主|65-75%|early": 100,
     "basketball|1x2|主|>75%|early": 100,
@@ -312,6 +311,7 @@ DOUBLE_POSITIVE_CELLS = {
     "american_football|ou|小|40-60%|early": 30,
     "baseball|1x2|主|<55%|early": 30,
     "basketball|1x2|主|<45%|early": 30,
+    "basketball|1x2|主|45-55%|early": 30,
     "basketball|1x2|客|45-55%|early": 30,
     "basketball|1x2|客|65-75%|early": 30,
     "basketball|1x2|客|>75%|early": 30,
@@ -480,10 +480,8 @@ MANUAL_OBSERVE_BLOCK = {
     "tennis|1x2|主|40-60%|live",   # -17.9%/19注
     "football|hc|客|40-50%|live",  # -10.5%/17注
     # 2026-11-01 撤足球早盘出血盘口(历史累计实盘持续负):
-    "football|hc|主|55-60%|early",   # 让球主胜 -12.1%/21注
     "football|ht_hc|主|*|early",     # 上半场让球主 -68.8%/7注(胜1负6)
-    # 2026-11-01 撤网球大小球小(实盘 ou 全线负, 纸面+7.8% 假正):
-    "tennis|ou|小|40-60%|live",
+    # 2026-12-13 解除: tennis|ou|小|40-60% 10天实盘+21.3%(n74) 转正, 旧"ou全线负"结论失效
     # 2026-11-01 撤早盘实盘负盘口:
     "football|ou|小|*|early",         # 足球小球 -27.5%/16注
     "ice_hockey|ou|大|*|early",       # 冰球大分 -19.4%/5注
@@ -495,6 +493,12 @@ MANUAL_OBSERVE_BLOCK = {
     "football|1x2|平|10-20%|early",     # 5笔全输 -100%
     "football|1x2|平|30-40%|early",     # -3.2%/70注
     "basketball|ou|大|55-65%|early",    # 6笔全输 -100%
+    # 2026-12-13 10天实盘出血格撤回(移出 MANUAL_OBSERVE_RELEASE):
+    "football|ou|大|50-55%|live",       # -6.7% n196 -826 (最大出血)
+    "football|hc|主|40-50%|live",       # -17.2% n65 -335
+    "basketball|ou|大|55-65%|live",     # -13.6% n30 -301
+    "basketball|ou|小|55-65%|live",     # -2.9% n87 -168
+    "football|1x2|主|20-30%|live",      # -46.1% n15 -235
 }
 
 
@@ -590,14 +594,13 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|ht|客|20-30%|live": 30,
     "tennis|hc_games|主|60-80%|live": 30,
     "football|ht_ou|大|40-50%|live": 30,
-    "basketball|1x2|主|45-55%|live": 30,
+    "basketball|1x2|主|45-55%|live": 100,
     "football|1x2|客|50-55%|live": 30,
     "football|ou|大|20-30%|live": 30,
     "football|1x2|主|>70%|live": 30,
     "basketball|1x2|客|>75%|live": 30,
     "football|1x2|客|20-30%|live": 30,
     "football|1x2|客|40-50%|live": 30,
-    "football|hc|主|40-50%|live": 30,
     "basketball|1x2|主|>75%|live": 30,
     "football|ht_ou|大|60-70%|live": 30,
     "football|dc|12|>70%|live": 30,
