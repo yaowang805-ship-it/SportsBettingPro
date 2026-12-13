@@ -9037,7 +9037,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-12T19:08:06Z,basketball,Japan B.League Premier,Kyoto Hannaryz,Kobe Storks,,,让分主胜,hc,1.87,0,1.7718,5.54,0,3,1797140100,BB,pinnacle,,,ws_scan,,-9.5,5357600,,
 2026-12-12T19:08:06Z,basketball,Japan B.League Premier,Hiroshima Dragonflies,Seahorses Mikawa,,,大分,ou,1.87,0,1.8315,2.1,0,3,1797149100,BB,pinnacle,,,ws_scan,,164.5,5357583,,
 2026-12-12T19:08:06Z,basketball,Turkey Basketball Super League,Turk Telekom,Trabzonspor,,,大分,ou,1.92,0,1.8473,3.94,0,2,1797156000,BB,pinnacle,,,ws_scan,,165.5,6050321,,
-2026-12-12T19:08:30Z,basketball,China CBA,Shanxi Loongs,Qingdao Eagles,,,客胜,1x2,3.82,0,3.4303,11.36,0,3,1797161700,ALL,pinnacle,,,ws_scan,,,5747295,,
+2026-12-12T19:08:30Z,basketball,China CBA,Shanxi Loongs,Qingdao Eagles,,,客胜,1x2,3.82,0,3.4303,11.36,0,3,1797161700,ALL,pinnacle,,,ws_scan,,,5747295,1,odds_changed
 2026-12-12T19:08:30Z,basketball,Lithuania LKL Basketball,Gargzdai SC,BC Jonava,,,客胜,1x2,3.36,0,3.037,10.64,0,2,1797172200,BB,pinnacle,,,ws_scan,,,6038007,,
 2026-12-12T19:08:30Z,basketball,British Basketball Super League,Bristol Flyers,Newcastle Eagles,,,让分主胜,hc,1.91,0,1.7739,7.67,0,2,1797174000,ALL,pinnacle,,,ws_scan,,+1.5,6029415,,
 2026-12-12T19:08:38Z,basketball,Spain ACB Basketball,La Laguna Tenerife,Basquet Girona,,,客胜,1x2,5.2,0,4.8374,7.5,0,2,1797181200,ALL,pinnacle,,,ws_scan,,,6050316,,
@@ -9336,8 +9336,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T03:14:33Z,football,Campeonato de Portugal,FC Maia Lidador,FC Vinhais,,,大球,ou,2.03,0,1.892,7.29,0,3,1797174000,ALL,pinnacle,,,ws_scan,,3.0,6038557,1,odds_changed
 2026-12-13T03:14:33Z,football,Campeonato de Portugal,Nazarenos,Naval 1893,,,客胜,1x2,1.99,0,1.8599,7.0,0,3,1797174000,BB,pinnacle,,,ws_scan,,,6038576,,
 2026-12-13T03:14:33Z,football,Campeonato de Portugal,Nazarenos,Naval 1893,,,让球主胜,hc,1.89,0,1.6914,11.74,0,3,1797174000,BB,pinnacle,,,ws_scan,,+0.5,6038576,,
-2026-12-13T03:14:33Z,football,Campeonato de Portugal,Atletico Malveira,Mortagua,,,和局,1x2,3.04,0,2.7537,10.4,0,3,1797174000,ALL,pinnacle,,,ws_scan,,,6038516,,
-2026-12-13T03:14:33Z,football,Campeonato de Portugal,Atletico Malveira,Mortagua,,,小球,ou,2.06,0,1.8518,11.24,0,3,1797174000,ALL,pinnacle,,,ws_scan,,2.0,6038516,,
+2026-12-13T03:14:33Z,football,Campeonato de Portugal,Atletico Malveira,Mortagua,,,和局,1x2,3.04,0,2.7537,10.4,0,3,1797174000,ALL,pinnacle,,,ws_scan,,,6038516,1,odds_changed
+2026-12-13T03:14:33Z,football,Campeonato de Portugal,Atletico Malveira,Mortagua,,,小球,ou,2.06,0,1.8518,11.24,0,3,1797174000,ALL,pinnacle,,,ws_scan,,2.0,6038516,1,odds_changed
 2026-12-13T03:14:33Z,football,Campeonato de Portugal,Amora FC,Santa Clara II,,,主胜,1x2,1.94,0,1.8905,2.62,0,3,1797174000,ALL,pinnacle,,,ws_scan,,,6038584,,
 2026-12-13T03:14:33Z,football,Campeonato de Portugal,Amora FC,Santa Clara II,,,让球客胜,hc,1.94,0,1.7887,8.46,0,3,1797174000,ALL,pinnacle,,,ws_scan,,+0.5,6038584,,
 2026-12-13T03:16:08Z,football,Campeonato de Portugal,FC Maia Lidador,FC Vinhais,,,大球,ou,2.03,1.6098,1.8183,11.65,40,3,1797174000.0,BB/FB,,,,push,,3.0,,,
@@ -9347,3 +9347,13 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T03:18:07Z,football,Campeonato de Portugal,Nazarenos,Naval 1893,,,客胜,1x2,1.99,1.7092,1.8599,7.0,40,3,1797174000.0,BB/FB,,,,push,,,,,
 2026-12-13T03:18:07Z,football,Indonesia Super League,Garudayaksa FC,Dewa United,,,和局,1x2,4.56,2.63,2.7839,63.8,10,2,1797163200.0,BB,,,,push,,,,,
 2026-12-13T03:18:07Z,football,Campeonato de Portugal,FC Maia Lidador,FC Vinhais,,,让球主胜,hc,1.94,1.5747,1.6822,15.32,0,3,1797174000.0,BB/FB,,,,push,,-1.5,,,
+2026-12-13T03:20:44Z,basketball,Australia NBL,Adelaide 36Ers,Sydney Kings,,,让分客胜,hc,1.93,0,1.7439,10.67,0,3,1797134400,ALL,pinnacle,,,drop,,+2.5,5074496,1,odds_changed
+2026-12-13T03:20:55Z,football,Campeonato de Portugal,SC Beira Mar,Florgrade FC,,,主胜,1x2,2.06,0,1.8957,8.67,0,3,1797174000,ALL,pinnacle,,,ws_scan,,,6038580,,
+2026-12-13T03:20:55Z,football,Campeonato de Portugal,SC Beira Mar,Florgrade FC,,,让球主胜,hc,2.06,0,1.8727,10.0,0,3,1797174000,ALL,pinnacle,,,ws_scan,,-0.5,6038580,,
+2026-12-13T03:20:55Z,football,Campeonato de Portugal,Os Marialvas,AD Nogueirense,,,让球主胜,hc,1.86,0,1.7905,3.88,0,3,1797174000,ALL,pinnacle,,,ws_scan,,-1,6038593,,
+2026-12-13T03:21:12Z,football,Campeonato de Portugal,Amora FC,Santa Clara II,,,让球主胜,hc,1.94,0,1.8697,3.76,0,3,1797174000,ALL,pinnacle,,,ws_scan,,-0.5,6038584,,
+2026-12-13T03:21:20Z,football,Iraq Stars League,Erbil SC,Al Naft,,,让球主胜,hc,1.92,0,1.8789,2.19,0,2,1797175800,ALL,pinnacle,,,ws_scan,,-0.5,5442622,,
+2026-12-13T03:21:20Z,football,Hong Kong Division 3,Sai Kung,Wui Hong Sport Center,,,大球,ou,1.83,0,1.7149,6.71,0,4,1797138000,ALL,pinnacle,,,ws_scan,,3.0,6062796,,
+2026-12-13T03:22:38Z,basketball,Italy Basketball Serie A,Pallacanestro Varese,Maxima Roma,,,让分主胜,hc,1.85,0,1.813,2.04,0,2,1797159600,BB,pinnacle,,,ws_scan,,-1.5,5531259,,
+2026-12-13T03:42:05Z,football,Spain Primera Division RFEF Women,Alhama CF (w),Sport Extremadura (w),,,主胜,1x2,1.79,1.4739,1.5407,16.18,50,2,1797175800.0,BB,,,,push,,,,,
+2026-12-13T03:42:05Z,football,Burkina Faso Premier League,ASF Bobo Dioulasso,Sporting Cascades,,,客胜,1x2,3.55,2.81,3.1409,13.02,40,2,1797175800.0,BB/FB,,,,push,,,,,

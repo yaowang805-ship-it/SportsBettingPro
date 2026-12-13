@@ -1,5 +1,5 @@
 {
-  "balance": 12192.53,
+  "balance": 12102.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2185,6 +2185,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797174000.0,
       "created_at": "2026-12-13T03:18:03.172131+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_阿哈马_(女)_艾斯马度华_(女)_主胜",
+      "sport": "football",
+      "league": "西班牙女子甲级联赛RFEF",
+      "home_team": "阿哈马 (女)",
+      "away_team": "艾斯马度华 (女)",
+      "home_cn": "阿哈马 (女)",
+      "away_cn": "艾斯马度华 (女)",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.79,
+      "stake": 50,
+      "model_prob": 0.6491,
+      "ev_pct": 16.18,
+      "pin_odds": 1.4739,
+      "fair_price": 1.5407,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797175800.0,
+      "created_at": "2026-12-13T03:42:01.314496+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_ASF迪乌拉索_卡斯卡德竞技_客胜",
+      "sport": "football",
+      "league": "布基纳法索超级联赛",
+      "home_team": "ASF迪乌拉索",
+      "away_team": "卡斯卡德竞技",
+      "home_cn": "ASF迪乌拉索",
+      "away_cn": "卡斯卡德竞技",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.55,
+      "stake": 40,
+      "model_prob": 0.3184,
+      "ev_pct": 13.02,
+      "pin_odds": 2.81,
+      "fair_price": 3.1409,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797175800.0,
+      "created_at": "2026-12-13T03:42:01.314567+00:00",
       "track_only": false
     }
   ],
@@ -22116,8 +22162,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-13",
-    "used": 680.0,
-    "bets": 36
+    "used": 770.0,
+    "bets": 38
   },
   "updated": null
 }
