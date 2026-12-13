@@ -84715,16 +84715,20 @@
   "spread": null,
   "bb_ts": 1797159887.242399,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 64.4,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   1,
+   2
+  ]
  },
  {
   "ts": 1797159889.485826,
@@ -84747,9 +84751,9 @@
   "spread": null,
   "bb_ts": 1797159887.242399,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -40.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -84757,7 +84761,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 39.54,
-  "clv": 7.74
+  "clv": 7.74,
+  "final_score": [
+   114,
+   82
+  ]
  },
  {
   "ts": 1797159935.009648,
@@ -84780,16 +84788,20 @@
   "spread": null,
   "bb_ts": 1797159934.457684,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 37.2,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   1,
+   2
+  ]
  },
  {
   "ts": 1797160015.958248,
@@ -91225,6 +91237,39 @@
   "ev": 3.16,
   "spread": null,
   "bb_ts": 1797167052.167246,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -6.85
+ },
+ {
+  "ts": 1797167092.738399,
+  "match_id": 5747016,
+  "market_id": 153453234,
+  "option_type": 5,
+  "sport": 3,
+  "home": "深圳马可波罗",
+  "away": "新疆伊力特",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 172.0,
+  "bsc": [
+   81,
+   65
+  ],
+  "bb_odds": 2.04,
+  "fair": 2.1277,
+  "ev": 3.22,
+  "spread": null,
+  "bb_ts": 1797167089.936696,
   "stake": 40,
   "settled": false,
   "result": null,

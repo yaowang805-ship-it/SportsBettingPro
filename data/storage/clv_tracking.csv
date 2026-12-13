@@ -9637,5 +9637,12 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T12:56:08Z,football,Uganda Premier League,Maroons FC,Mbarara City FC,,,和局,1x2,2.91,0,2.7025,7.68,0,2,1797166800,ALL,pinnacle,,,drop,,,6024405,1,odds_changed
 2026-12-13T12:56:54Z,football,Norway Eliteserien,Bodo/Glimt,Sarpsborg 08,,,让球主胜,hc,1.92,0,1.8703,2.66,0,3,1797177600,ALL,pinnacle,,,pin_drop,,-2.5,4253048,1,odds_changed
 2026-12-13T12:57:05Z,football,England FA Cup Women,Chester Le Street Town (w),Halifax FC (w),,,客胜,1x2,1.2,0,1.174,2.21,0,4,1797166800,ALL,pinnacle,,,drop,,,6158661,,
-2026-12-13T13:00:55Z,basketball,NBA,Oklahoma City Thunder,Toronto Raptors,,,让分主胜,hc,1.93,0,1.889,2.17,0,1,1797193800,ALL,pinnacle,,,ws_scan,,-4.5,5458312,,
+2026-12-13T13:00:55Z,basketball,NBA,Oklahoma City Thunder,Toronto Raptors,,,让分主胜,hc,1.93,0,1.889,2.17,0,1,1797193800,ALL,pinnacle,,,ws_scan,,-4.5,5458312,1,odds_changed
 2026-12-13T13:04:46Z,ice_hockey,NHL,New York Rangers,Columbus Blue Jackets,,,大分,ou,1.99,1.8696,1.9224,3.52,40,1,1797202800.0,BB/FB,,,,push,,6.0,,,
+2026-12-13T13:05:39Z,football,UEFA Champions League Women,Oud Heverlee Leuven (w),Chelsea FC (w),,,让球主胜,hc,1.86,0,1.7282,7.63,0,4,1797451200,ALL,pinnacle,,,ws_scan,,+3.5,6212964,,
+2026-12-13T13:05:39Z,football,UEFA Champions League Women,Oud Heverlee Leuven (w),Chelsea FC (w),,,小球,ou,1.93,0,1.8205,6.02,0,4,1797451200,ALL,pinnacle,,,ws_scan,,4.0,6212964,,
+2026-12-13T13:05:56Z,american_football,NFL,Washington Commanders,Houston Texans,,,让分主胜,hc,1.94,1.7692,1.863,4.13,50,1,1797184800.0,BB/FB,,,,push,,+3,,,
+2026-12-13T13:05:56Z,football,Norway Eliteserien,Bodo/Glimt,Sarpsborg 08,,,让球主胜,hc,1.98,1.8929,1.9135,3.47,0,3,1797177600.0,BB,,,,push,,-2.5,,,
+2026-12-13T13:05:56Z,basketball,British Basketball Super League,Manchester Basketball,Surrey 89ers,,,主胜,1x2,1.55,1.3922,1.4991,3.39,0,2,1797177600.0,BB,,,,push,,,,,
+2026-12-13T13:05:56Z,american_football,NFL,Cincinnati Bengals,Kansas City Chiefs,,,让分主胜,hc,1.96,1.7937,1.8844,4.01,0,1,1797184800.0,BB/FB,,,,push,,+2.5,,,
+2026-12-13T13:05:56Z,volleyball,Italy Serie A2 Women,Volley Offanengo (w),Altafratte (w),,,主胜,1x2,2.85,2.18,2.3831,19.59,0,4,1797177600.0,BB,,,,push,,,,,
