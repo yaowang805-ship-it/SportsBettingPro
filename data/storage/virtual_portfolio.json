@@ -1,5 +1,5 @@
 {
-  "balance": 12202.53,
+  "balance": 12142.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2484,6 +2484,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797165900.0,
       "created_at": "2026-12-13T00:15:23.318007+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_绿色水牛_武道之星_主胜",
+      "sport": "football",
+      "league": "赞比亚超级联赛",
+      "home_team": "绿色水牛",
+      "away_team": "武道之星",
+      "home_cn": "绿色水牛",
+      "away_cn": "武道之星",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.64,
+      "stake": 50,
+      "model_prob": 0.6305,
+      "ev_pct": 3.41,
+      "pin_odds": 1.5155,
+      "fair_price": 1.586,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797166800.0,
+      "created_at": "2026-12-13T01:01:09.490524+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_格拉纳达_(女)_毕尔巴鄂竞技_(女)_客胜",
+      "sport": "football",
+      "league": "西班牙女子甲级联赛",
+      "home_team": "格拉纳达 (女)",
+      "away_team": "毕尔巴鄂竞技 (女)",
+      "home_cn": "格拉纳达 (女)",
+      "away_cn": "毕尔巴鄂竞技 (女)",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.86,
+      "stake": 10,
+      "model_prob": 0.5644,
+      "ev_pct": 4.98,
+      "pin_odds": 1.6623,
+      "fair_price": 1.7718,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797159600.0,
+      "created_at": "2026-12-13T01:01:09.490584+00:00",
       "track_only": false
     }
   ],
@@ -22295,8 +22341,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-13",
-    "used": 410.0,
-    "bets": 29
+    "used": 470.0,
+    "bets": 31
   },
   "updated": null
 }
