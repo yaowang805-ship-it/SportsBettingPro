@@ -1,5 +1,5 @@
 {
-  "balance": 12232.53,
+  "balance": 12192.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2162,6 +2162,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797174000.0,
       "created_at": "2026-12-13T03:17:05.896857+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_纳萨雷诺斯_纳瓦尔_1893_客胜",
+      "sport": "football",
+      "league": "葡萄牙全国冠军锦标赛",
+      "home_team": "纳萨雷诺斯",
+      "away_team": "纳瓦尔 1893",
+      "home_cn": "纳萨雷诺斯",
+      "away_cn": "纳瓦尔 1893",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.99,
+      "stake": 40,
+      "model_prob": 0.5377,
+      "ev_pct": 7.0,
+      "pin_odds": 1.7092,
+      "fair_price": 1.8599,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797174000.0,
+      "created_at": "2026-12-13T03:18:03.172131+00:00",
       "track_only": false
     }
   ],
@@ -22093,8 +22116,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-13",
-    "used": 640.0,
-    "bets": 35
+    "used": 680.0,
+    "bets": 36
   },
   "updated": null
 }

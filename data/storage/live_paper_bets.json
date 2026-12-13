@@ -62068,5 +62068,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -1.31
+ },
+ {
+  "ts": 1797131824.516246,
+  "match_id": 5458320,
+  "market_id": 153298428,
+  "option_type": 5,
+  "sport": 3,
+  "home": "犹他爵士",
+  "away": "丹佛掘金",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 248.0,
+  "bsc": [
+   33,
+   38
+  ],
+  "bb_odds": 1.86,
+  "fair": 1.8694,
+  "ev": 4.34,
+  "spread": null,
+  "bb_ts": 1797131823.909985,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 14.57
  }
 ]
