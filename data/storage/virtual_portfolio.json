@@ -1,5 +1,5 @@
 {
-  "balance": 12362.53,
+  "balance": 12312.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2208,6 +2208,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797186600.0,
       "created_at": "2026-12-12T22:45:50.097372+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_奥法嫩戈_(女)_阿尔塔弗拉特_(女)_主胜",
+      "sport": "volleyball",
+      "league": "意大利女子排球乙级联赛",
+      "home_team": "奥法嫩戈 (女)",
+      "away_team": "阿尔塔弗拉特 (女)",
+      "home_cn": "奥法嫩戈 (女)",
+      "away_cn": "阿尔塔弗拉特 (女)",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.94,
+      "stake": 50,
+      "model_prob": 0.385,
+      "ev_pct": 13.18,
+      "pin_odds": 2.33,
+      "fair_price": 2.5977,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797177600.0,
+      "created_at": "2026-12-13T00:11:15.773312+00:00",
       "track_only": false
     }
   ],
@@ -22019,8 +22042,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-13",
-    "used": 250.0,
-    "bets": 17
+    "used": 300.0,
+    "bets": 18
   },
   "updated": null
 }
