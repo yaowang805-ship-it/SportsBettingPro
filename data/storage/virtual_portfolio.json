@@ -1,5 +1,5 @@
 {
-  "balance": 12362.53,
+  "balance": 12312.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -2093,6 +2093,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797170400.0,
       "created_at": "2026-12-13T02:54:07.001244+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_米兰力量_盖斯赛尔皮亚琴察_主胜",
+      "sport": "volleyball",
+      "league": "意大利排球超级联赛",
+      "home_team": "米兰力量",
+      "away_team": "盖斯赛尔皮亚琴察",
+      "home_cn": "米兰力量",
+      "away_cn": "盖斯赛尔皮亚琴察",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.96,
+      "stake": 50,
+      "model_prob": 0.3828,
+      "ev_pct": 13.3,
+      "pin_odds": 2.41,
+      "fair_price": 2.6125,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797181200.0,
+      "created_at": "2026-12-13T03:00:47.598095+00:00",
       "track_only": false
     }
   ],
@@ -22024,8 +22047,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-13",
-    "used": 510.0,
-    "bets": 32
+    "used": 560.0,
+    "bets": 33
   },
   "updated": null
 }

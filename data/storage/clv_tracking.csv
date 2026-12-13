@@ -9211,7 +9211,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T00:02:40Z,basketball,Argentina La Liga,Villa Mitre de Bahia Blanca,Ciclista Juninense,,,让分客胜,hc,1.88,0,1.7997,4.46,0,1,1797121800,ALL,pinnacle,,,pin_drop,,+2.5,5816125,,
 2026-12-13T00:05:11Z,basketball,Finland Basketball Division 1A,Pantterit,Karkkila,,,让分客胜,hc,1.85,0,1.6902,9.46,0,3,1797174000,ALL,pinnacle,,,ws_scan,,-5.5,6030634,1,odds_changed
 2026-12-13T00:11:17Z,volleyball,Italy Serie A2 Women,Volley Offanengo (w),Altafratte (w),,,主胜,1x2,2.94,2.33,2.5977,13.18,50,4,1797177600.0,BB,,,,push,,,,,
-2026-12-13T00:11:31Z,basketball,Japan B.League One,Veltex Shizuoka,Earthfriends Tokyo Z,,,小分,ou,1.81,0,1.7666,2.46,0,3,1797138300,BB,pinnacle,,,ws_scan,,152.5,5326959,,
+2026-12-13T00:11:31Z,basketball,Japan B.League One,Veltex Shizuoka,Earthfriends Tokyo Z,,,小分,ou,1.81,0,1.7666,2.46,0,3,1797138300,BB,pinnacle,,,ws_scan,,152.5,5326959,1,odds_changed
 2026-12-13T00:15:02Z,tennis,ATP Challenger - Trnava 2 Open,Milos Karol (SVK),Lui Maxted (GBR),,,让盘主胜,hc,1.6,0,1.5222,5.11,0,3,1797156000,BB,pinnacle,,,drop,,+1.5,6063496,1,odds_changed
 2026-12-13T00:15:23Z,american_football,NFL,Cincinnati Bengals,Kansas City Chiefs,,,让分主胜,hc,1.95,1.7812,1.8751,4.0,50,1,1797184800.0,BB/FB,,,,push,,+2.5,,,
 2026-12-13T00:15:23Z,american_football,NFL,Washington Commanders,Houston Texans,,,让分主胜,hc,1.92,1.7692,1.863,3.06,50,1,1797184800.0,BB/FB,,,,push,,+3,,,
@@ -9301,3 +9301,9 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-13T02:51:45Z,football,Morocco Botola 2,KAC Kenitra,Chabab Mohammedia,,,让球主胜,hc,1.94,0,1.8886,2.72,0,3,1797172200,ALL,pinnacle,,,ws_scan,,-0.5,6045429,,
 2026-12-13T02:53:39Z,football,Italy Serie D,AC Virtus Bolzano,AC Este,,,客胜,1x2,2.08,0,1.9704,5.56,0,4,1797170400,BB,pinnacle,,,ws_scan,,,6030524,1,odds_changed
 2026-12-13T02:54:07Z,football,Italy Serie D,AC Virtus Bolzano,AC Este,,,客胜,1x2,2.08,1.8065,1.9704,5.56,40,4,1797170400.0,BB/FB,,,,push,,,,,
+2026-12-13T02:55:49Z,football,Italy Serie D,AC Virtus Bolzano,AC Este,,,主胜,1x2,3.58,0,3.3552,6.7,0,4,1797170400,BB,pinnacle,,,ws_scan,,,6030524,,
+2026-12-13T03:00:50Z,american_football,NFL,Cincinnati Bengals,Kansas City Chiefs,,,让分主胜,hc,1.95,1.7874,1.8781,3.83,50,1,1797184800.0,BB/FB,,,,push,,+2.5,,,
+2026-12-13T03:00:50Z,american_football,NFL,Washington Commanders,Houston Texans,,,让分主胜,hc,1.92,1.7692,1.8599,3.23,50,1,1797184800.0,BB/FB,,,,push,,+3,,,
+2026-12-13T03:00:50Z,volleyball,Italy SuperLega,Power Volley Milano,Gas Sales Piacenza,,,主胜,1x2,2.96,2.41,2.6125,13.3,50,2,1797181200.0,BB,,,,push,,,,,
+2026-12-13T03:00:50Z,volleyball,Italy Serie A2 Women,Volley Offanengo (w),Altafratte (w),,,主胜,1x2,2.87,2.18,2.3831,20.43,50,4,1797177600.0,BB,,,,push,,,,,
+2026-12-13T03:00:50Z,volleyball,Turkey Volleyball League Women,Goztepe (w),Aras Kargo (w),,,让分主胜,hc,1.86,1.5076,1.6396,13.44,0,2,1797172200.0,BB,,,,push,,+1.5,,,
