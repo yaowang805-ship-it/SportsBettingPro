@@ -10325,7 +10325,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-15T04:30:50Z,tennis,World Tennis - W50 Tauranga Women Singles,Yuki Naito (JPN),Elyse Tse (NZL),,,让盘客胜,hc,2.57,0,2.4973,2.91,0,3,1797368400,BB,pinnacle,,,ws_scan,,+1.5,6073789,,
 2026-12-15T04:42:05Z,tennis,World Tennis - M25 Tauranga Men Singles,Kai Milburn (NZL),Jack Loutit (NZL),,,主胜,1x2,5.05,0,4.945,2.12,0,3,1797377400,BB,pinnacle,,,ws_scan,,,6073840,1,odds_changed
 2026-12-15T04:45:29Z,football,Israel Liga Alef,FC Holon Yermiyahu,Hapoel Herzliya,,,让球客胜,hc,1.99,0,1.8612,6.92,0,3,1797352800,ALL,pinnacle,,,ws_scan,,+0.5,5409671,,
-2026-12-15T04:45:54Z,football,Israel Liga Alef,Maccabi Yavne,Tzeirey Tira FC,,,主胜,1x2,1.43,0,1.3871,3.09,0,3,1797352500,ALL,pinnacle,,,ws_scan,,,5409740,,
+2026-12-15T04:45:54Z,football,Israel Liga Alef,Maccabi Yavne,Tzeirey Tira FC,,,主胜,1x2,1.43,0,1.3871,3.09,0,3,1797352500,ALL,pinnacle,,,ws_scan,,,5409740,1,odds_changed
 2026-12-15T04:46:18Z,football,Israel Liga Alef,Maccabi Yavne,Tzeirey Tira FC,,,主胜,1x2,1.5,1.3521,1.4067,6.63,30,3,1797352500.0,FB,,,,push,,,,,
 2026-12-15T05:04:05Z,basketball,China CBA,Qingdao Eagles,Xinjiang Flying Tigers,,,小分,ou,1.87,0,1.8104,3.29,0,3,1797334500,ALL,pinnacle,,,pin_drop,,174.5,5747170,1,odds_changed
 2026-12-15T05:07:28Z,basketball,European North Basketball League,Anwil Wloclawek,BC Spartak Pleven,,,主胜,1x2,1.41,0,1.3051,8.04,0,3,1797355800,ALL,pinnacle,,,ws_scan,,,5588700,1,odds_changed
@@ -10342,8 +10342,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-15T06:03:36Z,football,ASEAN Club Championship,Cong An Ho Chi Minh City,Kuching City FC,,,客胜,1x2,3.33,0,3.0425,9.45,0,3,1797418800,BB,pinnacle,,,ws_scan,,,5109917,1,odds_changed
 2026-12-15T06:11:46Z,football,Uganda Premier League,UPDF FC,Kigezi Homeboyz FC,,,客胜,1x2,4.61,0,4.4672,3.2,0,2,1797339600,ALL,pinnacle,,,ws_scan,,,6024418,1,odds_changed
 2026-12-15T06:13:07Z,basketball,European North Basketball League,CSO Voluntari,AEL Limassol BC,,,客胜,1x2,2.87,0,2.8129,2.03,0,3,1797354000,ALL,pinnacle,,,ws_scan,,,5588656,,
-2026-12-15T06:19:01Z,basketball,Israel Basketball National League,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,,,让分客胜,hc,1.81,0,1.6826,7.57,0,3,1797355800,ALL,pinnacle,,,ws_scan,,+7.5,6042822,,
-2026-12-15T06:19:38Z,basketball,Israel Basketball National League,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,,,客胜,1x2,3.02,0,2.9547,2.21,0,3,1797355800,ALL,pinnacle,,,ws_scan,,,6042822,,
+2026-12-15T06:19:01Z,basketball,Israel Basketball National League,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,,,让分客胜,hc,1.81,0,1.6826,7.57,0,3,1797355800,ALL,pinnacle,,,ws_scan,,+7.5,6042822,1,odds_changed
+2026-12-15T06:19:38Z,basketball,Israel Basketball National League,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,,,客胜,1x2,3.02,0,2.9547,2.21,0,3,1797355800,ALL,pinnacle,,,ws_scan,,,6042822,1,odds_changed
 2026-12-15T06:22:53Z,basketball,Israel Basketball National League,Ironi Nahariya,Otef Darom BC,,,让分客胜,hc,1.87,0,1.7641,6.0,0,3,1797350400,ALL,pinnacle,,,ws_scan,,+12.5,6215085,,
 2026-12-15T06:23:04Z,american_football,NFL,Houston Texans,Jacksonville Jaguars,,,主胜,1x2,2.22,0,2.1364,3.91,0,1,1797789600,BB,pinnacle,,,ws_scan,,,5484152,,
 2026-12-15T06:24:08Z,football,Portugal Primeira Liga,FC Arouca,Casa Pia AC,,,让球客胜,hc,2.03,0,1.8355,10.6,0,1,1797712200,ALL,pinnacle,,,ws_scan,,+0.5,6059917,,
@@ -10441,3 +10441,9 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-15T12:49:20Z,football,Northern Ireland Premiership,Linfield FC,Cliftonville FC,,,和局,1x2,4.12,0,2.5915,58.98,0,2,1797692400,ALL,pinnacle,,,pin_drop,,,6236409,,
 2026-12-15T12:52:25Z,football,Egypt Second Division A,Pharco FC,Tanta FC,,,让球客胜,hc,1.92,0,1.8644,2.98,0,3,1797510600,ALL,pinnacle,,,ws_scan,,+0.5,6016381,,
 2026-12-15T12:58:38Z,basketball,Argentina La Liga,Union de Mar Del Plata,Regatas de San Nicolas,,,大分,ou,1.84,0,1.7207,6.93,0,1,1797381000,ALL,pinnacle,,,ws_scan,,161.5,6214012,,
+2026-12-15T13:33:27Z,basketball,Brazil NBB League,Flamengo RJ,SC Corinthians Paulista,,,大分,ou,1.81,0,1.7332,4.43,0,3,1797375600,ALL,pinnacle,,,ws_scan,,164.5,6100174,,
+2026-12-15T13:34:40Z,tennis,ATP Challenger - Blumenau Open,Mateus Goncalves dos Santos (BRA),Pedro Henrique Chabalgoity (BRA),,,主胜,1x2,6.2,0,5.6955,8.86,0,3,1797431400,BB,pinnacle,,,ws_scan,,,6077532,,
+2026-12-15T13:43:01Z,football,South Africa National First Division,The Bees FC,Orbit College FC,,,小球,ou,1.97,0,1.8079,8.97,0,2,1797427800,ALL,pinnacle,,,ws_scan,,2.0,6211795,,
+2026-12-15T13:53:06Z,basketball,Uruguay Basketball League,CA Penarol,Urunday Universitario,,,大分,ou,1.82,0,1.7173,5.98,0,3,1797381000,ALL,pinnacle,,,ws_scan,,166.5,6067136,,
+2026-12-15T13:54:38Z,basketball,NBA,Cleveland Cavaliers,San Antonio Spurs,,,主胜,1x2,2.46,0,2.3272,5.71,0,1,1797382800,ALL,pinnacle,,,ws_scan,,,5458319,,
+2026-12-15T13:54:45Z,football,ASEAN Club Championship,Cong An Ho Chi Minh City,Kuching City FC,,,主胜,1x2,1.76,1.5747,1.6646,5.73,50,3,1797418800.0,BB/FB,,,,push,,,,,
