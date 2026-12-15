@@ -213,15 +213,14 @@ MANUAL_OBSERVE_RELEASE = {
     "football|ht_ou|大|20-30%|live", "football|ht_ou|大|30-40%|live", "football|ht_ou|大|40-50%|live",
     "football|ht_ou|大|50-55%|live", "football|ht_ou|大|55-60%|live", "football|ht_ou|大|60-70%|live",
     "football|ht_ou|大|>70%|live", "football|ht_ou|小|60-70%|live", "football|ht_ou|小|>70%|live",
-    "football|ou|大|*|live", "football|ou|大|10-20%|live", "football|ou|大|20-30%|live",
+    "football|ou|大|10-20%|live", "football|ou|大|20-30%|live",
     "football|ou|大|30-40%|live", "football|ou|大|40-50%|live",
-    "football|ou|大|55-60%|live",
-    "football|ou|大|60-70%|live", "football|ou|大|>70%|live",
+    "football|ou|大|>70%|live",
     "football|ou|小|40-50%|live", "football|ou|小|50-55%|live",
-    "football|ou|小|55-60%|live", "football|ou|小|>70%|live",
+    "football|ou|小|55-60%|live",
     "ice_hockey|hc|客|55-65%|live", "ice_hockey|ou|大|*|early",
     "ice_hockey|ou|小|45-55%|live", "tennis|hc|主|*|early",
-    "tennis|hc|客|*|early", "tennis|ou|大|40-60%|live", "tennis|ou|大|60-80%|live",
+    "tennis|hc|客|*|early", "tennis|ou|大|60-80%|live",
     "tennis|ou|小|40-60%|live", "tennis|ou|小|60-80%|live", "volleyball|hc|客|40-60%|live",
     "volleyball|hc|客|60-80%|live", "volleyball|ou|小|60-80%|live",
     # 2026-11-24 按CLV唯一标准释放(早盘, n>10且CLV正):
@@ -500,6 +499,11 @@ MANUAL_OBSERVE_BLOCK = {
     "football|hc|主|50-55%|early",      # 试探格转负 -326 n34
     "football|hc|主|55-60%|early",      # 12-13释放后转负 -269 n19
     "basketball|ou|小|45-55%|early",    # 2026-12-15 中性桶实盘-4.1% 撤回
+    # 2026-12-15 撤回: 滚球30天实盘出血格
+    "football|ou|大|55-60%|live",       # -11.8% n28
+    "football|ou|大|60-70%|live",       # -10.8% n33
+    "tennis|ou|大|40-60%|live",         # -7.9% n56
+    "football|ou|小|>70%|live",         # -7.5% n30
 }
 
 
@@ -617,7 +621,6 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|hc|主|50-55%|live": 30,
     "tennis|hc_games|主|40-60%|live": 30,
     "football|dc|X2|60-70%|live": 30,
-    "football|ou|小|>70%|live": 30,
     "tennis|hc_games|客|40-60%|live": 30,
     "basketball|ou|大|45-55%|live": 30,
     "football|1x2|客|10-20%|live": 30,
