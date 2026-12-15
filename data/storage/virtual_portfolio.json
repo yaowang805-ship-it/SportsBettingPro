@@ -1,5 +1,5 @@
 {
-  "balance": 13212.53,
+  "balance": 13172.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1012,6 +1012,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797379200.0,
       "created_at": "2026-12-15T12:35:52.148655+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_哥伦布蓝衣_卡罗莱纳飓风_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "哥伦布蓝衣",
+      "away_team": "卡罗莱纳飓风",
+      "home_cn": "哥伦布蓝衣",
+      "away_cn": "卡罗莱纳飓风",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 1.99,
+      "stake": 40,
+      "model_prob": 0.5224,
+      "ev_pct": 3.96,
+      "pin_odds": 1.8547,
+      "fair_price": 1.9142,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797379200.0,
+      "created_at": "2026-12-15T12:42:59.538321+00:00",
       "track_only": false
     }
   ],
@@ -21948,8 +21971,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-15",
-    "used": 230.0,
-    "bets": 6
+    "used": 270.0,
+    "bets": 7
   },
   "updated": null
 }

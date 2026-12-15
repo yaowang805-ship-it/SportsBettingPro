@@ -14340,9 +14340,9 @@
   "spread": null,
   "bb_ts": 1797331109.503443,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 72.8,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -14350,7 +14350,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -26.15
+  "clv": -26.15,
+  "final_score": [
+   7,
+   0
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1797331116.643411,
@@ -14373,16 +14378,20 @@
   "spread": null,
   "bb_ts": 1797331115.47055,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 59.2,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   2,
+   0
+  ]
  },
  {
   "ts": 1797331116.644592,
@@ -14405,9 +14414,9 @@
   "spread": null,
   "bb_ts": 1797331115.47055,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 65.6,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -14415,7 +14424,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 298.56,
-  "clv": -1.62
+  "clv": -1.62,
+  "final_score": [
+   2,
+   0
+  ]
  },
  {
   "ts": 1797331204.51121,
@@ -14438,9 +14451,9 @@
   "spread": null,
   "bb_ts": 1797331195.879209,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -50.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -14448,7 +14461,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 29.92,
-  "clv": -16.66
+  "clv": -16.66,
+  "final_score": [
+   118,
+   91
+  ]
  },
  {
   "ts": 1797331341.61903,
@@ -16179,7 +16196,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": -51.67
  },
  {
   "ts": 1797338065.103681,
@@ -16211,6 +16229,137 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 52.13
+ },
+ {
+  "ts": 1797338165.338607,
+  "match_id": 6039031,
+  "market_id": 154075008,
+  "option_type": 4,
+  "sport": 1,
+  "home": "朱拜勒",
+  "away": "瓦沙姆",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 1.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.99,
+  "fair": 1.9436,
+  "ev": 4.49,
+  "spread": null,
+  "bb_ts": 1797338161.8713212,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -4.97
+ },
+ {
+  "ts": 1797338174.5073862,
+  "match_id": 6075395,
+  "market_id": 153865512,
+  "option_type": 1,
+  "sport": 5,
+  "home": "克里斯·凡·维克 (南非)",
+  "away": "洛伦佐·卡尔博尼 (意大利)",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 4.11,
+  "fair": 3.4512,
+  "ev": 6.49,
+  "spread": null,
+  "bb_ts": 1797338174.083885,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 26.43,
+  "clv": 21.87
+ },
+ {
+  "ts": 1797338210.561779,
+  "match_id": 6075395,
+  "market_id": 154079867,
+  "option_type": 1,
+  "sport": 5,
+  "home": "克里斯·凡·维克 (南非)",
+  "away": "洛伦佐·卡尔博尼 (意大利)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": 3.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.09,
+  "fair": 2.0,
+  "ev": 6.4,
+  "spread": null,
+  "bb_ts": 1797338210.277569,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1797338324.030866,
+  "match_id": 6075395,
+  "market_id": 154075496,
+  "option_type": 1,
+  "sport": 5,
+  "home": "克里斯·凡·维克 (南非)",
+  "away": "洛伦佐·卡尔博尼 (意大利)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": 4.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.69,
+  "fair": 1.5674,
+  "ev": 7.41,
+  "spread": null,
+  "bb_ts": 1797338321.222636,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
   "clv_elapsed_s": null
  }
 ]

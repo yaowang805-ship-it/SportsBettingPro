@@ -277,6 +277,8 @@ MANUAL_FULL_RELEASE_BLOCK = {
     # 2026-11-30 早盘7天格子级出血(主方向按格子撤, 唯一盈利格是 football|hc|主|50-55% +19.5%):
     ("tennis", "hc", "主", "60-80%"),         # -40.6% n5
     ("basketball", "hc", "主", "45-55%"),     # -14.2% n8
+    # 2026-12-15 撤回: 篮球小球中性桶(45-55%)实盘早盘-4.1%+滚球观察-22.3%双负, 热门55-65%保留(+2.9~4.2%)
+    ("basketball", "ou", "小", "45-55%"),
 }
 
 # 2026-12-03 双正格子释放(最高优先级): 早盘 CLV>0 且 BBCLV>0 的格子显式释放。
@@ -291,7 +293,6 @@ DOUBLE_POSITIVE_CELLS = {
     "basketball|1x2|客|<45%|early": 100,
     "basketball|hc|客|45-55%|early": 100,
     "basketball|hc|客|55-65%|early": 100,
-    "basketball|ou|小|45-55%|early": 100,
     "football|1x2|主|30-40%|early": 100,
     "football|1x2|主|40-50%|early": 100,
     "football|1x2|客|30-40%|early": 100,
@@ -498,6 +499,7 @@ MANUAL_OBSERVE_BLOCK = {
     # 2026-12-15 撤回: 足球让球主胜方向 12-12 后系统性转负(12-13~14: -326/-269)
     "football|hc|主|50-55%|early",      # 试探格转负 -326 n34
     "football|hc|主|55-60%|early",      # 12-13释放后转负 -269 n19
+    "basketball|ou|小|45-55%|early",    # 2026-12-15 中性桶实盘-4.1% 撤回
 }
 
 
