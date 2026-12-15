@@ -1,5 +1,5 @@
 {
-  "balance": 13112.53,
+  "balance": 13072.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1081,6 +1081,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797418800.0,
       "created_at": "2026-12-15T13:54:45.658066+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_犹他猛犸象_纽约岛人_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "犹他猛犸象",
+      "away_team": "纽约岛人",
+      "home_cn": "犹他猛犸象",
+      "away_cn": "纽约岛人",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 2.02,
+      "stake": 40,
+      "model_prob": 0.5143,
+      "ev_pct": 3.89,
+      "pin_odds": 1.8929,
+      "fair_price": 1.9443,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797386400.0,
+      "created_at": "2026-12-15T14:27:22.643006+00:00",
       "track_only": false
     }
   ],
@@ -22017,8 +22040,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-15",
-    "used": 330.0,
-    "bets": 9
+    "used": 370.0,
+    "bets": 10
   },
   "updated": null
 }
