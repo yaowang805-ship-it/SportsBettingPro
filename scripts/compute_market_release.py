@@ -206,7 +206,7 @@ MANUAL_OBSERVE_RELEASE = {
     "basketball|ou|大|45-55%|live",
     "football|1x2|主|10-20%|early", "football|1x2|主|10-20%|live",
     "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
-    "football|hc|主|50-55%|live", "football|hc|主|55-60%|early",
+    "football|hc|主|50-55%|live",
     "football|hc|主|60-70%|live", "football|hc|主|>70%|live",
     "football|hc|客|30-40%|live", "football|hc|客|50-55%|live",
     "football|hc|客|60-70%|live", "football|hc|客|>70%|live", "football|ht_hc|主|*|early",
@@ -296,9 +296,6 @@ DOUBLE_POSITIVE_CELLS = {
     "football|1x2|主|40-50%|early": 100,
     "football|1x2|客|30-40%|early": 100,
     "football|1x2|客|50-55%|early": 100,
-    "football|hc|主|50-55%|early": 100,
-    "football|hc|主|55-60%|early": 100,
-    "football|ou|大|50-55%|early": 100,
     "ice_hockey|ou|大|45-55%|early": 100,
     "ice_hockey|ou|小|55-65%|early": 100,
     "tennis|1x2|主|40-60%|early": 100,
@@ -336,7 +333,6 @@ DOUBLE_POSITIVE_CELLS = {
     "football|hc|主|60-70%|early": 30,
     "football|hc|客|50-55%|early": 30,
     "football|hc|客|55-60%|early": 30,
-    "football|ou|大|55-60%|early": 30,
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 30,
     "ice_hockey|ou|大|55-65%|early": 30,
@@ -355,7 +351,7 @@ DOUBLE_POSITIVE_CELLS = {
 # 2026-11-28 试探格: 纸面ROI+CLV 双正但实盘ROI负(样本可能陈旧), 绕过 REAL_ROI_GATE 挂 cap 试探攒新样本。
 # 值 = "sport|sm|dr|interval|scope"。cap 在 MANUAL_OBSERVE_RELEASE_LIMITED 里配。
 TRIAL_OVERRIDE = {
-    "football|hc|主|50-55%|early",   # 纸面+34.8%/CLV+4.0% 双正, 实盘-11.1%/18注(试探 cap70)
+    # 2026-12-15 清空: football|hc|主|50-55% 试探格实盘转负(12-13~14 -326), 撤回
 }
 
 # 手动拦截的赔率区间(用户明确要求): 数据驱动「方向×赔率区间」按 edge(赢率vs隐含) 硬编码拦截(2026-09-19)。
@@ -499,6 +495,9 @@ MANUAL_OBSERVE_BLOCK = {
     "basketball|ou|大|55-65%|live",     # -13.6% n30 -301
     "basketball|ou|小|55-65%|live",     # -2.9% n87 -168
     "football|1x2|主|20-30%|live",      # -46.1% n15 -235
+    # 2026-12-15 撤回: 足球让球主胜方向 12-12 后系统性转负(12-13~14: -326/-269)
+    "football|hc|主|50-55%|early",      # 试探格转负 -326 n34
+    "football|hc|主|55-60%|early",      # 12-13释放后转负 -269 n19
 }
 
 
@@ -515,8 +514,6 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     # dc 双选 + 超热门的 CLV 合成不准(Pin 收盘价对超热门偏低), 所以绕过 CLV 判据, 按实盘放。
     "football|dc|X2|55-60%|early": 70,
     "football|dc|1X|>70%|early": 70,
-    # 2026-11-28 试探: 纸面+34.8%/CLV+4.0% 双正, 但实盘-11.1%/18注(样本可能陈旧), cap70 试探攒新样本(TRIAL_OVERRIDE 绕过 REAL_ROI_GATE)。
-    "football|hc|主|50-55%|early": 70,
     # 2026-10-27 撤: 之前按 CLV 放的 6 格, 校准后落在中热门亏损黑洞, 全撤。改按「校准后EV正+实盘ROI正」重选。
     # 2026-10-10 用户要求撤回全部滚球释放: 棒球独赢主(4桶)+篮球独赢主(5桶)撤回观察库,
     # 滚球释放一律改走数据驱动 LEV 判据(不再手动试探)。
