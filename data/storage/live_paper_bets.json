@@ -15848,9 +15848,9 @@
   "spread": null,
   "bb_ts": 1797335936.0950751,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 49.7,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -15858,7 +15858,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 26.85,
-  "clv": 14.36
+  "clv": 14.36,
+  "final_score": [
+   1,
+   2
+  ]
  },
  {
   "ts": 1797336037.759692,
@@ -18252,5 +18256,38 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 57.0
+ },
+ {
+  "ts": 1797343043.354131,
+  "match_id": 6066498,
+  "market_id": 153274214,
+  "option_type": 1,
+  "sport": 5,
+  "home": "奥莱克西·克鲁泰克 (乌克兰)",
+  "away": "丹尼尔·林孔 (西班牙)",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 4.12,
+  "fair": 3.4629,
+  "ev": 6.4,
+  "spread": null,
+  "bb_ts": 1797343040.5268328,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 25.21,
+  "clv": 20.88
  }
 ]
