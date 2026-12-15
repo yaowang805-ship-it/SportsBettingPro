@@ -12501,8 +12501,42 @@
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 286.61,
+  "clv": 43.27
+ },
+ {
+  "ts": 1797318882.283731,
+  "match_id": 6063628,
+  "market_id": 153454767,
+  "option_type": 5,
+  "sport": 5,
+  "home": "马克斯·珀塞尔 (澳大利亚)",
+  "away": "奥列格·普里霍德科 (北马其顿)",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 19.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.1,
+  "fair": 2.0093,
+  "ev": 4.51,
+  "spread": null,
+  "bb_ts": 1797318880.6515641,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 62.7,
+  "clv": -7.32
  }
 ]
