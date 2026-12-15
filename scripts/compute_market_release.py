@@ -202,9 +202,9 @@ MANUAL_OBSERVE_RELEASE = {
     # 干净样本不足(0笔), 数据驱动判据会「不足→拦」, 故手动 grandfather 放行, 走 REAL_ROI_GATE 自动撤假正。
     "basketball|1x2|客|<45%|live", "basketball|hc|主|*|early", "basketball|hc|主|45-55%|live",
     "basketball|hc|主|55-65%|live", "basketball|hc|主|65-75%|live", "basketball|hc|客|45-55%|live",
-    "basketball|hc|客|55-65%|early", "basketball|hc|客|55-65%|live", "basketball|ou|大|*|live",
+    "basketball|hc|客|55-65%|live", "basketball|ou|大|*|live",
     "basketball|ou|大|45-55%|live",
-    "football|1x2|主|10-20%|early", "football|1x2|主|10-20%|live",
+    "football|1x2|主|10-20%|live",
     "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
     "football|hc|主|50-55%|live",
     "football|hc|主|60-70%|live", "football|hc|主|>70%|live",
@@ -291,7 +291,6 @@ DOUBLE_POSITIVE_CELLS = {
     "basketball|1x2|主|>75%|early": 100,
     "basketball|1x2|客|<45%|early": 100,
     "basketball|hc|客|45-55%|early": 100,
-    "basketball|hc|客|55-65%|early": 100,
     "football|1x2|主|30-40%|early": 100,
     "football|1x2|主|40-50%|early": 100,
     "football|1x2|客|30-40%|early": 100,
@@ -313,11 +312,7 @@ DOUBLE_POSITIVE_CELLS = {
     "basketball|1x2|客|65-75%|early": 30,
     "basketball|1x2|客|>75%|early": 30,
     "basketball|hc|主|45-55%|early": 30,
-    "basketball|hc|主|55-65%|early": 30,
     "basketball|ou|大|45-55%|early": 30,
-    "basketball|ou|大|55-65%|early": 30,
-    "basketball|ou|小|55-65%|early": 30,
-    "football|1x2|主|10-20%|early": 30,
     "football|1x2|主|20-30%|early": 30,
     "football|1x2|主|50-55%|early": 30,
     "football|1x2|主|55-60%|early": 30,
@@ -331,8 +326,6 @@ DOUBLE_POSITIVE_CELLS = {
     "football|1x2|平|20-30%|early": 30,
     "football|1x2|平|30-40%|early": 30,
     "football|hc|主|60-70%|early": 30,
-    "football|hc|客|50-55%|early": 30,
-    "football|hc|客|55-60%|early": 30,
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 30,
     "ice_hockey|ou|大|55-65%|early": 30,
@@ -504,6 +497,12 @@ MANUAL_OBSERVE_BLOCK = {
     "football|ou|大|60-70%|live",       # -10.8% n33
     "tennis|ou|大|40-60%|live",         # -7.9% n56
     "football|ou|小|>70%|live",         # -7.5% n30
+    # 2026-12-15 CLV+BBCLV双负撤回(早盘):
+    "basketball|hc|主|55-65%|early",    # CLV-3.4%/BB-0.4%
+    "basketball|ou|小|55-65%|early",    # CLV-2.2%/BB-0.9%
+    "football|1x2|主|10-20%|early",     # CLV-4.7%/BB-1.8%
+    "football|hc|客|60-70%|early",      # CLV-57.0%/BB-3.2%
+    "football|ou|小|60-70%|early",      # CLV-1.6%/BB-6.2%
 }
 
 
@@ -563,7 +562,6 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     # 2026-11-01 撤独赢客胜40-50%/60-70%+让球主胜55-60%(历史累计实盘负: 独赢客-10.2%/51注, 让球主-12.1%/21注), 交还数据驱动+MANUAL_OBSERVE_BLOCK。
 
     # 2026-10-22 撤 football|hc|客|55-60%(CLV-33.2%+实盘-100%)。
-    "football|hc|客|60-70%|early": 100,
     # 2026-11-28 撤早盘 ou(大小球): football|ou|大|60-70% 实盘 -27.4%(胜率50%vs隐含61.7%), 已随全 ou 撤回。
     # 2026-11-01 撤 basketball|ou|大|55-65%|early(历史实盘 6笔全输 -100%, 纸面假正), 已移 MANUAL_OBSERVE_BLOCK。
     # 2026-10-22 撤 basketball|1x2|客|<45%(实盘-100%/6注+CLV-9.0%)。
@@ -577,7 +575,6 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     # 两端=热门>70% + 冷门<10%/10-20%/20-30%(足球概率桶, <30%拆3桶)。
     "football|1x2|主|>70%|early": 70,
     "football|1x2|主|<10%|early": 70,
-    "football|1x2|主|10-20%|early": 70,
     "football|1x2|主|20-30%|early": 70,
     "football|1x2|客|>70%|early": 70,
     "football|1x2|客|<10%|early": 70,
