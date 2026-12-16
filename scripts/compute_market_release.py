@@ -289,12 +289,10 @@ DOUBLE_POSITIVE_CELLS = {
     "basketball|1x2|主|55-65%|early": 100,
     "basketball|1x2|主|65-75%|early": 100,
     "basketball|1x2|主|>75%|early": 100,
-    "basketball|1x2|客|<45%|early": 100,
     "basketball|hc|客|45-55%|early": 100,
     "football|1x2|主|30-40%|early": 100,
     "football|1x2|主|40-50%|early": 100,
     "football|1x2|客|30-40%|early": 100,
-    "football|1x2|客|50-55%|early": 100,
     "ice_hockey|ou|大|45-55%|early": 100,
     "ice_hockey|ou|小|55-65%|early": 100,
     "tennis|1x2|主|40-60%|early": 100,
@@ -309,18 +307,14 @@ DOUBLE_POSITIVE_CELLS = {
     "basketball|1x2|主|<45%|early": 30,
     "basketball|1x2|主|45-55%|early": 30,
     "basketball|1x2|客|45-55%|early": 30,
-    "basketball|1x2|客|65-75%|early": 30,
     "basketball|1x2|客|>75%|early": 30,
     "basketball|hc|主|45-55%|early": 30,
-    "basketball|ou|大|45-55%|early": 30,
     "football|1x2|主|20-30%|early": 30,
     "football|1x2|主|50-55%|early": 30,
     "football|1x2|主|55-60%|early": 30,
     "football|1x2|主|<10%|early": 30,
     "football|1x2|客|10-20%|early": 30,
-    "football|1x2|客|20-30%|early": 30,
     "football|1x2|客|40-50%|early": 30,
-    "football|1x2|客|55-60%|early": 30,
     "football|1x2|客|<10%|early": 30,
     "football|1x2|客|>70%|early": 30,
     "football|1x2|平|20-30%|early": 30,
@@ -328,7 +322,6 @@ DOUBLE_POSITIVE_CELLS = {
     "football|hc|主|60-70%|early": 30,
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 30,
-    "ice_hockey|ou|大|55-65%|early": 30,
     "tennis|1x2|主|20-40%|early": 30,
     "tennis|1x2|主|<20%|early": 30,
     "tennis|1x2|客|20-40%|early": 30,
@@ -337,7 +330,6 @@ DOUBLE_POSITIVE_CELLS = {
     "tennis|hc|主|20-40%|early": 30,
     "tennis|hc|主|60-80%|early": 30,
     "tennis|hc|主|>80%|early": 30,
-    "tennis|hc|客|40-60%|early": 30,
     "tennis|ou|小|40-60%|early": 30,
 }
 
@@ -503,6 +495,13 @@ MANUAL_OBSERVE_BLOCK = {
     "football|1x2|主|10-20%|early",     # CLV-4.7%/BB-1.8%
     "football|hc|客|60-70%|early",      # CLV-57.0%/BB-3.2%
     "football|ou|小|60-70%|early",      # CLV-1.6%/BB-6.2%
+    # 2026-12-16 早盘40天实盘失血格撤回(大球/客胜方向, 40天ROI<0):
+    "basketball|1x2|客|65-75%|early",   # -71.2% n6
+    "football|1x2|客|20-30%|early",     # -63.0% n20
+    "tennis|hc|客|40-60%|early",        # -29.6% n12
+    "basketball|ou|大|45-55%|early",    # -27.3% n19
+    "basketball|1x2|客|<45%|early",     # -15.2% n5
+    "ice_hockey|ou|大|55-65%|early",    # -14.9% n33
 }
 
 
@@ -579,7 +578,6 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|1x2|客|>70%|early": 70,
     "football|1x2|客|<10%|early": 70,
     "football|1x2|客|10-20%|early": 70,
-    "football|1x2|客|20-30%|early": 70,
     # 2026-11-01 全量试探释放: 滚球观察库纸面ROI为正的47格, 每注固定30(用户要求)。
     # 注意: 纸面正≠实盘正(历史已证明虚高), 小注试探攒实盘数据裁决。
     "ice_hockey|1x2|平|<45%|live": 30,
