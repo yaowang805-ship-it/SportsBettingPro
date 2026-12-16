@@ -699,6 +699,11 @@ def _is_market_released(sport: str, sub_market: str, league: str = "", designati
     if source == "drop":
         dr = _release_direction(designation, sub_market)
         _iv = _odds_interval(odds, sport)
+        # 2026-12-16 修: observe_blocked 硬拦截优先于 drop_released(之前 drop 路径绕过拦截致 8 格漏血)
+        if [sport, sub_market, dr, _iv, scope] in rl.get("observe_blocked", []):
+            return False
+        if [sport, sub_market, dr, "*", scope] in rl.get("observe_blocked", []):
+            return False
         if [sport, sub_market, dr, _iv] in rl.get("drop_blocked", []):
             return False
         if [sport, sub_market, dr, _iv] in rl.get("drop_released", []):
