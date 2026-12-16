@@ -1452,6 +1452,11 @@ class SecondLevelMonitor:
             except Exception:
                 pass
             tag = f"{lv['home']} vs {lv['away']} [滚球] {desig[d]}"
+            # 2026-12-17 robust 去水门槛: Power+Shin 双去水下 edge 都>0, 过滤 de-vig artefact(热门去水残留假溢价)
+            from src.scrapers.fair_calibration import robust_edge
+            _ev_p, _ev_s, _robust = robust_edge(bb, raw, i, min_ev_pct=0.0)
+            if not _robust:
+                continue
             if ev < LIVE_INGEST_EV_MIN or ev > LIVE_MAX_EV:
                 continue
             sig = {"match_id": match_id, "sub": sub, "desig": desig[d],

@@ -995,6 +995,13 @@ def compare_bb_vs_pinnacle(bb_matches, all_pin_leagues, selected_leagues=None, s
                 fair_price = _oa_ml.get(_ml_keys[i])
                 if bb_o and fair_price and fair_price > 1:
                     ev = (bb_o - fair_price) / fair_price * 100
+                    # 2026-12-17 robust 去水门槛: Pin 原始价 Power+Shin 双去水下 edge 都>0, 过滤 de-vig artefact
+                    from src.scrapers.fair_calibration import robust_edge
+                    _raw_map = (_oa_ml.get("_raw") or {})
+                    _raw_list = [_raw_map.get(k) for k in _ml_keys]
+                    _ev_p, _ev_s, _robust = robust_edge(bb_o, _raw_list, i, min_ev_pct=0.0)
+                    if not _robust:
+                        continue
                     if ev > 0:
                         entry["opportunities"].append({
                             "designation": mlabels["ml"][i],

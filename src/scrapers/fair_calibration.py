@@ -181,3 +181,32 @@ def calibrated_ev(bb, fair, market="live", raw=None, side=None, sub_market=None,
         return ev_cal, ev_raw, fair_cal
     except Exception:
         return None, None, None
+
+
+def robust_edge(bb, raw_odds, idx, min_ev_pct=0.0):
+    """robust 去水门槛: Power 和 Shin 两种去水下 edge 都 > min_ev_pct, 才算真 edge。
+
+    职业标准(2026-12-17): 单一去水方法有 favorite-longshot 残留(de-vig artefact),
+    热门方向 Power 去水虚高 → 假溢价(如篮球让球主 bias -19.3pp)。edge 必须在两种
+    去水下都成立, 否则判为去水残留, 过滤(不投)。
+
+    返回 (ev_power, ev_shin, robust: bool)。raw_odds 为 Pin 原始赔率列表,
+    idx 为下注方向索引。min_ev_pct 默认 0(两种去水下至少都正)。
+    """
+    from src.scrapers.devig import power_fair_odds, shin_fair_odds
+    try:
+        fp_list = power_fair_odds(raw_odds)
+        fs_list = shin_fair_odds(raw_odds)
+    except Exception:
+        return None, None, False
+    if (not fp_list or not fs_list or idx < 0
+            or idx >= len(fp_list) or idx >= len(fs_list)):
+        return None, None, False
+    fp = fp_list[idx]
+    fs = fs_list[idx]
+    if fp <= 0 or fs <= 0:
+        return None, None, False
+    ev_power = (bb - fp) / fp * 100.0
+    ev_shin = (bb - fs) / fs * 100.0
+    robust = ev_power >= min_ev_pct and ev_shin >= min_ev_pct
+    return ev_power, ev_shin, robust
