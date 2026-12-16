@@ -183,12 +183,15 @@ def calibrated_ev(bb, fair, market="live", raw=None, side=None, sub_market=None,
         return None, None, None
 
 
-def robust_edge(bb, raw_odds, idx, min_ev_pct=0.0):
+def robust_edge(bb, raw_odds, idx, min_ev_pct=0.0, max_ev_pct=None):
     """robust 去水门槛: Power 和 Shin 两种去水下 edge 都 > min_ev_pct, 才算真 edge。
 
     职业标准(2026-12-17): 单一去水方法有 favorite-longshot 残留(de-vig artefact),
     热门方向 Power 去水虚高 → 假溢价(如篮球让球主 bias -19.3pp)。edge 必须在两种
     去水下都成立, 否则判为去水残留, 过滤(不投)。
+
+    max_ev_pct(诱导盘过滤): bb/fair 偏离过大(两种去水下 ev 都超上限)=BB 给异常高
+    赔率的诱饵盘, 实际胜率极低, 一并过滤。
 
     返回 (ev_power, ev_shin, robust: bool)。raw_odds 为 Pin 原始赔率列表,
     idx 为下注方向索引。min_ev_pct 默认 0(两种去水下至少都正)。
@@ -209,4 +212,6 @@ def robust_edge(bb, raw_odds, idx, min_ev_pct=0.0):
     ev_power = (bb - fp) / fp * 100.0
     ev_shin = (bb - fs) / fs * 100.0
     robust = ev_power >= min_ev_pct and ev_shin >= min_ev_pct
+    if robust and max_ev_pct is not None and (ev_power > max_ev_pct or ev_shin > max_ev_pct):
+        robust = False  # 诱导盘: bb/fair 偏离过大
     return ev_power, ev_shin, robust

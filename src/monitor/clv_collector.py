@@ -391,15 +391,19 @@ def _extract_market_odds(pin_matchup, sub_market, designation, sport="football",
         selected_idx 可为 int(单选项) 或 list/tuple(组合, 如 dc 主/和)。
         返回 (fair, total): fair=公平赔率, total=隐含概率和(去抽水前)。
         """
-        from src.scrapers.devig import devig_power
+        from src.scrapers.devig import devig_power, devig_shin
         total = sum(1.0 / p for p in odds if p and p > 0)
         if total <= 0:
             return None, None
-        probs = devig_power(odds)  # 对齐 odds 顺序, 无效位置=0, 和≈1
-        if isinstance(selected_idx, (list, tuple)):
-            prob = sum(probs[i] for i in selected_idx if 0 <= i < len(probs))
-        else:
-            prob = probs[selected_idx] if 0 <= selected_idx < len(probs) else 0.0
+        probs_power = devig_power(odds)  # 对齐 odds 顺序, 无效位置=0, 和≈1
+        probs_shin = devig_shin(odds)    # 2026-12-17 Shin 交叉, 修正 Power 对热门 FLB 残留
+        def _sel(probs):
+            if isinstance(selected_idx, (list, tuple)):
+                return sum(probs[i] for i in selected_idx if 0 <= i < len(probs))
+            return probs[selected_idx] if 0 <= selected_idx < len(probs) else 0.0
+        prob_power = _sel(probs_power)
+        prob_shin = _sel(probs_shin)
+        prob = min(prob_power, prob_shin) if prob_shin > 0 else prob_power  # 取更保守(概率更低)
         fair = 1.0 / prob if prob > 0 else None
         return fair, total
 

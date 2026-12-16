@@ -1,30 +1,7 @@
 {
-  "balance": 13702.53,
+  "balance": 13742.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_over_under_纽约游骑兵_哥伦布蓝衣_大分(60)",
-      "sport": "ice_hockey",
-      "league": "NHL 美国冰球联盟",
-      "home_team": "纽约游骑兵",
-      "away_team": "哥伦布蓝衣",
-      "home_cn": "纽约游骑兵",
-      "away_cn": "哥伦布蓝衣",
-      "market": "over_under",
-      "market_type": "大分(6.0)",
-      "sub_market": "ou",
-      "line": "6.0",
-      "odds": 1.99,
-      "stake": 40,
-      "model_prob": 0.5202,
-      "ev_pct": 3.52,
-      "pin_odds": 1.8696,
-      "fair_price": 1.9224,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1797202800.0,
-      "created_at": "2026-12-13T13:04:45.698486+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_over_under_圣荷西鲨鱼_温哥华加人_大分(65)",
       "sport": "ice_hockey",
@@ -21902,6 +21879,21 @@
       "home_cn": "阿莫拉",
       "away_cn": "圣克拉拉二队",
       "market_type": "主胜"
+    },
+    {
+      "id": "bb_vs_pin_over_under_纽约游骑兵_哥伦布蓝衣_大分(60)",
+      "match": "40¥ @ 1.99 (超时作废)",
+      "date": "2026-12-16T23:10:16.038191+00:00",
+      "stake": 40,
+      "odds": 1.99,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "NHL 美国冰球联盟",
+      "sport": "ice_hockey",
+      "home_cn": "纽约游骑兵",
+      "away_cn": "哥伦布蓝衣",
+      "market_type": "大分(6.0)"
     }
   ],
   "daily_budget": {
