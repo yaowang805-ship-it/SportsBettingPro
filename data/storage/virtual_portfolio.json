@@ -1,5 +1,5 @@
 {
-  "balance": 13692.53,
+  "balance": 13662.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -460,6 +460,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797556500.0,
       "created_at": "2026-12-17T01:15:39.793248+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_杜赫克_艾纳加弗_主胜",
+      "sport": "football",
+      "league": "伊拉克足总杯",
+      "home_team": "杜赫克",
+      "away_team": "艾纳加弗",
+      "home_cn": "杜赫克",
+      "away_cn": "艾纳加弗",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.54,
+      "stake": 30,
+      "model_prob": 0.702,
+      "ev_pct": 8.11,
+      "pin_odds": 1.369,
+      "fair_price": 1.4245,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797516900.0,
+      "created_at": "2026-12-17T02:16:39.716614+00:00",
       "track_only": false
     }
   ],
@@ -21921,8 +21944,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-17",
-    "used": 100.0,
-    "bets": 2
+    "used": 130.0,
+    "bets": 3
   },
   "updated": null
 }
