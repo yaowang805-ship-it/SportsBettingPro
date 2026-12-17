@@ -174,6 +174,19 @@ async def main():
         n = len(s)
         print(f"\n[leadlag] 最终: n={n} 中位={s[n//2]:.1f}s P25={s[n//4]:.1f}s "
               f"P75={s[3*n//4]:.1f}s 正占比={sum(1 for x in lags if x > 0)/n*100:.0f}%", flush=True)
+        # 2026-12-17 落盘历史, 监控 lead-lag 衰减(BB 追价延迟随时间变化 = edge 生死线)
+        try:
+            import datetime as _dt
+            _hf = ROOT / "data" / "storage" / "leadlag_history.csv"
+            _new = not _hf.exists()
+            with open(_hf, "a", encoding="utf-8") as _fh:
+                if _new:
+                    _fh.write("ts,n,median_s,p25,p75,pos_pct\n")
+                _fh.write(f"{_dt.datetime.now().isoformat()},{n},{s[n//2]:.1f},"
+                          f"{s[n//4]:.1f},{s[3*n//4]:.1f},"
+                          f"{sum(1 for x in lags if x > 0)/n*100:.0f}\n")
+        except Exception:
+            pass
 
 
 if __name__ == "__main__":

@@ -586,7 +586,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|hc|客|30-40%|live": 30,
     "volleyball|hc|客|40-60%|live": 30,
     "football|1x2|主|55-60%|live": 30,
-    "ice_hockey|ou|小|45-55%|live": 30,
+    "ice_hockey|ou|小|45-55%|live": 100,  # 2026-12-17 真edge加注(滚球小球+28.8% n40)
     "football|ht|主|30-40%|live": 30,
     "volleyball|ou|小|60-80%|live": 30,
     "football|ht|客|20-30%|live": 30,
@@ -621,7 +621,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|1x2|客|10-20%|live": 30,
     "football|hc|主|>70%|live": 30,
     "football|hc|客|40-50%|live": 30,
-    "tennis|ou|小|40-60%|live": 30,
+    "tennis|ou|小|40-60%|live": 150,  # 2026-12-17 真edge加注(滚球小球+16.1% n117 确定性高)
     "basketball|1x2|客|55-65%|live": 30,
 }
 
