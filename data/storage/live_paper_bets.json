@@ -19175,9 +19175,9 @@
   "spread": null,
   "bb_ts": 1797559447.5456269,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 43.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19185,7 +19185,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 48.52,
-  "clv": 2.91
+  "clv": 2.91,
+  "final_score": [
+   100,
+   108
+  ]
  },
  {
   "ts": 1797559477.7708979,
@@ -19208,9 +19212,9 @@
   "spread": null,
   "bb_ts": 1797559475.7484422,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 80.4,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19218,7 +19222,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -6.96
+  "clv": -6.96,
+  "final_score": [
+   95,
+   101
+  ]
  },
  {
   "ts": 1797559514.938483,
@@ -19241,9 +19249,9 @@
   "spread": null,
   "bb_ts": 1797559513.0022862,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "push",
+  "profit": 0.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19251,7 +19259,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 20.41
+  "clv": 20.41,
+  "final_score": [
+   3,
+   3
+  ]
  },
  {
   "ts": 1797559611.317875,
@@ -19274,9 +19286,9 @@
   "spread": null,
   "bb_ts": 1797559608.395794,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -40.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19284,7 +19296,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -31.24
+  "clv": -31.24,
+  "final_score": [
+   111,
+   108
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560006.7406468,
@@ -19307,9 +19324,9 @@
   "spread": null,
   "bb_ts": 1797560005.028925,
   "stake": 36,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 41.8,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19317,7 +19334,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 0.0
+  "clv": 0.0,
+  "final_score": [
+   2,
+   2
+  ]
  },
  {
   "ts": 1797560007.701182,
@@ -19340,16 +19361,20 @@
   "spread": null,
   "bb_ts": 1797560005.028925,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 72.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1797560007.7057102,
@@ -19372,16 +19397,20 @@
   "spread": null,
   "bb_ts": 1797560005.028925,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 48.6,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": 1,
   "clv_anchor": "drop",
-  "clv_elapsed_s": 78.44
+  "clv_elapsed_s": 78.44,
+  "final_score": [
+   111,
+   108
+  ]
  },
  {
   "ts": 1797560175.482613,
@@ -19404,9 +19433,9 @@
   "spread": null,
   "bb_ts": 1797560175.158389,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 37.6,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19414,7 +19443,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 18.46,
-  "clv": -7.18
+  "clv": -7.18,
+  "final_score": [
+   107,
+   116
+  ]
  },
  {
   "ts": 1797560270.723988,
@@ -19437,9 +19470,9 @@
   "spread": null,
   "bb_ts": 1797560269.2148,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 65.1,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19447,7 +19480,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -17.23
+  "clv": -17.23,
+  "final_score": [
+   107,
+   116
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560453.826854,
@@ -19470,9 +19508,9 @@
   "spread": null,
   "bb_ts": 1797560452.902046,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 54.6,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19480,7 +19518,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -20.87
+  "clv": -20.87,
+  "final_score": [
+   109,
+   118
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560509.043037,
@@ -19503,9 +19546,9 @@
   "spread": null,
   "bb_ts": 1797560507.012713,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 66.5,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19513,7 +19556,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -20.72
+  "clv": -20.72,
+  "final_score": [
+   112,
+   120
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560509.043587,
@@ -19536,9 +19584,9 @@
   "spread": null,
   "bb_ts": 1797560507.012713,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 61.6,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19546,7 +19594,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -23.57
+  "clv": -23.57,
+  "final_score": [
+   112,
+   120
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560724.336428,
@@ -19569,16 +19622,20 @@
   "spread": null,
   "bb_ts": 1797560721.683496,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -80.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1797560724.3370738,
@@ -19601,9 +19658,9 @@
   "spread": null,
   "bb_ts": 1797560721.683496,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 50.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19611,7 +19668,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -19.83
+  "clv": -19.83,
+  "final_score": [
+   115,
+   122
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560724.337562,
@@ -19634,9 +19696,9 @@
   "spread": null,
   "bb_ts": 1797560721.683496,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 37.6,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19644,7 +19706,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -22.24
+  "clv": -22.24,
+  "final_score": [
+   115,
+   122
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1797560839.249394,
@@ -19667,9 +19734,9 @@
   "spread": null,
   "bb_ts": 1797560837.9198499,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -50.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19677,7 +19744,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 112.04,
-  "clv": 7.75
+  "clv": 7.75,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1797560919.072625,
@@ -19700,9 +19771,9 @@
   "spread": null,
   "bb_ts": 1797560916.397349,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "push",
+  "profit": 0.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19710,7 +19781,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 244.88,
-  "clv": 3.18
+  "clv": 3.18,
+  "final_score": [
+   115,
+   122
+  ]
  },
  {
   "ts": 1797560919.073131,
@@ -19733,9 +19808,9 @@
   "spread": null,
   "bb_ts": 1797560916.397349,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 54.6,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19743,7 +19818,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 244.88,
-  "clv": 2.59
+  "clv": 2.59,
+  "final_score": [
+   115,
+   122
+  ]
  },
  {
   "ts": 1797560919.073605,
@@ -19766,9 +19845,9 @@
   "spread": null,
   "bb_ts": 1797560916.397349,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 34.4,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19776,7 +19855,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 244.88,
-  "clv": 2.85
+  "clv": 2.85,
+  "final_score": [
+   115,
+   122
+  ]
  },
  {
   "ts": 1797561010.2967198,
@@ -19799,9 +19882,9 @@
   "spread": null,
   "bb_ts": 1797561008.3692522,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -40.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19809,7 +19892,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 39.69
+  "clv": 39.69,
+  "final_score": [
+   3,
+   3
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1797561146.5661771,
@@ -19832,16 +19920,20 @@
   "spread": null,
   "bb_ts": 1797561145.839547,
   "stake": 10,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -10.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": 1,
   "clv_anchor": "drop",
-  "clv_elapsed_s": 313.36
+  "clv_elapsed_s": 313.36,
+  "final_score": [
+   2,
+   2
+  ]
  },
  {
   "ts": 1797561234.262719,
@@ -19864,9 +19956,9 @@
   "spread": null,
   "bb_ts": 1797561232.759972,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "push",
+  "profit": 0.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19874,7 +19966,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 225.66,
-  "clv": 5.43
+  "clv": 5.43,
+  "final_score": [
+   3,
+   3
+  ]
  },
  {
   "ts": 1797561271.112521,
@@ -19897,9 +19993,9 @@
   "spread": null,
   "bb_ts": 1797561270.803491,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -19907,7 +20003,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 111.94,
-  "clv": 1.94
+  "clv": 1.94,
+  "final_score": [
+   115,
+   122
+  ]
  },
  {
   "ts": 1797561271.113065,
@@ -19930,16 +20030,20 @@
   "spread": null,
   "bb_ts": 1797561270.803491,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1797561335.411031,
@@ -19962,9 +20066,9 @@
   "spread": null,
   "bb_ts": 1797561334.706686,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -19972,7 +20076,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 4.91
+  "clv": 4.91,
+  "final_score": [
+   2,
+   1
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1797561475.550195,
@@ -19995,9 +20104,9 @@
   "spread": null,
   "bb_ts": 1797561471.3799949,
   "stake": 10,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -10.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -20005,7 +20114,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 257.86,
-  "clv": 334.17
+  "clv": 334.17,
+  "final_score": [
+   2,
+   2
+  ]
  },
  {
   "ts": 1797563188.270844,
@@ -20363,5 +20476,167 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 23.74
+ },
+ {
+  "ts": 1797567085.760627,
+  "match_id": 5950001,
+  "market_id": 154209010,
+  "option_type": 1,
+  "sport": 2,
+  "home": "犹他猛犸象",
+  "away": "卡罗莱纳飓风",
+  "designation": "主胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 1.71,
+  "fair": 1.4703,
+  "ev": 6.98,
+  "spread": null,
+  "bb_ts": 1797567085.6386838,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -5.92
+ },
+ {
+  "ts": 1797567424.576389,
+  "match_id": 5950001,
+  "market_id": 154849418,
+  "option_type": 5,
+  "sport": 2,
+  "home": "犹他猛犸象",
+  "away": "卡罗莱纳飓风",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 2.5,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 1.74,
+  "fair": 1.7073,
+  "ev": 4.58,
+  "spread": null,
+  "bb_ts": 1797567421.144162,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 8.05
+ },
+ {
+  "ts": 1797567575.6145742,
+  "match_id": 6089111,
+  "market_id": 154649832,
+  "option_type": 1,
+  "sport": 5,
+  "home": "松冈隼 (日本)",
+  "away": "守屋宏纪 (日本)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": -3.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.74,
+  "fair": 1.6974,
+  "ev": 4.32,
+  "spread": null,
+  "bb_ts": 1797567573.2985432,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1797568082.745425,
+  "match_id": 6089111,
+  "market_id": 154851867,
+  "option_type": 1,
+  "sport": 5,
+  "home": "松冈隼 (日本)",
+  "away": "守屋宏纪 (日本)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": -1.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.89,
+  "fair": 1.7935,
+  "ev": 7.27,
+  "spread": null,
+  "bb_ts": 1797568082.189989,
+  "stake": 80,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1797568560.0468612,
+  "match_id": 6089111,
+  "market_id": 154851551,
+  "option_type": 2,
+  "sport": 5,
+  "home": "松冈隼 (日本)",
+  "away": "守屋宏纪 (日本)",
+  "designation": "让局客胜",
+  "sub": "handicap_games",
+  "line": 2.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.97,
+  "fair": 1.8634,
+  "ev": 4.12,
+  "spread": null,
+  "bb_ts": 1797568559.3494122,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]

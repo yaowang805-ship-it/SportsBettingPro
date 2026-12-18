@@ -459,6 +459,41 @@ def _recent_pnl(days=7):
     return pnl
 
 
+def _leadlag_decay():
+    """lead-lag 衰减熔断(2026-12-18 P2): 追价延迟连续跌破阈值 → 停投/降注。
+
+    leadlag_measure.py 每天 08:41 落盘 leadlag_history.csv(median_s=BB追价延迟中位数)。
+    lead-lag 是核心 edge, BB 追价越快(延迟越小)=edge 越薄。追价延迟跌破阈值说明
+    BB 快追平了(edge 快死), 自动降注/停投。
+    返回 "ok"(正常)/"half"(降注)/"stop"(停投)。数据不足时 "ok"(不熔断)。
+    """
+    try:
+        import csv
+        f = ROOT / "data" / "storage" / "leadlag_history.csv"
+        if not f.exists():
+            return "ok"
+        rows = list(csv.DictReader(open(f)))
+        meds = []
+        for r in rows[-3:]:  # 最近3个数据点(每天1个)
+            try:
+                m = float(r.get("median_s") or 0)
+            except (TypeError, ValueError):
+                continue
+            if m > 0:
+                meds.append(m)
+        if len(meds) < 2:
+            return "ok"
+        # 追价延迟 <30s(原中位~162s的1/5) = BB 追价过快 = lead-lag 快死 → 停投
+        if all(m < 30 for m in meds):
+            return "stop"
+        # 最近一次 <60s = 追价加速 → 降注
+        if meds[-1] < 60:
+            return "half"
+        return "ok"
+    except Exception:
+        return "ok"
+
+
 _release_state_cache = None
 _release_state_mtime = 0.0
 
@@ -1454,7 +1489,7 @@ class SecondLevelMonitor:
             tag = f"{lv['home']} vs {lv['away']} [滚球] {desig[d]}"
             # 2026-12-17 robust 去水门槛: Power+Shin 双去水下 edge 都>0, 过滤 de-vig artefact(热门去水残留假溢价)
             from src.scrapers.fair_calibration import robust_edge
-            _ev_p, _ev_s, _robust = robust_edge(bb, raw, i, min_ev_pct=0.0)
+            _ev_p, _ev_s, _robust = robust_edge(bb, raw, i, min_ev_pct=2.0)  # 2026-12-18 P1: 对齐EV下限2%, 双去水都>2%才投
             if not _robust:
                 continue
             if ev < LIVE_INGEST_EV_MIN or ev > LIVE_MAX_EV:

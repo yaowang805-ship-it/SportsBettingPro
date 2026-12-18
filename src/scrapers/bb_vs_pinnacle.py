@@ -999,7 +999,7 @@ def compare_bb_vs_pinnacle(bb_matches, all_pin_leagues, selected_leagues=None, s
                     from src.scrapers.fair_calibration import robust_edge
                     _raw_map = (_oa_ml.get("_raw") or {})
                     _raw_list = [_raw_map.get(k) for k in _ml_keys]
-                    _ev_p, _ev_s, _robust = robust_edge(bb_o, _raw_list, i, min_ev_pct=0.0)
+                    _ev_p, _ev_s, _robust = robust_edge(bb_o, _raw_list, i, min_ev_pct=2.0)  # 2026-12-18 P1: 对齐EV下限2%
                     if not _robust:
                         continue
                     if ev > 0:
