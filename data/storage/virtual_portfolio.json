@@ -1,30 +1,7 @@
 {
-  "balance": 13702.53,
+  "balance": 13732.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_1x2_亚夫涅英_泽里提拉_主胜",
-      "sport": "football",
-      "league": "以色列乙级联赛",
-      "home_team": "亚夫涅英",
-      "away_team": "泽里提拉",
-      "home_cn": "亚夫涅英",
-      "away_cn": "泽里提拉",
-      "market": "1x2",
-      "market_type": "主胜",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 1.5,
-      "stake": 30,
-      "model_prob": 0.7109,
-      "ev_pct": 6.63,
-      "pin_odds": 1.3521,
-      "fair_price": 1.4067,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1797352500.0,
-      "created_at": "2026-12-15T04:46:18.739295+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_over_under_达拉斯星_华盛顿首都_大分(60)",
       "sport": "ice_hockey",
@@ -437,29 +414,6 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797556500.0,
       "created_at": "2026-12-17T23:14:52.990976+00:00",
-      "track_only": false
-    },
-    {
-      "id": "bb_vs_pin_1x2_温哥华白帽_新英格兰革命_主胜",
-      "sport": "football",
-      "league": "美国职业大联盟-附加赛",
-      "home_team": "温哥华白帽",
-      "away_team": "新英格兰革命",
-      "home_cn": "温哥华白帽",
-      "away_cn": "新英格兰革命",
-      "market": "1x2",
-      "market_type": "主胜",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 1.53,
-      "stake": 30,
-      "model_prob": 0.7014,
-      "ev_pct": 7.32,
-      "pin_odds": 1.2488,
-      "fair_price": 1.4257,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1797645600.0,
-      "created_at": "2026-12-18T04:03:30.765184+00:00",
       "track_only": false
     }
   ],
@@ -21977,6 +21931,21 @@
       "home_cn": "匹兹堡企鹅",
       "away_cn": "坦帕湾闪电",
       "market_type": "大分(6.0)"
+    },
+    {
+      "id": "bb_vs_pin_1x2_亚夫涅英_泽里提拉_主胜",
+      "match": "30¥ @ 1.50 (超时作废)",
+      "date": "2026-12-18T06:00:24.660623+00:00",
+      "stake": 30,
+      "odds": 1.5,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "以色列乙级联赛",
+      "sport": "football",
+      "home_cn": "亚夫涅英",
+      "away_cn": "泽里提拉",
+      "market_type": "主胜"
     }
   ],
   "daily_budget": {
