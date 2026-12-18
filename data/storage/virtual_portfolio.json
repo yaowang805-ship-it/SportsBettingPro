@@ -1,5 +1,5 @@
 {
-  "balance": 13732.53,
+  "balance": 13702.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -437,6 +437,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797556500.0,
       "created_at": "2026-12-17T23:14:52.990976+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_温哥华白帽_新英格兰革命_主胜",
+      "sport": "football",
+      "league": "美国职业大联盟-附加赛",
+      "home_team": "温哥华白帽",
+      "away_team": "新英格兰革命",
+      "home_cn": "温哥华白帽",
+      "away_cn": "新英格兰革命",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.53,
+      "stake": 30,
+      "model_prob": 0.7014,
+      "ev_pct": 7.32,
+      "pin_odds": 1.2488,
+      "fair_price": 1.4257,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797645600.0,
+      "created_at": "2026-12-18T04:03:30.765184+00:00",
       "track_only": false
     }
   ],
@@ -21958,8 +21981,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-18",
-    "used": 90.0,
-    "bets": 2
+    "used": 120.0,
+    "bets": 3
   },
   "updated": null
 }
