@@ -594,7 +594,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|hc|客|30-40%|live": 30,
     "volleyball|hc|客|40-60%|live": 30,
     "football|1x2|主|55-60%|live": 30,
-    "ice_hockey|ou|小|45-55%|live": 100,  # 2026-12-17 真edge加注(滚球小球+28.8% n40)
+    "ice_hockey|ou|小|45-55%|live": 36,  # 2026-12-18 渐进加注: 30→36(+20%), 铁律每次最多加原上限20%
     "football|ht|主|30-40%|live": 30,
     "volleyball|ou|小|60-80%|live": 30,
     "football|ht|客|20-30%|live": 30,
@@ -629,7 +629,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|1x2|客|10-20%|live": 30,
     "football|hc|主|>70%|live": 30,
     "football|hc|客|40-50%|live": 30,
-    "tennis|ou|小|40-60%|live": 150,  # 2026-12-17 真edge加注(滚球小球+16.1% n117 确定性高)
+    "tennis|ou|小|40-60%|live": 36,  # 2026-12-18 渐进加注: 30→36(+20%), 铁律每次最多加原上限20%
     "tennis|ou|小|60-80%|live": 150,  # 2026-12-18 网球小球方向放大(近30天+16.5% n178)
     "football|ou|小|40-50%|live": 150,  # 2026-12-18 足球小球方向放大(近30天+5.5% n254)
     "basketball|1x2|客|55-65%|live": 30,

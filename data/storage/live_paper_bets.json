@@ -18739,5 +18739,38 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 16.86,
   "clv": 3.23
+ },
+ {
+  "ts": 1797558923.7558799,
+  "match_id": 5458342,
+  "market_id": 154821583,
+  "option_type": 5,
+  "sport": 3,
+  "home": "印第安纳步行者",
+  "away": "波特兰开拓者",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 214.0,
+  "bsc": [
+   72,
+   82
+  ],
+  "bb_odds": 1.88,
+  "fair": 1.8255,
+  "ev": 3.53,
+  "spread": null,
+  "bb_ts": 1797558921.665622,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 18.49,
+  "clv": 2.4
  }
 ]
