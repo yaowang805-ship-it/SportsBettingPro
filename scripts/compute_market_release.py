@@ -92,6 +92,7 @@ LIVE_CLV_WINDOW_DAYS = 14.0  # 窗口天数
 # 2026-11-05 干净数据起点: line bug修复(11-04)+滚球platt校准(11-05)之前的历史观察是「错线+Shin bias+未校准」
 # 时期采的, fair/ev/ROI 全是脏的。释放判据只看此之后的干净样本(宁缺毋滥), 防止 cron 用脏数据把已释放的格重新拦回。
 CLEAN_DATA_CUTOFF = 1794009600  # 2026-11-07 00:00 UTC
+REAL_ROI_LINE_FIX_CUTOFF = 1796601600  # 2026-12-07 00:00 UTC: 盘口线拉齐(让球符号翻转12-05修+platt校准12-06重拟合)后, 之前实盘ROI是盘口线bug脏数据
 OBS_CLV_MIN = 2.0          # 早盘释放中位CLV阈值(>2% no-vig CLV): 职业sharp选手平均+2~5%, 单位=%edge(收盘线CLV)
                             # >0太松(+0.5%以下是devig/匹配噪声), >2 既严格又留容错(2026-09-15 用户定)
 OBS_LEV_MIN = 0.4          # [审计字段, 非释放闸门] 滚球 LEV(价格变化方向 clv-ev)阈值, 单位=%edge(3s复验)
@@ -274,7 +275,6 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("football", "1x2", "主", "40-50%"),      # -10.8% n11
     ("baseball", "ou", "大", "58-61%"),       # -27.6% n8
     # 2026-11-30 早盘7天格子级出血(主方向按格子撤, 唯一盈利格是 football|hc|主|50-55% +19.5%):
-    ("tennis", "hc", "主", "60-80%"),         # -40.6% n5
     ("basketball", "hc", "主", "45-55%"),     # -14.2% n8
     # 2026-12-15 撤回: 篮球小球中性桶(45-55%)实盘早盘-4.1%+滚球观察-22.3%双负, 热门55-65%保留(+2.9~4.2%)
     ("basketball", "ou", "小", "45-55%"),
@@ -321,6 +321,7 @@ DOUBLE_POSITIVE_CELLS = {
     "football|1x2|客|>70%|early": 30,
     "football|1x2|平|20-30%|early": 30,
     "football|1x2|平|30-40%|early": 30,
+    "football|1x2|平|40-50%|early": 30,
     "football|hc|主|60-70%|early": 30,
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 30,
@@ -361,7 +362,6 @@ MANUAL_OBSERVE_BLOCK = {
     "basketball|ou|大|45-55%|live",
     # 2026-10-18 结果锚校准撤假溢价(下注时公平价高估, 校准ROI负): 和局 20-30%(-56%)/40-50%(-6.4%)。
     "football|1x2|平|20-30%|early",
-    "football|1x2|平|40-50%|early",
     # 2026-10-18 撤滚球大小球大 50-55%: 实盘 -5.3%(n=59) 双负(纸面 -25.3%)。
     # 2026-10-26 恢复(实盘已转正 +0.3%/79注)。
     # 2026-10-20 撤 ht 上半场独赢全部(实盘 ROI -59%/胜率7.7%, 半场公平价假 edge)。
@@ -423,7 +423,6 @@ MANUAL_OBSERVE_BLOCK = {
     # 2026-10-27 改桶级: 只放 平20-30%(CLV正), 其余桶拦。
     "football|1x2|平|<10%|early",
     # 2026-11-01 恢复和局10-20%/30-40%(早盘ws和局+5.5%正, 之前被drop方向错配bug连累误杀; CLV负但实盘正, 同dc超热门格绕CLV用LIMITED释放)
-    "football|1x2|平|40-50%|early",
     "football|1x2|平|50-55%|early",
     "football|1x2|平|55-60%|early",
     "football|1x2|平|60-70%|early",
@@ -1387,7 +1386,7 @@ def load_real_roi_cell():
             bets = [b for b in (raw.get("bets", []) if isinstance(raw, dict) else raw)
                     if isinstance(b, dict) and b.get("status") == "settled"
                     and b.get("anchor") == "pin"
-                    and (_ts(b.get("push_time")) or 0) >= CLEAN_DATA_CUTOFF]
+                    and (_ts(b.get("push_time")) or 0) >= REAL_ROI_LINE_FIX_CUTOFF]
             _agg(bets, SCOPE_EARLY, "early")
         except (json.JSONDecodeError, OSError):
             pass
@@ -1405,8 +1404,8 @@ def load_real_roi_cell():
                     continue
                 (early_bets if b.get("trigger_source") in ("pin_drop", "ws_scan") else live_bets).append(b)
             # 2026-10-31 时间窗: 只认鲜价生效后的实盘(滚球+早盘同口径, 旧快照价是假负)
-            live_bets = [b for b in live_bets if (b.get("ts") or 0) >= LIVE_REAL_ROI_CUTOFF_TS]
-            early_bets = [b for b in early_bets if (b.get("ts") or 0) >= LIVE_REAL_ROI_CUTOFF_TS]
+            live_bets = [b for b in live_bets if (b.get("ts") or 0) >= REAL_ROI_LINE_FIX_CUTOFF]
+            early_bets = [b for b in early_bets if (b.get("ts") or 0) >= REAL_ROI_LINE_FIX_CUTOFF]
             _agg(live_bets, SCOPE_LIVE, "live")
             _agg(early_bets, SCOPE_EARLY, "live")
         except (json.JSONDecodeError, OSError):
