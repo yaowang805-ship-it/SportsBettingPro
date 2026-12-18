@@ -11267,7 +11267,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-18T11:40:07Z,football,Israel Premier League,Hapoel Jerusalem FC,Hapoel Petah Tikva FC,,,和局,1x2,3.19,0,2.2332,42.84,0,2,1797595200,ALL,pinnacle,,,pin_drop,,,6228541,,
 2026-12-18T11:44:29Z,basketball,Taiwan Professional Basketball League,New Taipei Kings,Kaohsiung Aquas,,,主胜,1x2,2.34,0,2.2297,4.95,0,3,1797661800,ALL,pinnacle,,,ws_scan,,,5593476,,
 2026-12-18T11:47:30Z,football,Coupe de France,Racing Club de France,Le Havre AC,,,让球主胜,hc,1.93,0,1.8338,5.25,0,3,1797699600,ALL,pinnacle,,,ws_scan,,+0.5,6160383,,
-2026-12-18T12:16:22Z,basketball,Philippines UAAP,FEU Tamaraws,UP Fighting Maroons,,,客胜,1x2,1.67,0,1.6359,2.09,0,3,1797667200,ALL,pinnacle,,,ws_scan,,,6088829,,
+2026-12-18T12:16:22Z,basketball,Philippines UAAP,FEU Tamaraws,UP Fighting Maroons,,,客胜,1x2,1.67,0,1.6359,2.09,0,3,1797667200,ALL,pinnacle,,,ws_scan,,,6088829,1,odds_changed
 2026-12-18T12:24:45Z,basketball,Sweden Basketball Superettan,Huddinge Basketklubb,AIK Basket,,,让分主胜,hc,1.93,0,1.8301,5.46,0,2,1797692400,ALL,pinnacle,,,ws_scan,,+14.5,6060909,,
 2026-12-18T12:29:58Z,football,England National League South,Salisbury FC,Horsham FC,,,让球主胜,hc,1.99,0,1.8424,8.01,0,3,1797692400,ALL,pinnacle,,,ws_scan,,-0.5,5322310,1,odds_changed
 2026-12-18T12:35:33Z,ice_hockey,NHL,Ottawa Senators,Chicago Blackhawks,,,大分,ou,1.88,0,1.8393,2.21,0,1,1797616800,BB,pinnacle,,,ws_scan,,5.5,5949968,,
@@ -11471,3 +11471,16 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-18T23:00:45Z,basketball,Japan B.League Premier,Alvark Tokyo,Sendai 89Ers,,,让分客胜,hc,1.92,0,1.7327,10.81,0,3,1797667500,BB,pinnacle,,,ws_scan,,+1.5,5357619,,
 2026-12-18T23:00:57Z,basketball,Japan B.League Premier,Alvark Tokyo,Sendai 89Ers,,,让分主胜,hc,1.84,0,1.7754,3.64,0,3,1797667500,BB,pinnacle,,,pin_drop,,+1.5,5357619,,
 2026-12-18T23:02:45Z,football,Australia A-League Women,Perth Glory FC (w),Western Sydney Wanderers FC (w),,,和局,1x2,3.61,2.32,2.4347,48.27,30,4,1797678000.0,BB,,,,push,,,,,
+2026-12-18T23:03:37Z,basketball,Philippines UAAP,FEU Tamaraws,UP Fighting Maroons,,,主胜,1x2,2.38,0,2.1589,10.24,0,3,1797667200,ALL,pinnacle,,,ws_scan,,,6088829,1,odds_changed
+2026-12-18T23:03:45Z,basketball,Japan B.League Premier,Hiroshima Dragonflies,Shinshu Brave Warriors,,,客胜,1x2,7.75,0,7.1526,8.35,0,3,1797656700,BB,pinnacle,,,drop,,,5357624,1,odds_changed
+2026-12-18T23:06:28Z,football,England Championship League,Derby County,Lincoln City,,,和局,1x2,3.29,2.19,2.2641,45.31,30,2,1797692400.0,FB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,England League One,Blackpool,Burton Albion,,,和局,1x2,3.7,2.45,2.5561,44.75,30,2,1797692400.0,FB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,Thailand League 1,Prachuap FC,Uthai Thani FC,,,和局,1x2,3.61,2.33,2.5207,43.21,30,2,1797683400.0,BB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,England National League North,Morecambe FC,Harborough Town FC,,,和局,1x2,3.84,2.48,2.6912,42.69,30,3,1797692400.0,FB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,England National League South,Folkestone Invicta,Ebbsfleet United FC,,,和局,1x2,4.05,2.5,2.7139,49.23,30,3,1797692400.0,BB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,Portugal Liga 3,Lusitano GC,Louletano DC,,,和局,1x2,2.98,1.9804,2.1071,41.43,30,3,1797692400.0,BB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,Coupe de France,Limonest FC,Annecy FC,,,主胜,1x2,4.26,2.65,4.0603,4.92,10,3,1797690600.0,FB,,,,push,,,,,
+2026-12-18T23:06:28Z,football,England Isthmian League Premier Division,Dulwich Hamlet,Ramsgate FC,,,让球主胜,hc,1.81,1.5405,1.6339,10.78,0,2,1797692400.0,BB,,,,push,,+0.5,,,
+2026-12-18T23:06:28Z,football,England Southern League Premier Division Central,Bishops Stortford,Worcester City,,,让球主胜,hc,1.8,1.4926,1.5908,13.15,0,2,1797692400.0,FB,,,,push,,+0.5,,,
+2026-12-18T23:06:28Z,football,Spain Tercera Division,CD Berceo,CD Varea,,,让球主胜,hc,1.83,1.5682,1.66,10.24,0,4,1797692400.0,FB,,,,push,,+0.5,,,
+2026-12-18T23:06:28Z,basketball,Japan B.League Premier,Alvark Tokyo,Sendai 89Ers,,,让分主胜,hc,1.84,1.6849,1.7754,3.64,0,3,1797667500.0,BB/FB,,,,push,,+1.5,,,
