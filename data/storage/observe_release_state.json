@@ -1,25 +1,4 @@
 {
-  "football|ou|大|10-20%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084523",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ht_ou|大|50-55%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084307",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ht_ou|大|20-30%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084420",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
   "tennis|hc|主|*|early": {
     "first_released_at": "2026-10-18T14:02:50.524736",
     "cap": 300,
@@ -27,8 +6,8 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "football|ou|大|>70%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212470",
+  "football|ht_ou|大|>70%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212478",
     "cap": 30,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
@@ -41,20 +20,6 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "basketball|hc|主|45-55%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084213",
-    "cap": 150,
-    "daily_stake": 110,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|hc|客|50-55%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212381",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
   "tennis|ou|小|60-80%|live": {
     "first_released_at": "2026-11-07T08:35:23.084372",
     "cap": 150,
@@ -62,23 +27,30 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "volleyball|hc|客|60-80%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212386",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "volleyball|hc|客|40-60%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212395",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ht_hc|主|*|early": {
-    "first_released_at": "2026-11-07T08:35:23.084366",
+  "football|ht_ou|大|55-60%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084564",
     "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "basketball|hc|客|45-55%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084340",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "ice_hockey|ou|小|45-55%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212401",
+    "cap": 40,
+    "daily_stake": 276,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ht_ou|大|60-70%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212461",
+    "cap": 30,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
@@ -90,123 +62,11 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "football|ht_ou|小|>70%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084247",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|hc|主|60-70%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084537",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "tennis|hc|主|60-80%|early": {
-    "first_released_at": "2026-12-13T17:56:46.142747",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "",
-    "limit_removed": true
-  },
-  "basketball|1x2|客|<45%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084548",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ou|大|40-50%|live": {
-    "first_released_at": "2026-12-18T17:59:18.383030",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|1x2|主|<10%|early": {
-    "first_released_at": "2026-11-01T08:57:20.633228",
-    "cap": 30,
+  "tennis|hc|客|60-80%|early": {
+    "first_released_at": "2026-11-24T22:13:15.982710",
+    "cap": 100,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-02",
-    "limit_removed": true
-  },
-  "basketball|ou|大|45-55%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212503",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ou|大|20-30%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212425",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "tennis|ou|小|40-60%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212487",
-    "cap": 40,
-    "daily_stake": 230,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "ice_hockey|hc|客|55-65%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212389",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "tennis|ou|大|60-80%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084354",
-    "cap": 150,
-    "daily_stake": 150,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ou|大|30-40%|live": {
-    "first_released_at": "2026-12-18T17:59:18.383024",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "basketball|hc|客|55-65%|live": {
-    "first_released_at": "2026-12-18T17:59:18.382988",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|hc|客|60-70%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212453",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ou|小|50-55%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084378",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "basketball|hc|主|65-75%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084579",
-    "cap": 150,
-    "daily_stake": 50,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ou|小|40-50%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084476",
-    "cap": 150,
-    "daily_stake": 150,
-    "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
   "football|hc|客|>70%|live": {
@@ -214,48 +74,6 @@
     "cap": 30,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ht_ou|大|30-40%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084280",
-    "cap": 150,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ht_ou|大|>70%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212478",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|hc|客|30-40%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212393",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "basketball|hc|主|55-65%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212481",
-    "cap": 30,
-    "daily_stake": 120,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "football|ht_ou|大|60-70%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212461",
-    "cap": 30,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-18",
-    "limit_removed": true
-  },
-  "tennis|hc|客|60-80%|early": {
-    "first_released_at": "2026-11-24T22:13:15.982710",
-    "cap": 100,
-    "daily_stake": 0,
-    "daily_stake_date": "2026-12-02",
     "limit_removed": true
   },
   "basketball|hc|主|*|early": {
@@ -272,11 +90,95 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "ice_hockey|ou|小|45-55%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212401",
-    "cap": 40,
-    "daily_stake": 276,
+  "football|ht_hc|主|*|early": {
+    "first_released_at": "2026-11-07T08:35:23.084366",
+    "cap": 150,
+    "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ht_ou|小|>70%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084247",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "basketball|hc|客|55-65%|live": {
+    "first_released_at": "2026-12-18T17:59:18.382988",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "basketball|hc|主|45-55%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084213",
+    "cap": 150,
+    "daily_stake": 110,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ou|小|40-50%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084476",
+    "cap": 150,
+    "daily_stake": 150,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ou|小|50-55%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084378",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|hc|客|60-70%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212453",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|hc|客|50-55%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212381",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ht_ou|大|50-55%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084307",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "tennis|ou|大|60-80%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084354",
+    "cap": 150,
+    "daily_stake": 150,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "volleyball|ou|小|60-80%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212407",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "basketball|hc|主|65-75%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084579",
+    "cap": 150,
+    "daily_stake": 50,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "tennis|hc|主|60-80%|early": {
+    "first_released_at": "2026-12-13T17:56:46.142747",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "",
     "limit_removed": true
   },
   "football|1x2|主|10-20%|live": {
@@ -286,9 +188,16 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "football|ht_ou|小|60-70%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084393",
-    "cap": 150,
+  "basketball|hc|主|55-65%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212481",
+    "cap": 30,
+    "daily_stake": 120,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ou|大|>70%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212470",
+    "cap": 30,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
@@ -300,8 +209,36 @@
     "daily_stake_date": "2026-12-02",
     "limit_removed": true
   },
-  "basketball|hc|客|45-55%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084340",
+  "football|ht_ou|大|20-30%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084420",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "volleyball|hc|客|40-60%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212395",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|1x2|主|<10%|early": {
+    "first_released_at": "2026-11-01T08:57:20.633228",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-02",
+    "limit_removed": true
+  },
+  "football|ht_ou|大|30-40%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084280",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "basketball|1x2|客|<45%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084548",
     "cap": 150,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
@@ -314,6 +251,27 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
+  "football|hc|客|30-40%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212393",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "volleyball|hc|客|60-80%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212386",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ou|大|20-30%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212425",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
   "ice_hockey|ou|大|*|early": {
     "first_released_at": "2026-11-07T08:35:23.084405",
     "cap": 150,
@@ -321,15 +279,57 @@
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "volleyball|ou|小|60-80%|live": {
-    "first_released_at": "2026-11-01T09:17:35.212407",
+  "football|ou|大|30-40%|live": {
+    "first_released_at": "2026-12-18T17:59:18.383024",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ou|大|10-20%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084523",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "basketball|ou|大|45-55%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212503",
     "cap": 30,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
     "limit_removed": true
   },
-  "football|ht_ou|大|55-60%|live": {
-    "first_released_at": "2026-11-07T08:35:23.084564",
+  "ice_hockey|hc|客|55-65%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212389",
+    "cap": 30,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ht_ou|小|60-70%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084393",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|ou|大|40-50%|live": {
+    "first_released_at": "2026-12-18T17:59:18.383030",
+    "cap": 150,
+    "daily_stake": 0,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "tennis|ou|小|40-60%|live": {
+    "first_released_at": "2026-11-01T09:17:35.212487",
+    "cap": 40,
+    "daily_stake": 270,
+    "daily_stake_date": "2026-12-18",
+    "limit_removed": true
+  },
+  "football|hc|主|60-70%|live": {
+    "first_released_at": "2026-11-07T08:35:23.084537",
     "cap": 150,
     "daily_stake": 0,
     "daily_stake_date": "2026-12-18",
