@@ -10839,7 +10839,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-16T20:37:45Z,football,Egypt Premier League,Ghazl El Mahallah,Al Mokawloon Al Arab,,,和局,1x2,2.84,0,2.6246,8.21,0,2,1797962400,ALL,pinnacle,,,ws_scan,,,6076392,1,odds_changed
 2026-12-16T20:37:46Z,football,Egypt Premier League,Zamalek SC,Talaea El Gaish,,,和局,1x2,3.22,0,3.0665,5.01,0,2,1798048800,BB,pinnacle,,,ws_scan,,,6082016,1,odds_changed
 2026-12-16T20:37:55Z,ice_hockey,NHL,Pittsburgh Penguins,Los Angeles Kings,,,大分,ou,1.94,0,1.8309,5.96,0,1,1797552000,BB,pinnacle,,,ws_scan,,6.0,5949956,,
-2026-12-16T20:37:55Z,ice_hockey,NHL,Columbus Blue Jackets,Seattle Kraken,,,大分,ou,1.96,0,1.9058,2.84,0,1,1797552000,BB,pinnacle,,,ws_scan,,6.0,5950006,,
+2026-12-16T20:37:55Z,ice_hockey,NHL,Columbus Blue Jackets,Seattle Kraken,,,大分,ou,1.96,0,1.9058,2.84,0,1,1797552000,BB,pinnacle,,,ws_scan,,6.0,5950006,1,odds_changed
 2026-12-16T20:37:55Z,ice_hockey,NHL,Boston Bruins,St. Louis Blues,,,大分,ou,1.91,0,1.818,5.06,0,1,1797552000,BB,pinnacle,,,ws_scan,,6.0,5949964,1,odds_changed
 2026-12-16T20:37:55Z,ice_hockey,NHL,Washington Capitals,Detroit Red Wings,,,大分,ou,1.93,0,1.8327,5.31,0,1,1797552000,BB,pinnacle,,,ws_scan,,6.0,5949953,,
 2026-12-16T20:37:55Z,ice_hockey,NHL,New Jersey Devils,Toronto Maple Leafs,,,大分,ou,1.92,0,1.8293,4.96,0,1,1797553800,BB,pinnacle,,,ws_scan,,6.0,5949977,,
@@ -11193,3 +11193,4 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-18T01:24:40Z,basketball,Slovenia Basketball League,Helios Domzale,KK Triglav Kranj,,,客胜,1x2,2.28,0,2.2215,2.64,0,3,1797697800,BB,pinnacle,,,ws_scan,,,5505035,,
 2026-12-18T01:26:49Z,basketball,NBA,Charlotte Hornets,Oklahoma City Thunder,,,让分客胜,hc,1.91,0,1.7489,9.21,0,1,1797638400,ALL,pinnacle,,,ws_scan,,-2.5,5458331,,
 2026-12-18T01:36:37Z,basketball,NBA,Boston Celtics,Utah Jazz,,,大分,ou,1.88,0,1.8229,3.13,0,1,1797640200,ALL,pinnacle,,,ws_scan,,221.5,5458339,,
+2026-12-18T02:04:44Z,football,Northern Ireland Premiership,Coleraine FC,Bangor FC,,,让球主胜,hc,1.91,0,1.8553,2.95,0,2,1797692400,ALL,pinnacle,,,ws_scan,,-2,6060010,,
