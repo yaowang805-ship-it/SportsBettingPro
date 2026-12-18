@@ -586,14 +586,14 @@ def place_single_bet(market_id, odds, option_type, stake=10.0, token=None, domai
             # 用新价重算注额(Kelly stake∝edge/(odds-1)), 新价 edge 变了按比例缩放
             if _fp > 1 and _cod > 1 and _audit["trigger_ev"] and _audit["reverify_ev"] and _audit["trigger_ev"] > 0:
                 stake = stake * (_audit["reverify_ev"] / _audit["trigger_ev"]) * (_od - 1) / (_cod - 1)
-                stake = int(round(stake))  # 2026-12-18 四舍五入取整数(原取10倍数)
+                stake = int(round(stake / 10.0) * 10)  # 四舍五入到10的倍数(36→40)防风控
             final_odds = cur_odds  # 用最新赔率下单
     _audit["final_odds"] = float(final_odds) if final_odds else _od
     _audit["final_ev"] = round((_audit["final_odds"] - _fp) / _fp * 100, 3) if _fp > 1 and _audit["final_odds"] > 1 else None
     _last_bet_audit.update(_audit)
 
-    # 2026-12-18 用户要求: 投注额四舍五入取整数(不投小数), 滚球/早盘下单统一走这里
-    stake = int(round(stake))
+    # 2026-12-18 用户要求: 投注额四舍五入到10的倍数(36→40)防风控, 滚球/早盘下单统一走这里
+    stake = int(round(stake / 10.0) * 10)
 
     body = {
         "languageType": "CMN",
