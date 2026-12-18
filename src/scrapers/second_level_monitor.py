@@ -1778,6 +1778,21 @@ class SecondLevelMonitor:
         # 2026-10-17 放开 degraded_mode 闸门: 切 pinnapi 后滚球公平价统一实时价(pinnacle_fair_price),
         # poll 触发的机会与 pin 触发同源, 不再是「异质锚污染」。degraded_mode 字段仍落盘供 pin/poll 对照。
         # (原 2026-10-13: 非 Pin 触发跳过 —— 因 Betfair 异质锚已撤, 前提不成立, 已废弃)
+        # 1.4) 盘口线一致性断言(2026-12-18 P3): 让球/大小球线必须落盘, 防线bug复发
+        if sig.get("sub") in ("handicap", "over_under") and sig.get("line") is None:
+            self._count_skip("line_missing")
+            print(f"  ⏭️ gate=line_missing {sig.get('sub')}线未落盘, 跳过 {tag}", flush=True)
+            self._record_reject(sig, "line_missing")
+            return
+        # 1.5) lead-lag 衰减熔断(2026-12-18 P2): 追价延迟跌破阈值 → 停投/降注
+        _decay = _leadlag_decay()
+        if _decay == "stop":
+            self._count_skip("leadlag_decay")
+            print(f"  ⏭️ gate=leadlag_decay 追价延迟跌破阈值, 停投 {tag}", flush=True)
+            self._record_reject(sig, "leadlag_decay_stop")
+            return
+        elif _decay == "half":
+            stake = int(round(stake * 0.5))
         # 2) 单日亏损熔断: 当日实盘亏损超 DAILY_LOSS_LIMIT 即停
         _today_pnl = _recent_pnl(days=1)
         if _today_pnl < -DAILY_LOSS_LIMIT:

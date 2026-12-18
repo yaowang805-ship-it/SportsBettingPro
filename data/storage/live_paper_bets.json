@@ -20638,5 +20638,37 @@
   "clv_sign": null,
   "clv_anchor": "no_outcome",
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1797568687.626166,
+  "match_id": 6089111,
+  "market_id": 154852698,
+  "option_type": 1,
+  "sport": 5,
+  "home": "松冈隼 (日本)",
+  "away": "守屋宏纪 (日本)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": -0.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.86,
+  "fair": 1.7716,
+  "ev": 6.87,
+  "spread": null,
+  "bb_ts": 1797568686.313801,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]
