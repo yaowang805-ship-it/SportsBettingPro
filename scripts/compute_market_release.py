@@ -207,7 +207,7 @@ MANUAL_OBSERVE_RELEASE = {
     "football|1x2|主|10-20%|live",
     "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
     "football|hc|主|50-55%|live",
-    "football|hc|主|60-70%|live", "football|hc|主|>70%|live",
+    "football|hc|主|60-70%|live",
     "football|hc|客|30-40%|live", "football|hc|客|50-55%|live",
     "football|hc|客|60-70%|live", "football|hc|客|>70%|live", "football|ht_hc|主|*|early",
     "football|ht_ou|大|20-30%|live", "football|ht_ou|大|30-40%|live", "football|ht_ou|大|40-50%|live",
@@ -378,7 +378,6 @@ MANUAL_OBSERVE_BLOCK = {
     "football|1x2|客|10-20%|live",
     "basketball|hc|主|45-55%|live",
     "basketball|hc|客|45-55%|live",
-    "football|hc|主|50-55%|live",
     "ice_hockey|ou|大|55-65%|live",
     "ice_hockey|ou|大|45-55%|live",   # 2026-12-03 实盘10天-30.3%(n9)出血, 从 MANUAL_OBSERVE_RELEASE 移入拦截
     "football|hc|客|50-55%|live",
@@ -508,7 +507,9 @@ MANUAL_OBSERVE_BLOCK = {
     "football|1x2|主|*|live",           # -14.6% n87
     "basketball|ou|大|*|live",          # -4.4% n94
     "tennis|1x2|主|*|live",             # -4.4% n180
-    "football|hc|主|*|live",            # -3.7% n266
+    "football|hc|主|40-50%|live",       # -15.5% n86 (50-55%+0.9%/60-70%+8.8% 保留)
+    "football|hc|主|55-60%|live",       # -32.2% n10
+    "football|hc|主|>70%|live",         # -19.8% n12
 }
 
 
