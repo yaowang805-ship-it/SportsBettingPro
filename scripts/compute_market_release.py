@@ -202,7 +202,7 @@ MANUAL_OBSERVE_RELEASE = {
     # 干净样本不足(0笔), 数据驱动判据会「不足→拦」, 故手动 grandfather 放行, 走 REAL_ROI_GATE 自动撤假正。
     "basketball|1x2|客|<45%|live", "basketball|hc|主|*|early", "basketball|hc|主|45-55%|live",
     "basketball|hc|主|55-65%|live", "basketball|hc|主|65-75%|live", "basketball|hc|客|45-55%|live",
-    "basketball|hc|客|55-65%|live", "basketball|ou|大|*|live",
+    "basketball|hc|客|55-65%|live",
     "basketball|ou|大|45-55%|live",
     "football|1x2|主|10-20%|live",
     "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
@@ -278,6 +278,8 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("basketball", "hc", "主", "45-55%"),     # -14.2% n8
     # 2026-12-15 撤回: 篮球小球中性桶(45-55%)实盘早盘-4.1%+滚球观察-22.3%双负, 热门55-65%保留(+2.9~4.2%)
     ("basketball", "ou", "小", "45-55%"),
+    # 2026-12-18 滚球方向级撤回(篮球大球 full_release_live 需用 tuple 拦, MANUAL_OBSERVE_BLOCK 拦不住):
+    ("basketball", "ou", "大", "*"),        # 滚球-4.4% n94
 }
 
 # 2026-12-03 双正格子释放(最高优先级): 早盘 CLV>0 且 BBCLV>0 的格子显式释放。
@@ -502,6 +504,11 @@ MANUAL_OBSERVE_BLOCK = {
     "basketball|ou|大|45-55%|early",    # -27.3% n19
     "basketball|1x2|客|<45%|early",     # -15.2% n5
     "ice_hockey|ou|大|55-65%|early",    # -14.9% n33
+    # 2026-12-18 滚球n≥50方向级撤回(近30天ROI负, 通配*只拦滚球live不误伤早盘):
+    "football|1x2|主|*|live",           # -14.6% n87
+    "basketball|ou|大|*|live",          # -4.4% n94
+    "tennis|1x2|主|*|live",             # -4.4% n180
+    "football|hc|主|*|live",            # -3.7% n266
 }
 
 
@@ -622,6 +629,8 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|hc|主|>70%|live": 30,
     "football|hc|客|40-50%|live": 30,
     "tennis|ou|小|40-60%|live": 150,  # 2026-12-17 真edge加注(滚球小球+16.1% n117 确定性高)
+    "tennis|ou|小|60-80%|live": 150,  # 2026-12-18 网球小球方向放大(近30天+16.5% n178)
+    "football|ou|小|40-50%|live": 150,  # 2026-12-18 足球小球方向放大(近30天+5.5% n254)
     "basketball|1x2|客|55-65%|live": 30,
 }
 

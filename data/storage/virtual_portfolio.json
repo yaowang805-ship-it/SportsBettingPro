@@ -1,30 +1,7 @@
 {
-  "balance": 13692.53,
+  "balance": 13732.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_over_under_匹兹堡企鹅_坦帕湾闪电_大分(60)",
-      "sport": "ice_hockey",
-      "league": "NHL 美国冰球联盟",
-      "home_team": "匹兹堡企鹅",
-      "away_team": "坦帕湾闪电",
-      "home_cn": "匹兹堡企鹅",
-      "away_cn": "坦帕湾闪电",
-      "market": "over_under",
-      "market_type": "大分(6.0)",
-      "sub_market": "ou",
-      "line": "6.0",
-      "odds": 1.96,
-      "stake": 40,
-      "model_prob": 0.5293,
-      "ev_pct": 3.74,
-      "pin_odds": 1.8333,
-      "fair_price": 1.8893,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1797379200.0,
-      "created_at": "2026-12-15T00:01:16.290983+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_1x2_亚夫涅英_泽里提拉_主胜",
       "sport": "football",
@@ -21962,6 +21939,21 @@
       "home_cn": "广东东阳光",
       "away_cn": "四川丰谷酒业",
       "market_type": "小分(168.5)"
+    },
+    {
+      "id": "bb_vs_pin_over_under_匹兹堡企鹅_坦帕湾闪电_大分(60)",
+      "match": "40¥ @ 1.96 (超时作废)",
+      "date": "2026-12-18T01:45:22.957346+00:00",
+      "stake": 40,
+      "odds": 1.96,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "NHL 美国冰球联盟",
+      "sport": "ice_hockey",
+      "home_cn": "匹兹堡企鹅",
+      "away_cn": "坦帕湾闪电",
+      "market_type": "大分(6.0)"
     }
   ],
   "daily_budget": {
