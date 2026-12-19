@@ -1,5 +1,5 @@
 {
-  "balance": 13392.53,
+  "balance": 13352.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -713,6 +713,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797684300.0,
       "created_at": "2026-12-19T01:09:17.144456+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_马那瓜_皇家埃斯特利_和局",
+      "sport": "football",
+      "league": "尼加拉瓜甲级联赛",
+      "home_team": "马那瓜",
+      "away_team": "皇家埃斯特利",
+      "home_cn": "马那瓜",
+      "away_cn": "皇家埃斯特利",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.26,
+      "stake": 30,
+      "model_prob": 0.3226,
+      "ev_pct": 5.15,
+      "pin_odds": 2.96,
+      "fair_price": 3.1002,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797728400.0,
+      "created_at": "2026-12-19T01:12:49.979730+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_RC阿尔巴_USM布利达_主胜",
+      "sport": "football",
+      "league": "阿尔及利亚乙级联赛",
+      "home_team": "RC阿尔巴",
+      "away_team": "USM布利达",
+      "home_cn": "RC阿尔巴",
+      "away_cn": "USM布利达",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.53,
+      "stake": 10,
+      "model_prob": 0.2409,
+      "ev_pct": 9.11,
+      "pin_odds": 3.71,
+      "fair_price": 4.1519,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797685200.0,
+      "created_at": "2026-12-19T01:12:49.979793+00:00",
       "track_only": false
     }
   ],
@@ -22294,8 +22340,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-19",
-    "used": 400.0,
-    "bets": 14
+    "used": 440.0,
+    "bets": 16
   },
   "updated": null
 }
