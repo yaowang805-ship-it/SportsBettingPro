@@ -1,5 +1,5 @@
 {
-  "balance": 13512.53,
+  "balance": 13482.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -621,6 +621,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797678000.0,
       "created_at": "2026-12-18T23:02:44.051876+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_堪培拉联_(女)_纽卡斯尔喷射机_(女)_和局",
+      "sport": "football",
+      "league": "澳大利亚女子联赛",
+      "home_team": "堪培拉联 (女)",
+      "away_team": "纽卡斯尔喷射机 (女)",
+      "home_cn": "堪培拉联 (女)",
+      "away_cn": "纽卡斯尔喷射机 (女)",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.07,
+      "stake": 30,
+      "model_prob": 0.3678,
+      "ev_pct": 49.68,
+      "pin_odds": 2.58,
+      "fair_price": 2.7192,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797660000.0,
+      "created_at": "2026-12-19T00:07:14.595668+00:00",
       "track_only": false
     }
   ],
@@ -22202,8 +22225,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-19",
-    "used": 280.0,
-    "bets": 10
+    "used": 310.0,
+    "bets": 11
   },
   "updated": null
 }
