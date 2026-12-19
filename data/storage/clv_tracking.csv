@@ -11395,7 +11395,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-18T21:03:19Z,basketball,Portugal Basketball League,SC Braga,CAB Madeira,,,客胜,1x2,2.95,0,2.7964,5.49,0,2,1797692400,ALL,pinnacle,,,ws_scan,,,6091131,1,odds_changed
 2026-12-18T21:03:19Z,basketball,Estonian-Latvian Basketball League,Keila Korvpallikool,VEF Riga,,,主胜,1x2,9.0,0,8.2536,9.04,0,3,1797696000,BB,pinnacle,,,ws_scan,,,5549129,,
 2026-12-18T21:03:21Z,basketball,Lithuania LKL Basketball,BC Juventus Utena,BC Siauliai,,,让分客胜,hc,1.92,0,1.8805,2.1,0,2,1797700200,ALL,pinnacle,,,ws_scan,,+2.5,6074896,,
-2026-12-18T21:03:25Z,basketball,Portugal Basketball League Women,Quinta Dos Lombos (w),GDESSA Barreiro (w),,,客胜,1x2,3.92,0,3.5735,9.7,0,4,1797767100,ALL,pinnacle,,,ws_scan,,,6095309,,
+2026-12-18T21:03:25Z,basketball,Portugal Basketball League Women,Quinta Dos Lombos (w),GDESSA Barreiro (w),,,客胜,1x2,3.92,0,3.5735,9.7,0,4,1797767100,ALL,pinnacle,,,ws_scan,,,6095309,1,odds_changed
 2026-12-18T21:03:25Z,basketball,Kosovo Basketball Superliga,Golden Eagle Ylli,KB Trepca,,,主胜,1x2,3.99,0,3.8491,3.66,0,2,1797782400,ALL,pinnacle,,,ws_scan,,,5521427,,
 2026-12-18T21:03:31Z,basketball,Portugal Basketball Campeonato Nacional 1 Division,Beira Mar,FC Gaia,,,客胜,1x2,2.92,0,2.8222,3.47,0,2,1797705000,BB,pinnacle,,,ws_scan,,,5816725,1,odds_changed
 2026-12-18T21:03:31Z,basketball,Argentina National Basketball League,Racing de Chivilcoy,CA San Lorenzo de Almagro,,,客胜,1x2,4.57,0,4.4434,2.85,0,3,1797638400,ALL,pinnacle,,,ws_scan,,,6239503,,
@@ -12145,9 +12145,32 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-19T23:00:33Z,football,Portugal Liga 3,AD Fafe,Leca FC,,,和局,1x2,3.31,2.19,2.3486,40.94,0,3,1797778800.0,BB,,,,push,,,,,
 2026-12-19T23:00:33Z,football,Italy Cup Women,Como 1907 (w),Lazio (w),,,主胜,1x2,1.77,1.4098,1.607,10.14,0,4,1797773400.0,BB/FB,,,,push,,,,,
 2026-12-19T23:00:33Z,football,Spain Tercera Division,Rayo Ciudad Alcobendas,AD Union Adarve,,,让球主胜,hc,1.77,1.4926,1.6103,9.91,0,4,1797762600.0,BB,,,,push,,+0.5,,,
-2026-12-19T23:00:54Z,football,Spain Copa de la Reina Women,Valencia CF (w),Real Sociedad (w),,,客胜,1x2,1.65,0,1.5615,5.67,0,3,1797764400,ALL,pinnacle,,,ws_scan,,,6066458,,
+2026-12-19T23:00:54Z,football,Spain Copa de la Reina Women,Valencia CF (w),Real Sociedad (w),,,客胜,1x2,1.65,0,1.5615,5.67,0,3,1797764400,ALL,pinnacle,,,ws_scan,,,6066458,1,odds_changed
 2026-12-19T23:02:51Z,football,Australia A-League Women,Wellington Phoenix FC (w),Brisbane Roar FC (w),,,和局,1x2,5.4,2.87,3.0726,75.75,30,4,1797732000.0,BB,,,,push,,,,,
 2026-12-19T23:03:03Z,football,Cyprus 1st Division Women,Omonia Nicosia (w),Aris Limassol (w),,,和局,1x2,5.8,2.3,2.4757,134.28,30,2,1797757200.0,BB,,,,push,,,,,
 2026-12-19T23:03:03Z,american_football,NFL,Tennessee Titans,Indianapolis Colts,,,让分主胜,hc,1.86,1.7092,1.7996,3.36,20,1,1797789600.0,BB/FB,,,,push,,+1.5,,,
 2026-12-19T23:03:03Z,american_football,NFL,Arizona Cardinals,New York Jets,,,主胜,1x2,2.91,2.28,2.5489,14.17,0,1,1797800700.0,BB/FB,,,,push,,,,,
 2026-12-19T23:03:03Z,american_football,NFL,Las Vegas Raiders,Denver Broncos,,,主胜,1x2,3.44,2.47,2.7985,22.92,0,1,1797801900.0,BB/FB,,,,push,,,,,
+2026-12-19T23:08:15Z,football,Spain Copa de la Reina Women,Valencia CF (w),Real Sociedad (w),,,主胜,1x2,5.8,0,5.5408,4.68,0,3,1797764400,ALL,pinnacle,,,ws_scan,,,6066458,1,odds_changed
+2026-12-19T23:08:15Z,football,Spain Copa de la Reina Women,Valencia CF (w),Real Sociedad (w),,,让球主胜,hc,1.81,0,1.7656,2.52,0,3,1797764400,ALL,pinnacle,,,ws_scan,,+1,6066458,1,odds_changed
+2026-12-19T23:11:55Z,basketball,Italy Basketball Serie A,Maxima Roma,Pallacanestro Trieste,,,让分主胜,hc,1.9,0,1.7935,5.94,0,2,1797764400,ALL,pinnacle,,,drop,,-6.5,5531261,1,odds_changed
+2026-12-19T23:12:56Z,basketball,Lithuania LKL Basketball,Taurage,BC Neptunas Klaipeda,,,主胜,1x2,2.01,0,1.9666,2.21,0,2,1797786600,ALL,pinnacle,,,ws_scan,,,6257416,,
+2026-12-19T23:13:38Z,football,Portugal Segunda Liga,FC Vizela,FC Penafiel,,,让球主胜,hc,2.07,0,1.8919,9.41,0,2,1797764400,ALL,pinnacle,,,ws_scan,,-0.5,6244363,,
+2026-12-19T23:14:47Z,basketball,Lithuania LKL Basketball,Taurage,BC Neptunas Klaipeda,,,客胜,1x2,2.21,0,1.9875,11.2,0,2,1797786600,ALL,pinnacle,,,ws_scan,,,6074907,,
+2026-12-19T23:14:47Z,basketball,Lithuania LKL Basketball,Taurage,BC Neptunas Klaipeda,,,让分客胜,hc,1.92,0,1.8731,2.5,0,2,1797786600,ALL,pinnacle,,,ws_scan,,+2.5,6074907,,
+2026-12-19T23:15:55Z,football,Portugal Segunda Liga,FC Vizela,FC Penafiel,,,让球客胜,hc,1.97,0,1.9306,2.04,0,2,1797764400,ALL,pinnacle,,,ws_scan,,+0.5,6066514,,
+2026-12-19T23:16:10Z,basketball,Switzerland Basketball League,GC Zurich Wildcats,Starwings Basket,,,让分主胜,hc,1.87,0,1.7648,5.96,0,3,1797778800,ALL,pinnacle,,,ws_scan,,+8.5,6224309,,
+2026-12-19T23:21:19Z,football,England Premier League,Nottingham Forest,Everton FC,,,和局,1x2,3.44,2.2,2.2654,51.85,30,1,1797775200.0,FB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,England Premier League,Arsenal FC,Manchester United FC,,,和局,1x2,5.4,2.81,2.936,83.92,30,1,1797784200.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Spain LaLiga,Rayo Vallecano,Malaga CF,,,和局,1x2,4.43,2.6,2.7009,64.02,10,1,1797771600.0,FB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Spain LaLiga,Celta Vigo,Atletico Madrid,,,和局,1x2,3.55,2.22,2.2868,55.24,0,1,1797779700.0,FB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Cyprus 1st Division,AC Omonia Nicosia,Aris Limassol FC,,,和局,1x2,3.46,2.3,2.4757,39.76,0,2,1797778800.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,England Womens Super League,West Ham United (w),Birmingham City (w),,,和局,1x2,3.55,2.35,2.539,39.82,0,2,1797775200.0,FB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,England Womens Super League,Manchester United FC (w),Tottenham Hotspur (w),,,和局,1x2,3.67,2.41,2.6034,40.97,0,2,1797777000.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Indian Super League,Sporting Club Delhi,Churchill Brothers SC,,,和局,1x2,3.63,2.41,2.5393,42.95,0,2,1797766200.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Portugal Segunda Liga,Leixoes SC,SC Farense,,,和局,1x2,3.44,2.19,2.2882,50.34,0,2,1797775200.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,South Africa Premier Soccer League,Stellenbosch FC,Mamelodi Sundowns,,,和局,1x2,3.46,2.12,2.2773,51.93,0,2,1797773400.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Switzerland Super League,FC Vaduz,FC Lugano,,,让球主胜,hc,1.91,1.578,1.6546,15.43,0,2,1797771600.0,BB,,,,push,,+0.5,,,
+2026-12-19T23:21:19Z,football,Portugal Liga 3,AD Fafe,Leca FC,,,和局,1x2,3.31,2.19,2.3486,40.94,0,3,1797778800.0,BB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Italy Cup Women,Como 1907 (w),Lazio (w),,,主胜,1x2,1.77,1.4098,1.607,10.14,0,4,1797773400.0,BB/FB,,,,push,,,,,
+2026-12-19T23:21:19Z,football,Spain Tercera Division,Rayo Ciudad Alcobendas,AD Union Adarve,,,让球主胜,hc,1.77,1.4926,1.6103,9.91,0,4,1797762600.0,BB,,,,push,,+0.5,,,
