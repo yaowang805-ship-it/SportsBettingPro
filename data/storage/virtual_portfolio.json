@@ -1,5 +1,5 @@
 {
-  "balance": 13142.53,
+  "balance": 13112.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -828,6 +828,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797756300.0,
       "created_at": "2026-12-19T22:40:40.133256+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_惠灵顿凤凰_(女)_布里斯班狮吼_(女)_和局",
+      "sport": "football",
+      "league": "澳大利亚女子联赛",
+      "home_team": "惠灵顿凤凰 (女)",
+      "away_team": "布里斯班狮吼 (女)",
+      "home_cn": "惠灵顿凤凰 (女)",
+      "away_cn": "布里斯班狮吼 (女)",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 5.35,
+      "stake": 30,
+      "model_prob": 0.3252,
+      "ev_pct": 73.97,
+      "pin_odds": 2.87,
+      "fair_price": 3.0753,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797732000.0,
+      "created_at": "2026-12-19T22:42:02.796441+00:00",
       "track_only": false
     }
   ],
@@ -22559,8 +22582,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-20",
-    "used": 390.0,
-    "bets": 11
+    "used": 420.0,
+    "bets": 12
   },
   "updated": null
 }
