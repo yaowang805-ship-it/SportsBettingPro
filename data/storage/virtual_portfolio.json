@@ -1,5 +1,5 @@
 {
-  "balance": 13352.53,
+  "balance": 13312.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -760,6 +760,75 @@
       "commence_time": 1797685200.0,
       "created_at": "2026-12-19T01:12:49.979793+00:00",
       "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_阿尔安沙尔_内泽莫_和局",
+      "sport": "football",
+      "league": "黎巴嫩超级联赛",
+      "home_team": "阿尔安沙尔",
+      "away_team": "内泽莫",
+      "home_cn": "阿尔安沙尔",
+      "away_cn": "内泽莫",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.18,
+      "stake": 30,
+      "model_prob": 0.3299,
+      "ev_pct": 4.92,
+      "pin_odds": 2.87,
+      "fair_price": 3.0309,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797688800.0,
+      "created_at": "2026-12-19T01:44:21.115267+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_波斯拉加班达亚齐_棉兰_主胜",
+      "sport": "football",
+      "league": "印尼冠军联赛",
+      "home_team": "波斯拉加班达亚齐",
+      "away_team": "棉兰",
+      "home_cn": "波斯拉加班达亚齐",
+      "away_cn": "棉兰",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 5.75,
+      "stake": 10,
+      "model_prob": 0.2318,
+      "ev_pct": 33.31,
+      "pin_odds": 3.81,
+      "fair_price": 4.3134,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797687000.0,
+      "created_at": "2026-12-19T01:44:21.115310+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_艾森ACV_夏甘马斯男生_主胜",
+      "sport": "football",
+      "league": "荷兰丁级联赛",
+      "home_team": "艾森ACV",
+      "away_team": "夏甘马斯男生",
+      "home_cn": "艾森ACV",
+      "away_cn": "夏甘马斯男生",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.05,
+      "stake": 0,
+      "model_prob": 0.5076,
+      "ev_pct": 4.06,
+      "pin_odds": 1.8772,
+      "fair_price": 1.9701,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797687000.0,
+      "created_at": "2026-12-19T01:44:21.115342+00:00",
+      "track_only": true
     }
   ],
   "settled": {
@@ -22340,8 +22409,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-19",
-    "used": 440.0,
-    "bets": 16
+    "used": 480.0,
+    "bets": 19
   },
   "updated": null
 }
