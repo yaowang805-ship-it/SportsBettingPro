@@ -11415,7 +11415,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-18T21:28:40Z,football,Vietnam League 2,Long An FC,Becamex HCMC,,,让球主胜,hc,1.8,0,1.6298,10.44,0,3,1797669000,BB,pinnacle,,,ws_scan,,+1,6040377,,
 2026-12-18T21:31:54Z,football,UEFA Europa League,Crystal Palace,AC Sparta Prague,,,和局,1x2,4.27,0,2.701,58.09,0,3,1800561600,ALL,pinnacle,,,pin_drop,,,5528261,1,odds_changed
 2026-12-18T21:35:03Z,volleyball,Japan SV League Women,Aranmare Akita Shonai (w),Aleeza Aichi (w),,,主胜,1x2,4.86,0,4.7478,2.36,0,4,1797656700,ALL,pinnacle,,,ws_scan,,,6007508,,
-2026-12-18T21:35:14Z,basketball,Japan B.League One,Kagoshima Rebnise,Ehime Orange Vikings,,,客胜,1x2,2.41,0,2.1876,10.17,0,3,1797660300,BB,pinnacle,,,ws_scan,,,5326895,,
+2026-12-18T21:35:14Z,basketball,Japan B.League One,Kagoshima Rebnise,Ehime Orange Vikings,,,客胜,1x2,2.41,0,2.1876,10.17,0,3,1797660300,BB,pinnacle,,,ws_scan,,,5326895,1,odds_changed
 2026-12-18T21:38:00Z,football,UEFA Europa League,Real Sociedad,FC Viktoria Plzen,,,和局,1x2,4.23,0,2.71,56.09,0,3,1800553500,ALL,pinnacle,,,pin_drop,,,6235615,,
 2026-12-18T21:40:29Z,football,Coupe de France,La St Pierre de Milizac,Paris Saint Germain,,,大球,ou,1.92,0,1.7461,9.96,0,3,1797710400,ALL,pinnacle,,,ws_scan,,5.0,6011728,1,odds_changed
 2026-12-18T21:41:45Z,football,Spain Primera Division RFEF Women,Real Sociedad II (w),Alhama CF (w),,,小球,ou,1.77,0,1.7262,2.54,0,2,1797672600,ALL,pinnacle,,,ws_scan,,2.5,6084590,,
@@ -11492,7 +11492,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-18T23:25:59Z,basketball,NBA,Toronto Raptors,Golden State Warriors,,,大分,ou,1.9,0,1.8332,3.64,0,1,1797638400,ALL,pinnacle,,,ws_scan,,225.5,6084969,,
 2026-12-18T23:28:53Z,basketball,Romania Basketball National League,CSM CSU Oradea,CSM Ploiesti,,,让分主胜,hc,1.87,0,1.8252,2.46,0,3,1797696000,ALL,pinnacle,,,ws_scan,,-22.5,6255438,,
 2026-12-18T23:30:14Z,basketball,Japan B.League Premier,Saga Ballooners,Kyoto Hannaryz,,,让分客胜,hc,1.89,0,1.8227,3.7,0,3,1797656700,BB,pinnacle,,,drop,,-6.5,5357618,1,odds_changed
-2026-12-18T23:30:21Z,basketball,Japan B.League Premier,Altiri Chiba,Shiga Lake Stars,,,主胜,1x2,3.11,0,3.0075,3.41,0,3,1797656700,BB,pinnacle,,,ws_scan,,,5357644,,
+2026-12-18T23:30:21Z,basketball,Japan B.League Premier,Altiri Chiba,Shiga Lake Stars,,,主胜,1x2,3.11,0,3.0075,3.41,0,3,1797656700,BB,pinnacle,,,ws_scan,,,5357644,1,odds_changed
 2026-12-18T23:37:54Z,basketball,Portugal Basketball League Women,SL Benfica (w),Sporting CP (w),,,客胜,1x2,5.05,0,4.5148,11.85,0,4,1797786000,ALL,pinnacle,,,ws_scan,,,6096945,,
 2026-12-18T23:41:20Z,basketball,NBA,Memphis Grizzlies,Houston Rockets,,,大分,ou,1.91,0,1.8698,2.15,0,1,1797642000,ALL,pinnacle,,,pin_drop,,222.5,6227926,,
 2026-12-18T23:49:01Z,basketball,Norway BLNO Basketball League,Fyllingen BK,Froya,,,客胜,1x2,2.26,0,2.149,5.17,0,3,1797688800,ALL,pinnacle,,,ws_scan,,,5304989,,
@@ -11595,11 +11595,22 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-19T01:45:48Z,basketball,Japan B.League Premier,Alvark Tokyo,Sendai 89Ers,,,让分主胜,hc,1.84,1.6849,1.7785,3.46,0,2,1797667500.0,BB/FB,,,,push,,+1.5,,,
 2026-12-19T02:15:56Z,basketball,Japan B.League One,Kagawa Five Arrows,Kumamoto Volters,,,小分,ou,1.91,0,1.8525,3.11,0,3,1797656700,BB,pinnacle,,,drop,,167.5,5326903,1,odds_changed
 2026-12-19T02:16:01Z,basketball,Japan B.League One,Kagawa Five Arrows,Kumamoto Volters,,,让分主胜,hc,1.88,0,1.763,6.64,0,3,1797656700,BB,pinnacle,,,drop,,+6.5,5326903,1,odds_changed
-2026-12-19T02:22:53Z,basketball,Japan B.League Premier,Ibaraki Robots,Akita Northern Happinets,,,小分,ou,1.83,0,1.7532,4.38,0,2,1797660300,BB,pinnacle,,,drop,,177.5,5357622,,
+2026-12-19T02:22:53Z,basketball,Japan B.League Premier,Ibaraki Robots,Akita Northern Happinets,,,小分,ou,1.83,0,1.7532,4.38,0,2,1797660300,BB,pinnacle,,,drop,,177.5,5357622,1,odds_changed
 2026-12-19T02:45:44Z,basketball,Japan B.League One,Kagawa Five Arrows,Kumamoto Volters,,,主胜,1x2,2.78,0,2.7071,2.69,0,3,1797656700,BB,pinnacle,,,drop,,,5326903,1,odds_changed
-2026-12-19T03:01:18Z,basketball,Japan B.League Premier,Saga Ballooners,Kyoto Hannaryz,,,大分,ou,1.92,0,1.8134,5.88,0,2,1797656700,BB,pinnacle,,,pin_drop,,162.5,5357618,,
+2026-12-19T03:01:18Z,basketball,Japan B.League Premier,Saga Ballooners,Kyoto Hannaryz,,,大分,ou,1.92,0,1.8134,5.88,0,2,1797656700,BB,pinnacle,,,pin_drop,,162.5,5357618,1,odds_changed
 2026-12-19T03:11:53Z,basketball,Japan Basketball Premier League Women,Denso Iris (w),Fujitsu Red Wave (w),,,让分主胜,hc,1.84,0,1.772,3.84,0,2,1797654600,ALL,pinnacle,,,drop,,+4.5,6238949,,
 2026-12-19T03:14:19Z,football,England Northern Premier League Division One,Stafford Rangers,Prescot Cables,,,主胜,1x2,1.95,1.7937,1.8768,3.9,30,2,1797692400.0,BB,,,,push,,,,,
-2026-12-19T03:14:20Z,basketball,Japan B.League One,Yamagata Wyverns,Tokyo Hachioji Trains,,,主胜,1x2,3.26,0,3.0524,6.8,0,3,1797660300,BB,pinnacle,,,drop,,,5326905,,
-2026-12-19T03:14:20Z,basketball,Japan B.League One,Yamagata Wyverns,Tokyo Hachioji Trains,,,让分主胜,hc,1.86,0,1.8178,2.32,0,3,1797660300,BB,pinnacle,,,drop,,+7.5,5326905,,
-2026-12-19T03:14:20Z,basketball,Japan B.League One,Yamagata Wyverns,Tokyo Hachioji Trains,,,大分,ou,1.86,0,1.8198,2.21,0,3,1797660300,BB,pinnacle,,,drop,,152.5,5326905,,
+2026-12-19T03:14:20Z,basketball,Japan B.League One,Yamagata Wyverns,Tokyo Hachioji Trains,,,主胜,1x2,3.26,0,3.0524,6.8,0,3,1797660300,BB,pinnacle,,,drop,,,5326905,1,odds_changed
+2026-12-19T03:14:20Z,basketball,Japan B.League One,Yamagata Wyverns,Tokyo Hachioji Trains,,,让分主胜,hc,1.86,0,1.8178,2.32,0,3,1797660300,BB,pinnacle,,,drop,,+7.5,5326905,1,odds_changed
+2026-12-19T03:14:20Z,basketball,Japan B.League One,Yamagata Wyverns,Tokyo Hachioji Trains,,,大分,ou,1.86,0,1.8198,2.21,0,3,1797660300,BB,pinnacle,,,drop,,152.5,5326905,1,odds_changed
+2026-12-19T03:14:38Z,basketball,Japan B.League One,Koshigaya Alphas,Iwate Big Bulls,,,大分,ou,1.9,0,1.803,5.38,0,3,1797660300,BB,pinnacle,,,pin_drop,,161.5,5326902,,
+2026-12-19T03:54:44Z,basketball,Japan Basketball Premier League Women,Denso Iris (w),Fujitsu Red Wave (w),,,客胜,1x2,1.8,0,1.7464,3.07,0,2,1797654600,ALL,pinnacle,,,pin_drop,,,5345678,,
+2026-12-19T04:05:19Z,basketball,Japan B.League One,Veltex Shizuoka,Tryhoop Okayama,,,小分,ou,1.89,0,1.7979,5.12,0,3,1797656700,BB,pinnacle,,,drop,,159.5,5326887,,
+2026-12-19T04:18:07Z,basketball,Japan B.League One,Kagoshima Rebnise,Ehime Orange Vikings,,,大分,ou,1.84,0,1.7973,2.38,0,3,1797660300,BB,pinnacle,,,drop,,168.5,5326895,1,odds_changed
+2026-12-19T04:22:35Z,basketball,Japan Basketball Premier League Women,Denso Iris (w),Fujitsu Red Wave (w),,,让分客胜,hc,1.87,0,1.827,2.36,0,2,1797654600,ALL,pinnacle,,,drop,,+1.5,6238949,,
+2026-12-19T04:28:49Z,basketball,Japan B.League One,Kagoshima Rebnise,Ehime Orange Vikings,,,小分,ou,1.93,0,1.8911,2.06,0,3,1797660300,BB,pinnacle,,,drop,,168.5,5326895,1,odds_changed
+2026-12-19T04:33:27Z,basketball,Japan B.League Premier,Altiri Chiba,Shiga Lake Stars,,,让分客胜,hc,1.86,0,1.8125,2.62,0,3,1797656700,BB,pinnacle,,,drop,,-7.5,5357644,1,odds_changed
+2026-12-19T04:33:40Z,basketball,Japan B.League One,Kagoshima Rebnise,Ehime Orange Vikings,,,让分主胜,hc,1.9,0,1.8343,3.58,0,3,1797660300,BB,pinnacle,,,drop,,-2.5,5326895,1,odds_changed
+2026-12-19T04:41:05Z,basketball,Japan B.League Premier,Ibaraki Robots,Akita Northern Happinets,,,让分客胜,hc,1.84,0,1.7252,6.65,0,3,1797660300,BB,pinnacle,,,drop,,+10.5,5357622,1,odds_changed
+2026-12-19T04:42:46Z,football,England Premier League,Brentford FC,Newcastle United FC,,,和局,1x2,3.93,2.53,2.6204,49.98,40,1,1797683400.0,FB,,,,push,,,,,
+2026-12-19T04:42:46Z,football,Sierra Leone Premier League,East End Lions,Wusum Stars,,,主胜,1x2,1.95,1.813,1.8997,2.65,0,2,1797696900.0,BB,,,,push,,,,,
