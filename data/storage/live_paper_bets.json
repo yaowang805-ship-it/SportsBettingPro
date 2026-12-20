@@ -36134,9 +36134,9 @@
   "spread": null,
   "bb_ts": 1797720363.813538,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -80.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -36144,7 +36144,13 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 3.94,
-  "clv": 5.7
+  "clv": 5.7,
+  "_not_found": 3,
+  "_unresolvable": true,
+  "final_score": [
+   85,
+   103
+  ]
  },
  {
   "ts": 1797720385.2557282,
@@ -36167,9 +36173,9 @@
   "spread": null,
   "bb_ts": 1797720383.968538,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 49.5,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -36177,7 +36183,13 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 1157.2,
-  "clv": -6.97
+  "clv": -6.97,
+  "_not_found": 3,
+  "_unresolvable": true,
+  "final_score": [
+   0,
+   4
+  ]
  },
  {
   "ts": 1797720784.085346,
@@ -37629,5 +37641,38 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 22.25,
   "clv": -8.7
+ },
+ {
+  "ts": 1797727715.199735,
+  "match_id": 5458359,
+  "market_id": 155518109,
+  "option_type": 5,
+  "sport": 3,
+  "home": "夏洛特黄蜂",
+  "away": "波特兰开拓者",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 216.0,
+  "bsc": [
+   83,
+   78
+  ],
+  "bb_odds": 1.85,
+  "fair": 1.7614,
+  "ev": 3.76,
+  "spread": null,
+  "bb_ts": 1797727714.6409018,
+  "stake": 20,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 4.4,
+  "clv": -28.31
  }
 ]
