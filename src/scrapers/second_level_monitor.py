@@ -483,12 +483,8 @@ def _leadlag_decay():
                 meds.append(m)
         if len(meds) < 2:
             return "ok"
-        # 追价延迟 <30s(原中位~162s的1/5) = BB 追价过快 = lead-lag 快死 → 停投
-        if all(m < 30 for m in meds):
-            return "stop"
-        # 最近一次 <60s = 追价加速 → 降注
-        if meds[-1] < 60:
-            return "half"
+        # 2026-12-20 修: LAG_MAX=30 截断致 median_s 恒<30s(测的是30s窗口内tick微延迟, 非追平延迟162s),
+        # 用<30s判衰减会恒误触发stop → 滚球停投归零。暂禁用(等 leadlag_measure 改测追平时间再启用)。
         return "ok"
     except Exception:
         return "ok"
