@@ -1,5 +1,5 @@
 {
-  "balance": 13052.53,
+  "balance": 13022.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -851,6 +851,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797764400.0,
       "created_at": "2026-12-19T22:42:16.339327+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_迪格尼斯叶普索纳斯_艾华迪堡_和局",
+      "sport": "football",
+      "league": "塞浦路斯甲级联赛",
+      "home_team": "迪格尼斯叶普索纳斯",
+      "away_team": "艾华迪堡",
+      "home_cn": "迪格尼斯叶普索纳斯",
+      "away_cn": "艾华迪堡",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.2,
+      "stake": 30,
+      "model_prob": 0.4367,
+      "ev_pct": 39.74,
+      "pin_odds": 2.14,
+      "fair_price": 2.2899,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797872400.0,
+      "created_at": "2026-12-20T22:49:40.589390+00:00",
       "track_only": false
     }
   ],
@@ -22626,9 +22649,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-20",
-    "used": 610.0,
-    "bets": 19
+    "date": "2026-12-21",
+    "used": 30.0,
+    "bets": 1
   },
   "updated": null
 }
