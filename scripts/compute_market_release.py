@@ -478,6 +478,8 @@ MANUAL_OBSERVE_BLOCK = {
     "basketball|ou|大|55-65%|early",    # 6笔全输 -100%
     # 2026-12-13 10天实盘出血格撤回(移出 MANUAL_OBSERVE_RELEASE):
     "football|ou|大|50-55%|live",       # -6.7% n196 -826 (最大出血)
+    "football|ou|大|30-40%|live",       # 2026-12-20 拉齐后-12.3% n18
+    "football|ou|大|>70%|live",         # 2026-12-20 拉齐后-31.7% n6
     "football|hc|主|40-50%|live",       # -17.2% n65 -335
     "basketball|ou|小|55-65%|live",     # -2.9% n87 -168
     "football|1x2|主|20-30%|live",      # -46.1% n15 -235
@@ -1637,7 +1639,7 @@ def main():
     direction_blocked = (
         [[s, "1x2", d] for s in _DIR_SPORTS for d in ("客", "平")]
         + [[s, "hc", "客"] for s in _DIR_SPORTS]
-        + [[s, "ou", "大"] for s in _DIR_SPORTS]   # 2026-11-30 大球方向也撤(早盘ou大跨运动全亏)
+        # 2026-12-20 改: ou 大方向拦截移除(整方向撤误伤正桶), 改为 MANUAL_OBSERVE_BLOCK 概率桶级拦截大球负桶
         + [["football", "ht", d] for d in ("客", "平")]
     )
     direction_min_ev = []
