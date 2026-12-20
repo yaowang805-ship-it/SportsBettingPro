@@ -2281,7 +2281,6 @@ class SecondLevelMonitor:
         if _pnl < -DRAWDOWN_STOP_PNL:
             sig["clamp_reason"] = "drawdown_stop"
             return 0
-            _clamp = _clamp + "+drawdown_half" if _clamp != "none" else "drawdown_half"
         sig["clamp_reason"] = _clamp
         # 四舍五入到 10: 避免 ¥91/¥82 有零有整被风控识别为机器下单
         return int(round(stake / 10.0) * 10)
