@@ -592,8 +592,10 @@ def place_single_bet(market_id, odds, option_type, stake=10.0, token=None, domai
     _audit["final_ev"] = round((_audit["final_odds"] - _fp) / _fp * 100, 3) if _fp > 1 and _audit["final_odds"] > 1 else None
     _last_bet_audit.update(_audit)
 
-    # 2026-12-18 用户要求: 投注额四舍五入到10的倍数(36→40)防风控, 滚球/早盘下单统一走这里
+    # 2026-12-20 硬保证: 取10的整数倍(不能有15/36这种), 低于30不投(滚球/早盘统一下单入口)
     stake = int(round(stake / 10.0) * 10)
+    if stake < 30:
+        return -4, None, f"注额{stake}<30, 放弃"
 
     body = {
         "languageType": "CMN",
