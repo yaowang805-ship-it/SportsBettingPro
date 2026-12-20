@@ -473,6 +473,16 @@ def auto_bet_flow(opportunities, token=None, domain=None, trigger_ts=None, trigg
                 continue
         except (TypeError, ValueError, ZeroDivisionError):
             pass
+        # 2026-12-20 流动性门槛: Pin max_stake<200 低级别联赛尺子不准(假溢价), 早盘下单路径漏了
+        # (之前只在推送路径 bb_ev_push 过滤)。12-19 低级别联赛假溢价集中爆发(独赢主胜14笔-75.5%)。
+        try:
+            _pin_ms = opp.get("pin_max_stake") or opp.get("_pin_max_stake")
+            if _pin_ms and float(_pin_ms) < 200.0:
+                failed.append({"home": disp_home, "away": disp_away,
+                               "reason": f"Pin max_stake {_pin_ms}<200 低流动性, 放弃"})
+                continue
+        except (ValueError, TypeError):
+            pass
         # 2026-10-25 零延迟内存验价: 用 find_market_from_match 刚拿到的最新 BB 价(odds)重算 EV,
         # 跌破门槛即放弃。纯内存浮点计算不联网, 不牺牲秒级。拦「信号价→成交价」间 BB 跌穿公平价的负EV单。
         _fair = opp.get("fair_price") or opp.get("fair")
