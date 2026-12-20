@@ -1,5 +1,5 @@
 {
-  "balance": 13022.53,
+  "balance": 12972.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -874,6 +874,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797872400.0,
       "created_at": "2026-12-20T22:49:40.589390+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_科罗拉多雪崩_西雅图海怪_大分(65)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "科罗拉多雪崩",
+      "away_team": "西雅图海怪",
+      "home_cn": "科罗拉多雪崩",
+      "away_cn": "西雅图海怪",
+      "market": "over_under",
+      "market_type": "大分(6.5)",
+      "sub_market": "ou",
+      "line": "6.5",
+      "odds": 1.91,
+      "stake": 50,
+      "model_prob": 0.5601,
+      "ev_pct": 6.98,
+      "pin_odds": 1.7143,
+      "fair_price": 1.7853,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797814800.0,
+      "created_at": "2026-12-20T22:53:48.797706+00:00",
       "track_only": false
     }
   ],
@@ -22650,8 +22673,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-21",
-    "used": 30.0,
-    "bets": 1
+    "used": 80.0,
+    "bets": 2
   },
   "updated": null
 }
