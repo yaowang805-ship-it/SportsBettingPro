@@ -1,30 +1,7 @@
 {
-  "balance": 13022.53,
+  "balance": 13052.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_1x2_杜赫克_艾纳加弗_主胜",
-      "sport": "football",
-      "league": "伊拉克足总杯",
-      "home_team": "杜赫克",
-      "away_team": "艾纳加弗",
-      "home_cn": "杜赫克",
-      "away_cn": "艾纳加弗",
-      "market": "1x2",
-      "market_type": "主胜",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 1.54,
-      "stake": 30,
-      "model_prob": 0.702,
-      "ev_pct": 8.11,
-      "pin_odds": 1.369,
-      "fair_price": 1.4245,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1797516900.0,
-      "created_at": "2026-12-17T02:16:39.716614+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_handicap_洛杉矶闪电_旧金山49人_让分主胜(+10)",
       "sport": "american_football",
@@ -22631,6 +22608,21 @@
       "home_cn": "洛杉矶闪电",
       "away_cn": "旧金山49人",
       "market_type": "让分主胜(+10.5)"
+    },
+    {
+      "id": "bb_vs_pin_1x2_杜赫克_艾纳加弗_主胜",
+      "match": "30¥ @ 1.54 (超时作废)",
+      "date": "2026-12-20T03:05:53.409256+00:00",
+      "stake": 30,
+      "odds": 1.54,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "伊拉克足总杯",
+      "sport": "football",
+      "home_cn": "杜赫克",
+      "away_cn": "艾纳加弗",
+      "market_type": "主胜"
     }
   ],
   "daily_budget": {

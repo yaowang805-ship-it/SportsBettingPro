@@ -41500,5 +41500,37 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 14.69
+ },
+ {
+  "ts": 1797735906.638379,
+  "match_id": 5458361,
+  "market_id": 155552430,
+  "option_type": 2,
+  "sport": 3,
+  "home": "丹佛掘金",
+  "away": "洛杉矶湖人",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": 1.0,
+  "bsc": [
+   53,
+   60
+  ],
+  "bb_odds": 2,
+  "fair": 1.861,
+  "ev": 5.11,
+  "spread": null,
+  "bb_ts": 1797735906.4822788,
+  "stake": 30,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
