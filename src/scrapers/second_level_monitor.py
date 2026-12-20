@@ -460,31 +460,41 @@ def _recent_pnl(days=7):
 
 
 def _leadlag_decay():
-    """lead-lag 衰减熔断(2026-12-18 P2): 追价延迟连续跌破阈值 → 停投/降注。
+    """lead-lag 衰减熔断(2026-12-20 修正口径): 基于 bb_price_track.jsonl 的 catchup_sec(追平时间)。
 
-    leadlag_measure.py 每天 08:41 落盘 leadlag_history.csv(median_s=BB追价延迟中位数)。
-    lead-lag 是核心 edge, BB 追价越快(延迟越小)=edge 越薄。追价延迟跌破阈值说明
-    BB 快追平了(edge 快死), 自动降注/停投。
+    bb_price_track 是下注后 BB 价轨迹追踪: 追上 Pin(校准公平价)或超时10min落盘。
+    catchup_sec = 追平时间(<600s=追上, =600s=超时未追上)。
+    正常基线(2026-11-28 实测): 74% BB价10min内不追Pin, 能追平的仅26%/中位162s。
+    衰减信号: 追平比例显著上升或追平时间缩短 = BB 追价变快 = lead-lag edge 变薄。
     返回 "ok"(正常)/"half"(降注)/"stop"(停投)。数据不足时 "ok"(不熔断)。
     """
     try:
-        import csv
-        f = ROOT / "data" / "storage" / "leadlag_history.csv"
+        import json
+        f = ROOT / "data" / "storage" / "bb_price_track.jsonl"
         if not f.exists():
             return "ok"
-        rows = list(csv.DictReader(open(f)))
-        meds = []
-        for r in rows[-3:]:  # 最近3个数据点(每天1个)
+        recs = []
+        for line in open(f):
             try:
-                m = float(r.get("median_s") or 0)
-            except (TypeError, ValueError):
+                r = json.loads(line)
+            except Exception:
                 continue
-            if m > 0:
-                meds.append(m)
-        if len(meds) < 2:
+            ts = r.get("ts")
+            catch = r.get("catchup_sec")
+            if ts and catch is not None:
+                recs.append((ts, catch))
+        if len(recs) < 20:
             return "ok"
-        # 2026-12-20 修: LAG_MAX=30 截断致 median_s 恒<30s(测的是30s窗口内tick微延迟, 非追平延迟162s),
-        # 用<30s判衰减会恒误触发stop → 滚球停投归零。暂禁用(等 leadlag_measure 改测追平时间再启用)。
+        recs.sort(key=lambda x: x[0])
+        recent = recs[-50:]  # 最近50条
+        caught = sorted(c for _, c in recent if c < 600)  # 追上的
+        ratio = len(caught) / len(recent)  # 追平比例
+        med = caught[len(caught) // 2] if caught else 600.0  # 追平时间中位
+        # 基线 26%追上/中位162s; 追平比例>50% 且 中位<100s = BB追价过快 = lead-lag 衰减
+        if ratio > 0.5 and med < 100:
+            return "stop"
+        if ratio > 0.4 and med < 130:
+            return "half"
         return "ok"
     except Exception:
         return "ok"
