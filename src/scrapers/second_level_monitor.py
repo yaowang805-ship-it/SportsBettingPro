@@ -36,7 +36,7 @@ COMPARISON_FILE = ROOT / "data" / "storage" / "bb_vs_pinnacle_comparison.json"
 
 # EV-Kelly 半凯利仓位(秒级自动下单注额)。有效资金 = ¥5000(日目标, 2026-09-06 用户选 C),
 # 让弱 edge 落在 ¥300 上限以下, 强 edge 顶格, 真正按 edge 分档。
-KELLY_FRACTION = 0.5   # 半凯利
+KELLY_FRACTION = 0.25  # 2026-12-20 职业标准: 半凯利0.5方差过大, 降到0.25(quarter Kelly)
 MAX_STAKE = 80         # 滚球单盘口上限(2026-11-01 用户明确要求: 滚球单笔≤80; 铁律, 未授权不改)
 # 2026-12-03 用户授权定向抬 cap: 滚球两个高置信格子 80→120(其余仍≤80)。key=(sport, sub, 方向, 概率桶)
 MAX_STAKE_CELL_OVERRIDE = {
@@ -1774,11 +1774,13 @@ class SecondLevelMonitor:
         # 2026-10-17 放开 degraded_mode 闸门: 切 pinnapi 后滚球公平价统一实时价(pinnacle_fair_price),
         # poll 触发的机会与 pin 触发同源, 不再是「异质锚污染」。degraded_mode 字段仍落盘供 pin/poll 对照。
         # (原 2026-10-13: 非 Pin 触发跳过 —— 因 Betfair 异质锚已撤, 前提不成立, 已废弃)
-        # 1.4) 盘口线一致性断言(2026-12-18 P3): 让球/大小球线必须落盘, 防线bug复发
-        if sig.get("sub") in ("handicap", "over_under") and sig.get("line") is None:
-            self._count_skip("line_missing")
-            print(f"  ⏭️ gate=line_missing {sig.get('sub')}线未落盘, 跳过 {tag}", flush=True)
-            self._record_reject(sig, "line_missing")
+        # 1.4) 数据质量统一断言(2026-12-20): 单一事实来源, 防线bug复发
+        from src.scrapers.fair_calibration import validate_signal_consistency
+        _ok, _reason = validate_signal_consistency(sig.get("sub"), sig.get("desig"), line=sig.get("line"))
+        if not _ok:
+            self._count_skip(_reason)
+            print(f"  ⏭️ gate={_reason} {sig.get('sub')}数据异常, 跳过 {tag}", flush=True)
+            self._record_reject(sig, _reason)
             return
         # 1.5) lead-lag 衰减熔断(2026-12-18 P2): 追价延迟跌破阈值 → 停投/降注
         _decay = _leadlag_decay()
@@ -2248,6 +2250,9 @@ class SecondLevelMonitor:
             sig["stake_kelly_raw"] = 0.0
             sig["clamp_reason"] = "none"
             return 0
+        # 2026-12-20 edge absorption(职业标准): edge 会在执行前被市场吸收(closing line efficiency),
+        # 保守假设 20% 吸收 → 有效 edge ×0.8。lead-lag 追平162s 即吸收证据。
+        edge = edge * 0.8
         _kelly_raw = _bankroll() * KELLY_FRACTION * edge / (odds - 1)
         sig["stake_kelly_raw"] = round(_kelly_raw, 2)
         stake = _kelly_raw
@@ -2271,10 +2276,11 @@ class SecondLevelMonitor:
         # 注额抖动 ×0.8~1.0(防风控): 让每注金额非恒定, 避免固定档位被风控识别为机器。
         # 2026-09-22: 冷门压额(tier cap)已取消——冷门低级别联赛可能有大溢价, 不该压额。
         stake = int(stake * random.uniform(0.8, 1.0))
-        # 回撤熔断: 最近7天累计亏超阈值 → 半仓(职业铁律: survival 优先)
+        # 回撤熔断: 最近7天累计亏超阈值 → 停投(职业铁律: survival 优先, 半仓还在流血)
         _pnl = _recent_pnl()
         if _pnl < -DRAWDOWN_STOP_PNL:
-            stake = int(stake * 0.5)
+            sig["clamp_reason"] = "drawdown_stop"
+            return 0
             _clamp = _clamp + "+drawdown_half" if _clamp != "none" else "drawdown_half"
         sig["clamp_reason"] = _clamp
         # 四舍五入到 10: 避免 ¥91/¥82 有零有整被风控识别为机器下单

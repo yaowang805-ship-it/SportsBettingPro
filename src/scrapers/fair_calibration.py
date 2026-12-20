@@ -215,3 +215,27 @@ def robust_edge(bb, raw_odds, idx, min_ev_pct=0.0, max_ev_pct=None):
     if robust and max_ev_pct is not None and (ev_power > max_ev_pct or ev_shin > max_ev_pct):
         robust = False  # 诱导盘: bb/fair 偏离过大
     return ev_power, ev_shin, robust
+
+
+# 数据质量统一断言(2026-12-20 职业标准): 单一事实来源, 所有下单路径统一调用。
+# 之前散落在 second_level_monitor(线落盘)/bb_real_bet_flow(流动性)两处, 改一处漏一处。
+PIN_MIN_MAX_STAKE = 200.0  # Pin 定价信心硬门槛(美元): 低于此=低级别联赛=尺子不准=假溢价源头
+
+
+def validate_signal_consistency(sub, desig, line=None, pin_max_stake=None):
+    """下单前数据质量交叉校验, 返回 (ok: bool, reason: str)。
+
+    覆盖三层防线(防盘口线bug/假溢价复发):
+    1. 让球/大小球线必须落盘(line=None 是线bug哨兵, 结算必需)
+    2. 流动性门槛(pin_max_stake<200 低级别联赛尺子不准=假溢价)
+    3. (预留)让球符号 vs 方向
+    """
+    if sub in ("handicap", "over_under", "hc", "ou") and line is None:
+        return False, "line_missing"
+    if pin_max_stake is not None:
+        try:
+            if float(pin_max_stake) < PIN_MIN_MAX_STAKE:
+                return False, "low_liquidity"
+        except (TypeError, ValueError):
+            pass
+    return True, ""
