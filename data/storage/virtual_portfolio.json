@@ -1,5 +1,5 @@
 {
-  "balance": 12972.53,
+  "balance": 12942.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -897,6 +897,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797814800.0,
       "created_at": "2026-12-20T22:53:48.797706+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_麦克阿瑟FC_中央海岸水手_和局",
+      "sport": "football",
+      "league": "澳大利亚甲级联赛",
+      "home_team": "麦克阿瑟FC",
+      "away_team": "中央海岸水手",
+      "home_cn": "麦克阿瑟FC",
+      "away_cn": "中央海岸水手",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.13,
+      "stake": 30,
+      "model_prob": 0.4098,
+      "ev_pct": 69.26,
+      "pin_odds": 2.36,
+      "fair_price": 2.4401,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797840000.0,
+      "created_at": "2026-12-20T22:59:19.245696+00:00",
       "track_only": false
     }
   ],
@@ -22673,8 +22696,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-21",
-    "used": 80.0,
-    "bets": 2
+    "used": 110.0,
+    "bets": 3
   },
   "updated": null
 }
