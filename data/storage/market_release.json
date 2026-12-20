@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:03:34.594602",
+  "generated_at": "2026-12-20T22:34:41.658209",
   "full_release_early": [
     "american_football|1x2",
     "american_football|hc",
@@ -38,6 +38,13 @@
   ],
   "full_release_blocked": [
     [
+      "football",
+      "1x2",
+      "平",
+      "30-40%",
+      "early"
+    ],
+    [
       "basketball",
       "1x2",
       "主",
@@ -59,6 +66,13 @@
       "early"
     ],
     [
+      "basketball",
+      "hc",
+      "主",
+      "55-65%",
+      "early"
+    ],
+    [
       "tennis",
       "1x2",
       "主",
@@ -71,69 +85,6 @@
       "主",
       "45-55%",
       "early"
-    ],
-    [
-      "tennis",
-      "1x2",
-      "客",
-      "20-40%",
-      "early"
-    ],
-    [
-      "tennis",
-      "1x2",
-      "客",
-      "20-40%",
-      "live"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "40-50%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "40-50%",
-      "live"
-    ],
-    [
-      "baseball",
-      "ou",
-      "大",
-      "58-61%",
-      "early"
-    ],
-    [
-      "baseball",
-      "ou",
-      "大",
-      "58-61%",
-      "live"
-    ],
-    [
-      "basketball",
-      "hc",
-      "客",
-      "*",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "平",
-      "20-30%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "平",
-      "20-30%",
-      "live"
     ],
     [
       "baseball",
@@ -157,11 +108,74 @@
       "early"
     ],
     [
+      "baseball",
+      "ou",
+      "大",
+      "58-61%",
+      "early"
+    ],
+    [
+      "baseball",
+      "ou",
+      "大",
+      "58-61%",
+      "live"
+    ],
+    [
+      "tennis",
+      "1x2",
+      "客",
+      "20-40%",
+      "early"
+    ],
+    [
+      "tennis",
+      "1x2",
+      "客",
+      "20-40%",
+      "live"
+    ],
+    [
+      "football",
+      "1x2",
+      "平",
+      "20-30%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "平",
+      "20-30%",
+      "live"
+    ],
+    [
       "basketball",
       "1x2",
       "客",
       "*",
       "early"
+    ],
+    [
+      "basketball",
+      "hc",
+      "客",
+      "*",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "主",
+      "40-50%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "主",
+      "40-50%",
+      "live"
     ],
     [
       "football",
@@ -184,37 +198,16 @@
   "observe_released": [
     [
       "basketball",
-      "hc",
-      "主",
-      "45-55%",
-      "live"
-    ],
-    [
-      "football",
       "ou",
       "小",
-      "55-60%",
-      "live"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "大",
-      "30-40%",
+      "45-55%",
       "live"
     ],
     [
       "football",
       "hc",
-      "主",
-      "60-70%",
-      "live"
-    ],
-    [
-      "basketball",
-      "ou",
-      "大",
-      "45-55%",
+      "客",
+      ">70%",
       "live"
     ],
     [
@@ -222,6 +215,13 @@
       "ou",
       "大",
       ">70%",
+      "live"
+    ],
+    [
+      "football",
+      "ht_ou",
+      "大",
+      "55-60%",
       "live"
     ],
     [
@@ -232,108 +232,66 @@
       "early"
     ],
     [
-      "tennis",
-      "hc",
-      "主",
-      "60-80%",
-      "early"
-    ],
-    [
-      "football",
-      "ou",
-      "大",
-      "10-20%",
-      "live"
-    ],
-    [
-      "football",
-      "hc",
-      "客",
-      "50-55%",
-      "live"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "<10%",
-      "early"
-    ],
-    [
-      "football",
-      "ou",
-      "大",
-      "40-50%",
-      "live"
-    ],
-    [
-      "football",
-      "hc",
-      "客",
-      ">70%",
-      "live"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "大",
-      ">70%",
-      "live"
-    ],
-    [
-      "volleyball",
-      "ou",
-      "小",
-      "60-80%",
-      "live"
-    ],
-    [
-      "football",
-      "ou",
-      "大",
-      "20-30%",
-      "live"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "小",
-      ">70%",
-      "live"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "<10%",
-      "live"
-    ],
-    [
-      "ice_hockey",
+      "basketball",
       "hc",
       "客",
       "55-65%",
       "live"
     ],
     [
-      "volleyball",
-      "hc",
-      "客",
-      "60-80%",
+      "football",
+      "1x2",
+      "主",
+      "<10%",
       "live"
     ],
     [
       "basketball",
       "1x2",
       "客",
-      "<45%",
-      "live"
+      ">75%",
+      "early"
     ],
     [
       "football",
       "hc",
-      "客",
-      "30-40%",
+      "主",
+      "60-70%",
+      "live"
+    ],
+    [
+      "football",
+      "ht_ou",
+      "大",
+      ">70%",
+      "live"
+    ],
+    [
+      "football",
+      "ht_ou",
+      "小",
+      ">70%",
+      "live"
+    ],
+    [
+      "tennis",
+      "ou",
+      "小",
+      "40-60%",
+      "live"
+    ],
+    [
+      "football",
+      "1x2",
+      "主",
+      "<10%",
+      "early"
+    ],
+    [
+      "volleyball",
+      "ou",
+      "小",
+      "60-80%",
       "live"
     ],
     [
@@ -344,24 +302,31 @@
       "live"
     ],
     [
-      "tennis",
+      "basketball",
       "hc",
-      "客",
-      "60-80%",
-      "early"
-    ],
-    [
-      "football",
-      "hc",
-      "客",
-      "60-70%",
+      "主",
+      "45-55%",
       "live"
     ],
     [
       "football",
-      "ou",
-      "小",
-      "50-55%",
+      "ht_ou",
+      "大",
+      "30-40%",
+      "live"
+    ],
+    [
+      "football",
+      "1x2",
+      "主",
+      "10-20%",
+      "live"
+    ],
+    [
+      "basketball",
+      "hc",
+      "主",
+      "65-75%",
       "live"
     ],
     [
@@ -373,16 +338,205 @@
     ],
     [
       "football",
+      "ou",
+      "大",
+      "10-20%",
+      "live"
+    ],
+    [
+      "basketball",
+      "ou",
+      "大",
+      "45-55%",
+      "live"
+    ],
+    [
+      "football",
       "ht_ou",
+      "大",
+      "60-70%",
+      "live"
+    ],
+    [
+      "football",
+      "ht_ou",
+      "大",
+      "40-50%",
+      "live"
+    ],
+    [
+      "basketball",
+      "hc",
+      "客",
+      "45-55%",
+      "live"
+    ],
+    [
+      "tennis",
+      "hc",
+      "客",
+      "60-80%",
+      "early"
+    ],
+    [
+      "basketball",
+      "hc",
+      "主",
+      "*",
+      "early"
+    ],
+    [
+      "football",
+      "hc",
+      "客",
+      "60-70%",
+      "live"
+    ],
+    [
+      "volleyball",
+      "hc",
+      "客",
+      "60-80%",
+      "live"
+    ],
+    [
+      "football",
+      "ht_ou",
+      "大",
+      "50-55%",
+      "live"
+    ],
+    [
+      "football",
+      "ou",
+      "小",
+      ">70%",
+      "live"
+    ],
+    [
+      "football",
+      "ou",
+      "大",
+      "40-50%",
+      "live"
+    ],
+    [
+      "football",
+      "ou",
       "大",
       "20-30%",
       "live"
     ],
     [
       "basketball",
+      "1x2",
+      "客",
+      "<45%",
+      "live"
+    ],
+    [
+      "tennis",
+      "ou",
+      "小",
+      "60-80%",
+      "live"
+    ],
+    [
+      "football",
+      "ht_ou",
+      "大",
+      "20-30%",
+      "live"
+    ],
+    [
+      "ice_hockey",
+      "hc",
+      "客",
+      "55-65%",
+      "live"
+    ],
+    [
+      "tennis",
+      "hc",
+      "主",
+      "*",
+      "early"
+    ],
+    [
+      "ice_hockey",
+      "ou",
+      "大",
+      "*",
+      "early"
+    ],
+    [
+      "ice_hockey",
+      "ou",
+      "小",
+      "45-55%",
+      "live"
+    ],
+    [
+      "football",
+      "hc",
+      "客",
+      "30-40%",
+      "live"
+    ],
+    [
+      "tennis",
+      "ou",
+      "大",
+      "60-80%",
+      "live"
+    ],
+    [
+      "basketball",
+      "ou",
+      "大",
+      "55-65%",
+      "live"
+    ],
+    [
+      "football",
+      "ou",
+      "小",
+      "40-50%",
+      "live"
+    ],
+    [
+      "football",
+      "ou",
+      "小",
+      "50-55%",
+      "live"
+    ],
+    [
+      "tennis",
+      "hc",
+      "主",
+      "60-80%",
+      "early"
+    ],
+    [
+      "basketball",
       "hc",
       "主",
       "55-65%",
+      "live"
+    ],
+    [
+      "football",
+      "ou",
+      "小",
+      "55-60%",
+      "live"
+    ],
+    [
+      "football",
+      "hc",
+      "客",
+      "50-55%",
       "live"
     ],
     [
@@ -393,129 +547,10 @@
       "live"
     ],
     [
-      "basketball",
-      "1x2",
-      "客",
-      ">75%",
-      "early"
-    ],
-    [
-      "ice_hockey",
-      "ou",
-      "大",
-      "*",
-      "early"
-    ],
-    [
-      "basketball",
-      "hc",
-      "主",
-      "65-75%",
-      "live"
-    ],
-    [
-      "tennis",
-      "ou",
-      "大",
-      "60-80%",
-      "live"
-    ],
-    [
-      "basketball",
-      "hc",
-      "主",
-      "*",
-      "early"
-    ],
-    [
-      "basketball",
-      "hc",
-      "客",
-      "55-65%",
-      "live"
-    ],
-    [
-      "basketball",
-      "hc",
-      "客",
-      "45-55%",
-      "live"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "大",
-      "40-50%",
-      "live"
-    ],
-    [
-      "football",
-      "ou",
-      "小",
-      "40-50%",
-      "live"
-    ],
-    [
-      "ice_hockey",
-      "ou",
-      "小",
-      "45-55%",
-      "live"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "10-20%",
-      "live"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "大",
-      "60-70%",
-      "live"
-    ],
-    [
-      "tennis",
-      "ou",
-      "小",
-      "40-60%",
-      "live"
-    ],
-    [
       "football",
       "ht_ou",
       "小",
       "60-70%",
-      "live"
-    ],
-    [
-      "tennis",
-      "ou",
-      "小",
-      "60-80%",
-      "live"
-    ],
-    [
-      "tennis",
-      "hc",
-      "主",
-      "*",
-      "early"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "大",
-      "55-60%",
-      "live"
-    ],
-    [
-      "football",
-      "ht_ou",
-      "大",
-      "50-55%",
       "live"
     ],
     [
@@ -1027,6 +1062,13 @@
     [
       "basketball",
       "1x2",
+      "主",
+      "65-75%",
+      "live"
+    ],
+    [
+      "basketball",
+      "1x2",
       "客",
       "45-55%",
       "live"
@@ -1043,20 +1085,6 @@
       "hc",
       "客",
       "65-75%",
-      "live"
-    ],
-    [
-      "basketball",
-      "ou",
-      "大",
-      "55-65%",
-      "live"
-    ],
-    [
-      "basketball",
-      "ou",
-      "小",
-      "45-55%",
       "live"
     ],
     [
@@ -1085,6 +1113,13 @@
       "1x2",
       "客",
       "<10%",
+      "live"
+    ],
+    [
+      "football",
+      "1x2",
+      "客",
+      ">70%",
       "live"
     ],
     [
@@ -1203,7 +1238,21 @@
       "ice_hockey",
       "1x2",
       "主",
+      "65-75%",
+      "live"
+    ],
+    [
+      "ice_hockey",
+      "1x2",
+      "主",
       "<45%",
+      "live"
+    ],
+    [
+      "ice_hockey",
+      "1x2",
+      "主",
+      ">75%",
       "live"
     ],
     [
@@ -1263,6 +1312,27 @@
       "live"
     ],
     [
+      "ice_hockey",
+      "ou",
+      "小",
+      "65-75%",
+      "live"
+    ],
+    [
+      "ice_hockey",
+      "ou",
+      "小",
+      "<45%",
+      "live"
+    ],
+    [
+      "tennis",
+      "1x2",
+      "主",
+      "20-40%",
+      "live"
+    ],
+    [
       "tennis",
       "1x2",
       "主",
@@ -1285,6 +1355,20 @@
     ],
     [
       "tennis",
+      "1x2",
+      "客",
+      "40-60%",
+      "live"
+    ],
+    [
+      "tennis",
+      "1x2",
+      "客",
+      "60-80%",
+      "live"
+    ],
+    [
+      "tennis",
       "hc_games",
       "客",
       "60-80%",
@@ -1341,8 +1425,15 @@
     ],
     [
       "football",
-      "ht",
+      "hc",
       "客",
+      "60-70%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "12",
       "40-50%",
       "early"
     ],
@@ -1350,119 +1441,14 @@
       "basketball",
       "ou",
       "大",
-      "*",
-      "live"
-    ],
-    [
-      "football",
-      "hc",
-      "主",
-      "55-60%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "12",
-      "10-20%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "X2",
-      "50-55%",
-      "early"
-    ],
-    [
-      "football",
-      "ht",
-      "客",
-      "50-55%",
-      "early"
-    ],
-    [
-      "tennis",
-      "hc_games",
-      "主",
-      "*",
-      "live"
-    ],
-    [
-      "ice_hockey",
-      "ou",
-      "大",
       "55-65%",
-      "live"
-    ],
-    [
-      "tennis",
-      "1x2",
-      "客",
-      "*",
-      "live"
+      "early"
     ],
     [
       "basketball",
       "ou",
       "小",
       "45-55%",
-      "early"
-    ],
-    [
-      "basketball",
-      "1x2",
-      "客",
-      "*",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "10-20%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "12",
-      "50-55%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "12",
-      "55-60%",
-      "early"
-    ],
-    [
-      "football",
-      "ht",
-      "主",
-      "60-70%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "平",
-      "55-60%",
-      "early"
-    ],
-    [
-      "football",
-      "ou",
-      "大",
-      "50-55%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "X2",
-      "20-30%",
       "early"
     ],
     [
@@ -1473,87 +1459,45 @@
       "early"
     ],
     [
-      "basketball",
-      "1x2",
-      "客",
-      "<45%",
-      "early"
-    ],
-    [
       "football",
-      "ht",
-      "主",
+      "1x2",
+      "平",
       ">70%",
       "early"
     ],
     [
       "football",
-      "1x2",
-      "平",
+      "ht",
+      "客",
       "10-20%",
       "early"
+    ],
+    [
+      "football",
+      "dc",
+      "12",
+      "10-20%",
+      "early"
+    ],
+    [
+      "football",
+      "ou",
+      "小",
+      "60-70%",
+      "early"
+    ],
+    [
+      "tennis",
+      "hc_games",
+      "主",
+      "*",
+      "live"
     ],
     [
       "football",
       "ht",
       "主",
       "*",
-      "early"
-    ],
-    [
-      "ice_hockey",
-      "1x2",
-      "客",
-      "<45%",
-      "live"
-    ],
-    [
-      "football",
-      "dc",
-      "1X",
-      "50-55%",
-      "early"
-    ],
-    [
-      "football",
-      "hc",
-      "客",
-      "55-60%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "X2",
-      "40-50%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "客",
-      "55-60%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "X2",
-      "60-70%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "客",
-      "60-70%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "X2",
-      "10-20%",
       "early"
     ],
     [
@@ -1565,65 +1509,79 @@
     ],
     [
       "football",
-      "dc",
-      "1X",
-      ">70%",
-      "live"
-    ],
-    [
-      "tennis",
-      "1x2",
-      "主",
-      "20-40%",
-      "live"
-    ],
-    [
-      "football",
-      "hc",
+      "ht",
       "客",
-      "*",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "1X",
       "40-50%",
       "early"
     ],
     [
+      "basketball",
+      "ou",
+      "小",
+      "55-65%",
+      "early"
+    ],
+    [
       "football",
-      "hc",
+      "ht",
       "客",
+      "50-55%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "客",
+      "20-30%",
+      "early"
+    ],
+    [
+      "football",
+      "ht",
+      "主",
       "60-70%",
       "early"
     ],
     [
       "basketball",
       "hc",
-      "主",
+      "客",
       "55-65%",
       "early"
     ],
     [
-      "football",
-      "dc",
-      "12",
-      "30-40%",
-      "early"
-    ],
-    [
-      "football",
+      "ice_hockey",
       "ou",
-      "小",
+      "大",
+      "55-65%",
+      "live"
+    ],
+    [
+      "tennis",
+      "1x2",
+      "主",
       "*",
+      "live"
+    ],
+    [
+      "tennis",
+      "hc_games",
+      "客",
+      "40-60%",
+      "live"
+    ],
+    [
+      "football",
+      "dc",
+      "1X",
+      "50-55%",
       "early"
     ],
     [
       "football",
       "dc",
-      "12",
-      "20-30%",
+      "1X",
+      "10-20%",
       "early"
     ],
     [
@@ -1634,73 +1592,17 @@
       "early"
     ],
     [
-      "tennis",
-      "1x2",
-      "主",
-      "*",
-      "live"
-    ],
-    [
       "football",
       "1x2",
       "平",
-      "60-70%",
+      "55-60%",
       "early"
     ],
     [
       "football",
-      "dc",
-      "12",
-      "40-50%",
-      "early"
-    ],
-    [
-      "basketball",
-      "ou",
-      "小",
-      "55-65%",
-      "early"
-    ],
-    [
-      "football",
-      "ou",
-      "小",
-      ">70%",
-      "live"
-    ],
-    [
-      "ice_hockey",
-      "ou",
-      "大",
-      "55-65%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "平",
-      "<10%",
-      "early"
-    ],
-    [
-      "basketball",
-      "ou",
-      "大",
-      "45-55%",
-      "early"
-    ],
-    [
-      "football",
-      "ht",
-      "主",
-      "40-50%",
-      "early"
-    ],
-    [
-      "basketball",
       "hc",
       "客",
-      "55-65%",
+      "*",
       "early"
     ],
     [
@@ -1712,37 +1614,72 @@
     ],
     [
       "football",
-      "1x2",
-      "平",
-      ">70%",
-      "early"
-    ],
-    [
-      "football",
-      "hc",
+      "ht",
       "主",
-      ">70%",
-      "live"
-    ],
-    [
-      "football",
-      "dc",
-      "1X",
       "20-30%",
       "early"
     ],
     [
       "football",
+      "hc",
+      "客",
+      "40-50%",
+      "live"
+    ],
+    [
+      "football",
       "dc",
-      "X2",
-      "30-40%",
+      "12",
+      "20-30%",
       "early"
     ],
     [
       "football",
       "ht",
       "主",
-      "20-30%",
+      ">70%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "主",
+      "10-20%",
+      "early"
+    ],
+    [
+      "football",
+      "ht",
+      "主",
+      "40-50%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "1X",
+      "40-50%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "12",
+      "55-60%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "12",
+      "30-40%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "X2",
+      "50-55%",
       "early"
     ],
     [
@@ -1751,34 +1688,6 @@
       "客",
       "50-55%",
       "early"
-    ],
-    [
-      "football",
-      "ou",
-      "大",
-      "55-60%",
-      "early"
-    ],
-    [
-      "football",
-      "dc",
-      "1X",
-      "<10%",
-      "early"
-    ],
-    [
-      "football",
-      "1x2",
-      "客",
-      "20-30%",
-      "early"
-    ],
-    [
-      "tennis",
-      "hc_games",
-      "客",
-      "40-60%",
-      "live"
     ],
     [
       "basketball",
@@ -1788,10 +1697,122 @@
       "early"
     ],
     [
+      "ice_hockey",
+      "ou",
+      "大",
+      "45-55%",
+      "live"
+    ],
+    [
+      "football",
+      "dc",
+      "X2",
+      "60-70%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "客",
+      "60-70%",
+      "early"
+    ],
+    [
+      "ice_hockey",
+      "ou",
+      "大",
+      "55-65%",
+      "early"
+    ],
+    [
+      "football",
+      "hc",
+      "主",
+      ">70%",
+      "live"
+    ],
+    [
+      "football",
+      "dc",
+      "X2",
+      "40-50%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "1X",
+      "<10%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "主",
+      "*",
+      "live"
+    ],
+    [
+      "basketball",
+      "ou",
+      "大",
+      "45-55%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "1X",
+      "20-30%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "平",
+      "10-20%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "1X",
+      ">70%",
+      "live"
+    ],
+    [
+      "football",
+      "1x2",
+      "平",
+      "<10%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
+      "平",
+      "60-70%",
+      "early"
+    ],
+    [
       "football",
       "dc",
       "12",
-      "60-70%",
+      "50-55%",
+      "early"
+    ],
+    [
+      "football",
+      "hc",
+      "主",
+      "55-60%",
+      "early"
+    ],
+    [
+      "football",
+      "ou",
+      "大",
+      "55-60%",
       "early"
     ],
     [
@@ -1803,16 +1824,72 @@
     ],
     [
       "football",
-      "hc",
-      "客",
-      "40-50%",
+      "ou",
+      "大",
+      "50-55%",
+      "early"
+    ],
+    [
+      "basketball",
+      "ou",
+      "大",
+      "*",
       "live"
     ],
     [
       "football",
-      "ht",
+      "ou",
+      "小",
+      "*",
+      "early"
+    ],
+    [
+      "football",
+      "hc",
+      "客",
+      "55-60%",
+      "early"
+    ],
+    [
+      "basketball",
+      "1x2",
+      "客",
+      "*",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
       "客",
       "10-20%",
+      "live"
+    ],
+    [
+      "football",
+      "dc",
+      "X2",
+      "10-20%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "X2",
+      "20-30%",
+      "early"
+    ],
+    [
+      "ice_hockey",
+      "1x2",
+      "客",
+      "<45%",
+      "live"
+    ],
+    [
+      "basketball",
+      "1x2",
+      "客",
+      "<45%",
       "early"
     ],
     [
@@ -1825,57 +1902,50 @@
     [
       "football",
       "1x2",
+      "客",
+      "55-60%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "X2",
+      "30-40%",
+      "early"
+    ],
+    [
+      "football",
+      "1x2",
       "平",
       "50-55%",
       "early"
     ],
     [
-      "basketball",
-      "ou",
-      "大",
-      "55-65%",
-      "early"
-    ],
-    [
-      "football",
-      "ou",
-      "小",
-      "60-70%",
-      "early"
-    ],
-    [
-      "ice_hockey",
-      "ou",
-      "大",
-      "45-55%",
-      "live"
-    ],
-    [
-      "football",
-      "1x2",
-      "主",
-      "*",
-      "live"
-    ],
-    [
-      "football",
+      "tennis",
       "1x2",
       "客",
-      "10-20%",
+      "*",
       "live"
-    ],
-    [
-      "football",
-      "dc",
-      "1X",
-      "10-20%",
-      "early"
     ],
     [
       "football",
       "dc",
       "1X",
       "30-40%",
+      "early"
+    ],
+    [
+      "football",
+      "dc",
+      "12",
+      "60-70%",
+      "early"
+    ],
+    [
+      "basketball",
+      "hc",
+      "主",
+      "55-65%",
       "early"
     ]
   ],
@@ -2118,54 +2188,57 @@
     ]
   ],
   "observe_release_caps": {
-    "basketball|hc|主|45-55%|live": 150,
-    "football|ou|小|55-60%|live": 30,
-    "football|ht_ou|大|30-40%|live": 150,
-    "football|hc|主|60-70%|live": 150,
-    "basketball|ou|大|45-55%|live": 30,
-    "football|ou|大|>70%|live": 30,
-    "tennis|hc|客|*|early": 150,
-    "tennis|hc|主|60-80%|early": 80,
-    "football|ou|大|10-20%|live": 150,
-    "football|hc|客|50-55%|live": 30,
-    "football|1x2|主|<10%|early": 30,
-    "football|ou|大|40-50%|live": 150,
+    "basketball|ou|小|45-55%|live": 150,
     "football|hc|客|>70%|live": 30,
-    "football|ht_ou|大|>70%|live": 30,
-    "volleyball|ou|小|60-80%|live": 30,
-    "football|ou|大|20-30%|live": 30,
-    "football|ht_ou|小|>70%|live": 150,
-    "football|1x2|主|<10%|live": 150,
-    "ice_hockey|hc|客|55-65%|live": 30,
-    "volleyball|hc|客|60-80%|live": 30,
-    "basketball|1x2|客|<45%|live": 150,
-    "football|hc|客|30-40%|live": 30,
-    "football|ou|大|30-40%|live": 150,
-    "tennis|hc|客|60-80%|early": 100,
-    "football|hc|客|60-70%|live": 30,
-    "football|ou|小|50-55%|live": 150,
-    "football|ht_hc|主|*|early": 150,
-    "football|ht_ou|大|20-30%|live": 150,
-    "basketball|hc|主|55-65%|live": 30,
-    "volleyball|hc|客|40-60%|live": 30,
-    "basketball|1x2|客|>75%|early": 30,
-    "ice_hockey|ou|大|*|early": 150,
-    "basketball|hc|主|65-75%|live": 150,
-    "tennis|ou|大|60-80%|live": 150,
-    "basketball|hc|主|*|early": 100,
-    "basketball|hc|客|55-65%|live": 150,
-    "basketball|hc|客|45-55%|live": 150,
-    "football|ht_ou|大|40-50%|live": 30,
-    "football|ou|小|40-50%|live": 150,
-    "ice_hockey|ou|小|45-55%|live": 40,
-    "football|1x2|主|10-20%|live": 150,
-    "football|ht_ou|大|60-70%|live": 30,
-    "tennis|ou|小|40-60%|live": 40,
-    "football|ht_ou|小|60-70%|live": 150,
-    "tennis|ou|小|60-80%|live": 150,
-    "tennis|hc|主|*|early": 300,
+    "football|ou|大|>70%|live": 30,
     "football|ht_ou|大|55-60%|live": 150,
+    "tennis|hc|客|*|early": 150,
+    "basketball|hc|客|55-65%|live": 150,
+    "football|1x2|主|<10%|live": 150,
+    "basketball|1x2|客|>75%|early": 30,
+    "football|hc|主|60-70%|live": 150,
+    "football|ht_ou|大|>70%|live": 30,
+    "football|ht_ou|小|>70%|live": 150,
+    "tennis|ou|小|40-60%|live": 40,
+    "football|1x2|主|<10%|early": 30,
+    "volleyball|ou|小|60-80%|live": 30,
+    "football|ou|大|30-40%|live": 150,
+    "basketball|hc|主|45-55%|live": 150,
+    "football|ht_ou|大|30-40%|live": 150,
+    "football|1x2|主|10-20%|live": 150,
+    "basketball|hc|主|65-75%|live": 150,
+    "football|ht_hc|主|*|early": 150,
+    "football|ou|大|10-20%|live": 150,
+    "basketball|ou|大|45-55%|live": 30,
+    "football|ht_ou|大|60-70%|live": 30,
+    "football|ht_ou|大|40-50%|live": 30,
+    "basketball|hc|客|45-55%|live": 150,
+    "tennis|hc|客|60-80%|early": 100,
+    "basketball|hc|主|*|early": 100,
+    "football|hc|客|60-70%|live": 30,
+    "volleyball|hc|客|60-80%|live": 30,
     "football|ht_ou|大|50-55%|live": 150,
+    "football|ou|小|>70%|live": 150,
+    "football|ou|大|40-50%|live": 150,
+    "football|ou|大|20-30%|live": 30,
+    "basketball|1x2|客|<45%|live": 150,
+    "tennis|ou|小|60-80%|live": 150,
+    "football|ht_ou|大|20-30%|live": 150,
+    "ice_hockey|hc|客|55-65%|live": 30,
+    "tennis|hc|主|*|early": 300,
+    "ice_hockey|ou|大|*|early": 150,
+    "ice_hockey|ou|小|45-55%|live": 40,
+    "football|hc|客|30-40%|live": 30,
+    "tennis|ou|大|60-80%|live": 150,
+    "basketball|ou|大|55-65%|live": 150,
+    "football|ou|小|40-50%|live": 150,
+    "football|ou|小|50-55%|live": 150,
+    "tennis|hc|主|60-80%|early": 80,
+    "basketball|hc|主|55-65%|live": 30,
+    "football|ou|小|55-60%|live": 30,
+    "football|hc|客|50-55%|live": 30,
+    "volleyball|hc|客|40-60%|live": 30,
+    "football|ht_ou|小|60-70%|live": 150,
     "football|dc|X2|55-60%|early": 70,
     "football|dc|1X|>70%|early": 70,
     "basketball|1x2|主|*|early": 300,
@@ -2396,18 +2469,25 @@
   "direction_window_released": [],
   "observe_real_paper_gap": [
     {
-      "cell": "football|ou|小|55-60%|live",
-      "real_n": 38,
-      "real_winrate": 50.0,
-      "paper_winrate": 100.0,
-      "gap_pp": -50.0
+      "cell": "football|ou|大|60-70%|live",
+      "real_n": 22,
+      "real_winrate": 40.9,
+      "paper_winrate": 85.7,
+      "gap_pp": -44.8
     },
     {
       "cell": "football|hc|客|50-55%|live",
-      "real_n": 50,
-      "real_winrate": 34.0,
+      "real_n": 49,
+      "real_winrate": 32.7,
       "paper_winrate": 75.0,
-      "gap_pp": -41.0
+      "gap_pp": -42.3
+    },
+    {
+      "cell": "football|ou|大|50-55%|live",
+      "real_n": 324,
+      "real_winrate": 36.7,
+      "paper_winrate": 58.9,
+      "gap_pp": -22.2
     },
     {
       "cell": "football|1x2|主|50-55%|early",
@@ -2417,18 +2497,25 @@
       "gap_pp": -21.9
     },
     {
-      "cell": "football|ou|大|50-55%|live",
-      "real_n": 326,
-      "real_winrate": 36.5,
-      "paper_winrate": 54.5,
-      "gap_pp": -18.0
+      "cell": "football|ou|大|55-60%|live",
+      "real_n": 37,
+      "real_winrate": 51.4,
+      "paper_winrate": 68.4,
+      "gap_pp": -17.1
     },
     {
-      "cell": "ice_hockey|ou|小|45-55%|live",
-      "real_n": 69,
-      "real_winrate": 58.0,
+      "cell": "football|hc|主|60-70%|live",
+      "real_n": 22,
+      "real_winrate": 59.1,
       "paper_winrate": 75.0,
-      "gap_pp": -17.0
+      "gap_pp": -15.9
+    },
+    {
+      "cell": "football|hc|主|55-60%|live",
+      "real_n": 88,
+      "real_winrate": 58.0,
+      "paper_winrate": 71.4,
+      "gap_pp": -13.5
     },
     {
       "cell": "football|hc|主|50-55%|early",
@@ -2438,32 +2525,18 @@
       "gap_pp": -11.7
     },
     {
-      "cell": "football|ou|大|60-70%|live",
-      "real_n": 22,
-      "real_winrate": 40.9,
+      "cell": "ice_hockey|ou|小|45-55%|live",
+      "real_n": 69,
+      "real_winrate": 58.0,
+      "paper_winrate": 66.7,
+      "gap_pp": -8.7
+    },
+    {
+      "cell": "football|ou|小|50-55%|live",
+      "real_n": 133,
+      "real_winrate": 43.6,
       "paper_winrate": 50.0,
-      "gap_pp": -9.1
-    },
-    {
-      "cell": "football|hc|主|60-70%|live",
-      "real_n": 22,
-      "real_winrate": 59.1,
-      "paper_winrate": 66.7,
-      "gap_pp": -7.6
-    },
-    {
-      "cell": "football|ou|小|60-70%|live",
-      "real_n": 27,
-      "real_winrate": 59.3,
-      "paper_winrate": 66.7,
-      "gap_pp": -7.4
-    },
-    {
-      "cell": "football|ou|大|55-60%|live",
-      "real_n": 37,
-      "real_winrate": 51.4,
-      "paper_winrate": 57.1,
-      "gap_pp": -5.8
+      "gap_pp": -6.4
     },
     {
       "cell": "football|ou|小|40-50%|live",
@@ -2473,18 +2546,25 @@
       "gap_pp": -3.8
     },
     {
-      "cell": "football|ou|大|40-50%|live",
-      "real_n": 113,
-      "real_winrate": 50.4,
-      "paper_winrate": 52.5,
-      "gap_pp": -2.1
-    },
-    {
       "cell": "football|ou|大|30-40%|live",
       "real_n": 38,
       "real_winrate": 31.6,
       "paper_winrate": 33.3,
       "gap_pp": -1.8
+    },
+    {
+      "cell": "football|ou|大|40-50%|live",
+      "real_n": 113,
+      "real_winrate": 50.4,
+      "paper_winrate": 50.7,
+      "gap_pp": -0.3
+    },
+    {
+      "cell": "football|ou|小|55-60%|live",
+      "real_n": 38,
+      "real_winrate": 50.0,
+      "paper_winrate": 50.0,
+      "gap_pp": 0.0
     },
     {
       "cell": "football|ou|大|50-55%|early",
@@ -2494,6 +2574,13 @@
       "gap_pp": 2.9
     },
     {
+      "cell": "football|hc|主|40-50%|live",
+      "real_n": 113,
+      "real_winrate": 39.8,
+      "paper_winrate": 36.0,
+      "gap_pp": 3.8
+    },
+    {
       "cell": "football|1x2|平|20-30%|early",
       "real_n": 20,
       "real_winrate": 25.0,
@@ -2501,53 +2588,39 @@
       "gap_pp": 6.6
     },
     {
-      "cell": "football|hc|主|40-50%|live",
-      "real_n": 115,
-      "real_winrate": 40.0,
-      "paper_winrate": 33.3,
-      "gap_pp": 6.7
-    },
-    {
       "cell": "football|1x2|平|30-40%|early",
-      "real_n": 111,
-      "real_winrate": 27.9,
+      "real_n": 113,
+      "real_winrate": 27.4,
       "paper_winrate": 20.6,
-      "gap_pp": 7.3
+      "gap_pp": 6.8
     },
     {
-      "cell": "ice_hockey|ou|大|55-65%|live",
-      "real_n": 32,
-      "real_winrate": 40.6,
-      "paper_winrate": 33.3,
-      "gap_pp": 7.3
+      "cell": "football|ou|小|60-70%|live",
+      "real_n": 26,
+      "real_winrate": 57.7,
+      "paper_winrate": 50.0,
+      "gap_pp": 7.7
     },
     {
       "cell": "basketball|hc|客|55-65%|early",
       "real_n": 25,
       "real_winrate": 64.0,
-      "paper_winrate": 55.5,
-      "gap_pp": 8.5
-    },
-    {
-      "cell": "football|hc|主|55-60%|live",
-      "real_n": 88,
-      "real_winrate": 59.1,
-      "paper_winrate": 50.0,
-      "gap_pp": 9.1
+      "paper_winrate": 55.8,
+      "gap_pp": 8.2
     },
     {
       "cell": "football|hc|主|55-60%|early",
       "real_n": 44,
       "real_winrate": 61.4,
-      "paper_winrate": 51.9,
-      "gap_pp": 9.5
+      "paper_winrate": 52.5,
+      "gap_pp": 8.9
     },
     {
-      "cell": "football|hc|主|50-55%|live",
-      "real_n": 312,
-      "real_winrate": 47.8,
-      "paper_winrate": 33.3,
-      "gap_pp": 14.4
+      "cell": "ice_hockey|ou|大|55-65%|live",
+      "real_n": 32,
+      "real_winrate": 40.6,
+      "paper_winrate": 25.0,
+      "gap_pp": 15.6
     },
     {
       "cell": "football|hc|主|60-70%|early",
@@ -2555,6 +2628,13 @@
       "real_winrate": 58.3,
       "paper_winrate": 38.9,
       "gap_pp": 19.4
+    },
+    {
+      "cell": "football|hc|主|50-55%|live",
+      "real_n": 311,
+      "real_winrate": 47.6,
+      "paper_winrate": 23.1,
+      "gap_pp": 24.5
     },
     {
       "cell": "football|ou|大|20-30%|live",
@@ -2565,24 +2645,17 @@
     },
     {
       "cell": "football|1x2|平|30-40%|live",
-      "real_n": 29,
-      "real_winrate": 31.0,
+      "real_n": 30,
+      "real_winrate": 30.0,
       "paper_winrate": 0.0,
-      "gap_pp": 31.0
+      "gap_pp": 30.0
     },
     {
       "cell": "ice_hockey|ou|大|45-55%|early",
       "real_n": 21,
       "real_winrate": 57.1,
-      "paper_winrate": 19.0,
-      "gap_pp": 38.1
-    },
-    {
-      "cell": "football|ou|小|50-55%|live",
-      "real_n": 133,
-      "real_winrate": 43.6,
-      "paper_winrate": 0.0,
-      "gap_pp": 43.6
+      "paper_winrate": 18.8,
+      "gap_pp": 38.3
     }
   ],
   "observe_calibration": [],

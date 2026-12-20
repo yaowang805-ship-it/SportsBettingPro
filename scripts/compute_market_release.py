@@ -204,7 +204,7 @@ MANUAL_OBSERVE_RELEASE = {
     "basketball|1x2|客|<45%|live", "basketball|hc|主|*|early", "basketball|hc|主|45-55%|live",
     "basketball|hc|主|55-65%|live", "basketball|hc|主|65-75%|live", "basketball|hc|客|45-55%|live",
     "basketball|hc|客|55-65%|live",
-    "basketball|ou|大|45-55%|live",
+    "basketball|ou|大|45-55%|live", "basketball|ou|大|55-65%|live",
     "football|1x2|主|10-20%|live",
     "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
     "football|hc|主|50-55%|live",
@@ -217,7 +217,7 @@ MANUAL_OBSERVE_RELEASE = {
     "football|ou|大|10-20%|live", "football|ou|大|20-30%|live",
     "football|ou|大|30-40%|live", "football|ou|大|40-50%|live",
     "football|ou|大|>70%|live",
-    "football|ou|小|40-50%|live", "football|ou|小|50-55%|live",
+    "football|ou|小|40-50%|live", "football|ou|小|50-55%|live", "football|ou|小|>70%|live",
     "football|ou|小|55-60%|live",
     "ice_hockey|hc|客|55-65%|live", "ice_hockey|ou|大|*|early",
     "ice_hockey|ou|小|45-55%|live", "tennis|hc|主|*|early",
@@ -479,7 +479,6 @@ MANUAL_OBSERVE_BLOCK = {
     # 2026-12-13 10天实盘出血格撤回(移出 MANUAL_OBSERVE_RELEASE):
     "football|ou|大|50-55%|live",       # -6.7% n196 -826 (最大出血)
     "football|hc|主|40-50%|live",       # -17.2% n65 -335
-    "basketball|ou|大|55-65%|live",     # -13.6% n30 -301
     "basketball|ou|小|55-65%|live",     # -2.9% n87 -168
     "football|1x2|主|20-30%|live",      # -46.1% n15 -235
     # 2026-12-15 撤回: 足球让球主胜方向 12-12 后系统性转负(12-13~14: -326/-269)
@@ -489,7 +488,6 @@ MANUAL_OBSERVE_BLOCK = {
     "football|ou|大|55-60%|live",       # -11.8% n28
     "football|ou|大|60-70%|live",       # -10.8% n33
     "tennis|ou|大|40-60%|live",         # -7.9% n56
-    "football|ou|小|>70%|live",         # -7.5% n30
     # 2026-12-15 CLV+BBCLV双负撤回(早盘):
     "basketball|hc|主|55-65%|early",    # CLV-3.4%/BB-0.4%
     "basketball|ou|小|55-65%|early",    # CLV-2.2%/BB-0.9%
