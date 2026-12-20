@@ -67273,9 +67273,9 @@
   "spread": null,
   "bb_ts": 1797773743.207009,
   "stake": 20,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -20.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -67283,7 +67283,11 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -9.53
+  "clv": -9.53,
+  "final_score": [
+   2,
+   1
+  ]
  },
  {
   "ts": 1797773858.134507,
