@@ -309,20 +309,24 @@ DOUBLE_POSITIVE_CELLS = {
     "basketball|1x2|主|<45%|early": 30,
     "basketball|1x2|主|45-55%|early": 30,
     "basketball|1x2|客|45-55%|early": 30,
+    "basketball|1x2|客|55-65%|early": 30,
     "basketball|1x2|客|>75%|early": 30,
     "basketball|hc|主|45-55%|early": 30,
     "football|1x2|主|20-30%|early": 30,
     "football|1x2|主|50-55%|early": 80,
     "football|1x2|主|55-60%|early": 30,
+    "football|1x2|主|60-70%|early": 30,
     "football|1x2|主|<10%|early": 30,
     "football|1x2|客|10-20%|early": 30,
     "football|1x2|客|40-50%|early": 30,
+    "football|1x2|客|50-55%|early": 30,
     "football|1x2|客|<10%|early": 30,
     "football|1x2|客|>70%|early": 30,
     "football|1x2|平|20-30%|early": 30,
     "football|1x2|平|30-40%|early": 80,
     "football|1x2|平|40-50%|early": 80,
     "football|hc|主|60-70%|early": 80,
+    "football|hc|主|50-55%|early": 30,
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 80,
     "tennis|1x2|主|20-40%|early": 30,
@@ -357,7 +361,6 @@ MANUAL_OBSERVE_BLOCK = {
     # 2026-11-01 恢复主胜两端(>70%/<10%/10-20%/20-30%)试探释放(加进LIMITED cap50); 中间段30-40%/55-60%/60-70%仍拦。
     "football|1x2|主|30-40%|early",
     "football|1x2|主|55-60%|early",
-    "football|1x2|主|60-70%|early",
     # 2026-10-17 撤篮球大小球大(观察库45-55% n=952 -7.2%负)。
     "basketball|ou|大|45-55%|live",
     # 2026-10-18 结果锚校准撤假溢价(下注时公平价高估, 校准ROI负): 和局 20-30%(-56%)/40-50%(-6.4%)。
@@ -430,7 +433,6 @@ MANUAL_OBSERVE_BLOCK = {
     # 2026-10-26 撤早盘 CLV 负方向(CLV 主判据):
     # 2026-10-27 改桶级: 只放 客30-40%/40-50%(CLV正), 其余桶拦。
     # 2026-11-01 恢复客胜两端(>70%/<10%/10-20%/20-30%)试探释放(加进LIMITED cap50); 中间段50-55%/55-60%/60-70%仍拦。
-    "football|1x2|客|50-55%|early",
     "football|1x2|客|55-60%|early",
     "football|1x2|客|60-70%|early",
     # 2026-10-27 改桶级(dc 超热门): 只放 1X 60-70%/>70%、X2 >70%、12 >70%(实盘ROI正), 其余桶拦。
@@ -481,7 +483,6 @@ MANUAL_OBSERVE_BLOCK = {
     "basketball|ou|小|55-65%|live",     # -2.9% n87 -168
     "football|1x2|主|20-30%|live",      # -46.1% n15 -235
     # 2026-12-15 撤回: 足球让球主胜方向 12-12 后系统性转负(12-13~14: -326/-269)
-    "football|hc|主|50-55%|early",      # 试探格转负 -326 n34
     "football|hc|主|55-60%|early",      # 12-13释放后转负 -269 n19
     "basketball|ou|小|45-55%|early",    # 2026-12-15 中性桶实盘-4.1% 撤回
     # 2026-12-15 撤回: 滚球30天实盘出血格

@@ -1,30 +1,7 @@
 {
-  "balance": 12972.53,
+  "balance": 13022.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_handicap_洛杉矶闪电_旧金山49人_让分主胜(+105)",
-      "sport": "american_football",
-      "league": "NFL 美国职业美式足球",
-      "home_team": "洛杉矶闪电",
-      "away_team": "旧金山49人",
-      "home_cn": "洛杉矶闪电",
-      "away_cn": "旧金山49人",
-      "market": "handicap",
-      "market_type": "让分主胜(+10.5)",
-      "sub_market": "hc",
-      "line": "+10.5",
-      "odds": 1.89,
-      "stake": 50,
-      "model_prob": 0.6288,
-      "ev_pct": 18.84,
-      "pin_odds": 1.5291,
-      "fair_price": 1.5904,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1797556500.0,
-      "created_at": "2026-12-17T01:15:39.793248+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_1x2_杜赫克_艾纳加弗_主胜",
       "sport": "football",
@@ -22639,6 +22616,21 @@
       "home_cn": "林雪平",
       "away_cn": "佐加斯顿",
       "market_type": "小分(4.5)"
+    },
+    {
+      "id": "bb_vs_pin_handicap_洛杉矶闪电_旧金山49人_让分主胜(+105)",
+      "match": "50¥ @ 1.89 (超时作废)",
+      "date": "2026-12-20T01:30:51.242736+00:00",
+      "stake": 50,
+      "odds": 1.89,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "NFL 美国职业美式足球",
+      "sport": "american_football",
+      "home_cn": "洛杉矶闪电",
+      "away_cn": "旧金山49人",
+      "market_type": "让分主胜(+10.5)"
     }
   ],
   "daily_budget": {

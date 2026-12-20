@@ -317,6 +317,8 @@ def auto_bet_flow(opportunities, token=None, domain=None, trigger_ts=None, trigg
     total_latency = 0.0  # 投注总耗时(实际下单 HTTP 时间累加, 2026-10-11 用户要求推送到钉钉)
     _sleep_total = 0.0  # 防风控 sleep 累计(冷却+间隔), 供"总耗时"扣掉(2026-10-19 用户要求只算触发→投注完成)
     _daily_bets, _daily_stake = _load_daily_exposure()  # 2026-10-14 早盘探针日限额
+    # 2026-12-20 相关性限制: 同联赛当日已投≥3场, 后续注额减半(同联赛结果相关, 防分散假象)
+    _league_daily = {}
 
     for opp in opportunities:
         # 匹配用英文(home_bb), 展示用中文(home_cn) —— 英文直配 getList, 中文只给钉钉看
@@ -341,6 +343,14 @@ def auto_bet_flow(opportunities, token=None, domain=None, trigger_ts=None, trigg
             failed.append({"home": disp_home, "away": disp_away,
                            "reason": f"stake<30 不投(¥{stake:.0f})"})
             continue
+        # 2026-12-20 相关性限制: 同联赛当日已投≥3场, 注额减半(防同联赛结果相关的分散假象)
+        _lg = opp.get("league_cn") or opp.get("league", "") or ""
+        if _lg and _league_daily.get(_lg, 0) >= 3:
+            stake = int(round(stake * 0.5 / 10.0) * 10)
+            if stake < 30:
+                failed.append({"home": disp_home, "away": disp_away,
+                               "reason": f"同联赛{_lg}已投≥3场减仓后<30, 放弃"})
+                continue
 
         # 2026-09-06 用户要求: 早盘实盘只投"未开赛", 已开赛(lead<0)的场跳过(与暂停滚球秒级对齐)
         # 2026-10-12 用户要求: 去掉 2h-24h 窗口限制——早盘赔率紧无 EV 机会, 临场<45min 才松,
@@ -542,6 +552,8 @@ def auto_bet_flow(opportunities, token=None, domain=None, trigger_ts=None, trigg
             except Exception:
                 pass
             _daily_bets += 1; _daily_stake += stake
+            if _lg:
+                _league_daily[_lg] = _league_daily.get(_lg, 0) + 1
             _add_daily_exposure(1, stake)  # 2026-10-14 早盘探针日暴露累加
             total_latency += _latency
             _bj = datetime.now(timezone(timedelta(hours=8))).strftime("%H:%M")

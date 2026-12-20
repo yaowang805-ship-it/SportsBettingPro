@@ -155,6 +155,16 @@ def main():
         elif rroi < -5:
             live_fake.append((_cn(sp, sub, dr), r["n"], rroi, wr))
 
+    # 实盘 ROI 200+ 复核(2026-12-20 职业标准): 样本 n≥200 时实盘 ROI 才可信, 负的自动标记撤回
+    roi_200_neg = []
+    for k, r in roi.items():
+        if r["n"] < 200:
+            continue
+        rroi = r["pnl"] / r["stk"] * 100 if r["stk"] else 0
+        if rroi < 0:
+            sp, sub, dr, src = k.split("|")
+            roi_200_neg.append((_cn(sp, sub, dr), src, r["n"], rroi))
+
     true_edge.sort(key=lambda x: -x[2])
     fake_edge.sort(key=lambda x: x[2])
     live_true.sort(key=lambda x: -x[2])
@@ -168,6 +178,7 @@ def main():
         "prematch_fake_edge": [{"cell": t[0], "clv_n": t[1], "clv": round(t[2], 2), "real_n": t[3], "real_roi": round(t[4], 2) if t[4] is not None else None} for t in fake_edge],
         "live_true_edge": [{"cell": t[0], "n": t[1], "roi": round(t[2], 2), "winrate": round(t[3], 1)} for t in live_true],
         "live_fake_edge": [{"cell": t[0], "n": t[1], "roi": round(t[2], 2), "winrate": round(t[3], 1)} for t in live_fake],
+        "roi_200_neg": [{"cell": t[0], "src": t[1], "n": t[2], "roi": round(t[3], 2)} for t in roi_200_neg],
     }
     (DATA / "edge_monitor.json").write_text(json.dumps(out, ensure_ascii=False, indent=2))
 
@@ -189,8 +200,12 @@ def main():
         print("\n滚球假 edge(该撤):")
         for t in live_fake:
             print(f"  {t[0]}: ROI{t[2]:+.1f}%(n{t[1]}) 胜率{t[3]:.0f}%")
+    if roi_200_neg:
+        print("\n🔴🔴 实盘 n≥200 且 ROI<0(自动撤回候选):")
+        for t in roi_200_neg:
+            print(f"  {t[0]}({t[1]}): 实盘ROI{t[3]:+.1f}%(n{t[2]})")
 
-    if args.push and (true_edge or fake_edge or live_true or live_fake):
+    if args.push and (true_edge or fake_edge or live_true or live_fake or roi_200_neg):
         body = f"**每日 edge 监控(近{args.days}天)**\n\n"
         if true_edge:
             body += "🟢 早盘真 edge(该加):\n" + "\n".join(f"- {t[0]}: CLV{t[2]:+.1f}% 实盘{t[4]:+.1f}%" for t in true_edge) + "\n\n"
@@ -199,7 +214,9 @@ def main():
         if live_true:
             body += "🟢 滚球真 edge(该加):\n" + "\n".join(f"- {t[0]}: ROI{t[2]:+.1f}%(n{t[1]})" for t in live_true) + "\n\n"
         if live_fake:
-            body += "🔴 滚球假 edge(该撤):\n" + "\n".join(f"- {t[0]}: ROI{t[2]:+.1f}%(n{t[1]})" for t in live_fake)
+            body += "🔴 滚球假 edge(该撤):\n" + "\n".join(f"- {t[0]}: ROI{t[2]:+.1f}%(n{t[1]})" for t in live_fake) + "\n\n"
+        if roi_200_neg:
+            body += "🔴🔴 实盘 n≥200 且 ROI<0(自动撤回):\n" + "\n".join(f"- {t[0]}({t[1]}): 实盘ROI{t[3]:+.1f}%(n{t[2]})" for t in roi_200_neg)
         from config.settings import send_dingtalk
         send_dingtalk("📊 每日 edge 监控", body)
 
