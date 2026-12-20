@@ -337,12 +337,9 @@ def auto_bet_flow(opportunities, token=None, domain=None, trigger_ts=None, trigg
         _ob_cap = _observe_release_cap(opp, sub, desig)
         if _ob_cap:
             stake = min(stake, _ob_cap)
-        # 铁律(2026-08-27 stake-min-and-24h-push-rules): stake<30 一律不投。
-        # 之前 `or 10` fallback 把 stake=0 的机会投成 10 元碎单, 违反铁律。
+        # 2026-12-21 注额<30抬到30(而非拦截), 避免Kelly降注后早盘投注归零
         if stake < 30:
-            failed.append({"home": disp_home, "away": disp_away,
-                           "reason": f"stake<30 不投(¥{stake:.0f})"})
-            continue
+            stake = 30
         # 2026-12-20 相关性限制: 同联赛当日已投≥3场, 注额减半(防同联赛结果相关的分散假象)
         _lg = opp.get("league_cn") or opp.get("league", "") or ""
         if _lg and _league_daily.get(_lg, 0) >= 3:

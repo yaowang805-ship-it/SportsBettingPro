@@ -2260,9 +2260,7 @@ class SecondLevelMonitor:
             sig["stake_kelly_raw"] = 0.0
             sig["clamp_reason"] = "none"
             return 0
-        # 2026-12-20 edge absorption(职业标准): edge 会在执行前被市场吸收(closing line efficiency),
-        # 保守假设 20% 吸收 → 有效 edge ×0.8。lead-lag 追平162s 即吸收证据。
-        edge = edge * 0.8
+        # 2026-12-21 去掉 edge absorption×0.8: 它和 Kelly 25% 叠加过度降注, 把小球信号注额压到<30被拦
         _kelly_raw = _bankroll() * KELLY_FRACTION * edge / (odds - 1)
         sig["stake_kelly_raw"] = round(_kelly_raw, 2)
         stake = _kelly_raw
@@ -2342,7 +2340,7 @@ class SecondLevelMonitor:
         tag = f"{m['home_cn']} vs {m['away_cn']} {sig['desig']}"
         stake = self._stake_for(sig)
         if stake < MIN_STAKE:
-            return  # EV-Kelly 算出来 < 30, 拦截(铁律)
+            stake = MIN_STAKE  # 2026-12-21 用户要求: 注额<30抬到30(而非拦截), 避免Kelly降注后投注归零
         # 同场同盘口互斥锁(2026-09-19): 同一 match 同一盘口只下一注(防对立方向/多线重复下注)
         if check_sub_market_bet(match_id, sig.get("sub")):
             print(f"  ⏭️ 同场同盘口已投, 跳过 {tag}", flush=True)
