@@ -627,7 +627,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|1x2|客|10-20%|live": 30,
     "football|hc|主|>70%|live": 30,
     "football|hc|客|40-50%|live": 30,
-    "tennis|ou|小|40-60%|live": 40,  # 2026-12-18 渐进加注30→40(四舍五入到10倍数防风控)
+    "tennis|ou|小|40-60%|live": 50,  # 2026-12-21 渐进加注40→50(每次+20%铁律, 四舍五入到10倍数防风控)
     "tennis|ou|小|60-80%|live": 150,  # 2026-12-18 网球小球方向放大(近30天+16.5% n178)
     "football|ou|小|40-50%|live": 150,  # 2026-12-18 足球小球方向放大(近30天+5.5% n254)
     "basketball|1x2|客|55-65%|live": 30,
