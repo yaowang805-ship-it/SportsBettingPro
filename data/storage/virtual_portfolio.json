@@ -1,5 +1,5 @@
 {
-  "balance": 12702.53,
+  "balance": 12672.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1081,6 +1081,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797943500.0,
       "created_at": "2026-12-21T22:41:35.136105+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_班加罗尔_圆玻璃旁遮普_FC_和局",
+      "sport": "football",
+      "league": "印度超级联赛",
+      "home_team": "班加罗尔",
+      "away_team": "圆玻璃旁遮普 FC",
+      "home_cn": "班加罗尔",
+      "away_cn": "圆玻璃旁遮普 FC",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.46,
+      "stake": 30,
+      "model_prob": 0.4151,
+      "ev_pct": 43.63,
+      "pin_odds": 2.29,
+      "fair_price": 2.4089,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797939000.0,
+      "created_at": "2026-12-21T22:44:53.383162+00:00",
       "track_only": false
     }
   ],
@@ -22887,8 +22910,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-22",
-    "used": 60.0,
-    "bets": 2
+    "used": 90.0,
+    "bets": 3
   },
   "updated": null
 }
