@@ -96156,7 +96156,8 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": 0.0
+  "clv": 0.0,
+  "_not_found": 1
  },
  {
   "ts": 1797847692.863966,
@@ -97601,8 +97602,41 @@
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 127.2,
+  "clv": -5.41
+ },
+ {
+  "ts": 1797854294.516434,
+  "match_id": 5747291,
+  "market_id": 155933952,
+  "option_type": 5,
+  "sport": 3,
+  "home": "四川丰谷酒业",
+  "away": "广东东阳光",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 174.5,
+  "bsc": [
+   17,
+   24
+  ],
+  "bb_odds": 2,
+  "fair": 2.0273,
+  "ev": 3.56,
+  "spread": null,
+  "bb_ts": 1797854293.2315688,
+  "stake": 20,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 11.65
  }
 ]
