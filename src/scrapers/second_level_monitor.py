@@ -1995,6 +1995,14 @@ class SecondLevelMonitor:
                 record_global_bet()
             from src.betting.bb_auto_bet import record_sub_market_bet
             record_sub_market_bet(sig["match_id"], sig.get("sub"))
+            # 2026-12-21 修金额不一致: place_single_bet 验价时重算 stake, 用 final_stake 对齐推送/实盘库
+            try:
+                from src.betting.bb_auto_bet import _last_bet_audit as _fa
+                _fs = _fa.get("final_stake")
+                if _fs:
+                    stake = _fs
+            except Exception:
+                pass
             self._live_spent += stake
             self._live_outstanding += stake
             # 2026-11-07 BB价轨迹追踪: 下单成功后注册, 周期采样 BB 价直到追上 Pin 或超时(验证 lead-lag)
