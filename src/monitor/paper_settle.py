@@ -35,7 +35,7 @@ PAPER_FILE = DATA_DIR / "paper_bets.json"
 # 也结算进 paper_bets.json(source=calibration), 释放判定侧过滤掉。
 CAL_TRACKING_FILE = DATA_DIR / "calibration_tracking.csv"
 DAILY_BUDGET = 20000.0  # 每日虚拟投注额 —— 已弃用(2026-10-10 注额口径修复, 不再做日归一化)
-KELLY_FRACTION = 0.25  # 与 second_level_monitor 一致(2026-12-20 降到 quarter Kelly)
+KELLY_FRACTION = 0.5   # 与 second_level_monitor 一致(2026-12-21 恢复到半凯利)
 # 2026-11-26 铁律: 纸面单注上限永远与实盘一致。不再硬编码, 用实盘 MAX_STAKE_FRACTION × 本金动态算。
 BANKROLL_BASE_FILE = DATA_DIR / "bankroll_base.txt"
 

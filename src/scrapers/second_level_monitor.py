@@ -36,7 +36,7 @@ COMPARISON_FILE = ROOT / "data" / "storage" / "bb_vs_pinnacle_comparison.json"
 
 # EV-Kelly 半凯利仓位(秒级自动下单注额)。有效资金 = ¥5000(日目标, 2026-09-06 用户选 C),
 # 让弱 edge 落在 ¥300 上限以下, 强 edge 顶格, 真正按 edge 分档。
-KELLY_FRACTION = 0.25  # 2026-12-20 职业标准: 半凯利0.5方差过大, 降到0.25(quarter Kelly)
+KELLY_FRACTION = 0.5   # 2026-12-21 恢复到半凯利(0.25+edge absorption叠加降注致小球注额<30归零)
 MAX_STAKE = 80         # 滚球单盘口上限(2026-11-01 用户明确要求: 滚球单笔≤80; 铁律, 未授权不改)
 # 2026-12-03 用户授权定向抬 cap: 滚球两个高置信格子 80→120(其余仍≤80)。key=(sport, sub, 方向, 概率桶)
 MAX_STAKE_CELL_OVERRIDE = {
