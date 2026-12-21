@@ -597,6 +597,7 @@ def place_single_bet(market_id, odds, option_type, stake=10.0, token=None, domai
     if stake < 30:
         stake = 30  # 2026-12-21 注额<30抬到30(而非拦截)
     _audit["final_stake"] = stake  # 2026-12-21 记录最终下单金额(重算+取整+抬30后), 供推送/实盘库对齐
+    _last_bet_audit["final_stake"] = stake  # 2026-12-21 修复: 上面 update(_audit) 在取整前, final_stake 没进 _last_bet_audit → 滚球读回 None 回退原始注额(15/25 落盘) 实盘库/推送金额失真
 
     body = {
         "languageType": "CMN",
