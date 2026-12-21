@@ -1,5 +1,5 @@
 {
-  "balance": 12762.53,
+  "balance": 12702.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -1035,6 +1035,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797941700.0,
       "created_at": "2026-12-21T12:22:39.335409+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_阿拉比_阿尔瓦卡拉_主胜",
+      "sport": "volleyball",
+      "league": "卡塔尔排球联赛",
+      "home_team": "阿拉比",
+      "away_team": "阿尔瓦卡拉",
+      "home_cn": "阿拉比",
+      "away_cn": "阿尔瓦卡拉",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.85,
+      "stake": 50,
+      "model_prob": 0.5696,
+      "ev_pct": 5.38,
+      "pin_odds": 1.6536,
+      "fair_price": 1.7556,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797948000.0,
+      "created_at": "2026-12-21T22:41:35.136061+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_萨马尔_阿曼FC_主胜",
+      "sport": "football",
+      "league": "阿曼职业联赛",
+      "home_team": "萨马尔",
+      "away_team": "阿曼FC",
+      "home_cn": "萨马尔",
+      "away_cn": "阿曼FC",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 4.51,
+      "stake": 10,
+      "model_prob": 0.2318,
+      "ev_pct": 4.56,
+      "pin_odds": 3.99,
+      "fair_price": 4.3132,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797943500.0,
+      "created_at": "2026-12-21T22:41:35.136105+00:00",
       "track_only": false
     }
   ],
@@ -22840,9 +22886,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-21",
-    "used": 380.0,
-    "bets": 10
+    "date": "2026-12-22",
+    "used": 60.0,
+    "bets": 2
   },
   "updated": null
 }
