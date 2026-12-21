@@ -96004,5 +96004,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": 20.05
+ },
+ {
+  "ts": 1797847122.243697,
+  "match_id": 6071880,
+  "market_id": 155864134,
+  "option_type": 1,
+  "sport": 1,
+  "home": "尤林兹星",
+  "away": "波迈特市",
+  "designation": "让球主胜",
+  "sub": "handicap",
+  "line": 0.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.68,
+  "fair": 1.4373,
+  "ev": 4.64,
+  "spread": null,
+  "bb_ts": 1797847121.5721889,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
