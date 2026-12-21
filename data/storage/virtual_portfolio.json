@@ -1,5 +1,5 @@
 {
-  "balance": 12942.53,
+  "balance": 12902.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -920,6 +920,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797897600.0,
       "created_at": "2026-12-21T08:08:59.172287+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_雷德布里奇_纽马克特镇_客胜",
+      "sport": "football",
+      "league": "英格兰伊斯米安甲组联赛",
+      "home_team": "雷德布里奇",
+      "away_team": "纽马克特镇",
+      "home_cn": "雷德布里奇",
+      "away_cn": "纽马克特镇",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.49,
+      "stake": 40,
+      "model_prob": 0.3025,
+      "ev_pct": 5.57,
+      "pin_odds": 2.93,
+      "fair_price": 3.3058,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797882300.0,
+      "created_at": "2026-12-21T08:13:02.878286+00:00",
       "track_only": false
     }
   ],
@@ -22726,8 +22749,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-21",
-    "used": 200.0,
-    "bets": 5
+    "used": 240.0,
+    "bets": 6
   },
   "updated": null
 }
