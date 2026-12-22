@@ -13045,7 +13045,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-22T03:51:40Z,basketball,Brazil NBB League,SC Corinthians Paulista,Minas Tenis Clube MG,,,大分,ou,1.79,0,1.7444,2.61,0,3,1798066800,ALL,pinnacle,,,ws_scan,,155.5,5729908,1,odds_changed
 2026-12-22T04:00:46Z,football,Ethiopia Higher League,Sululta Ketema,Dire Dawa Kenema FC,,,客胜,1x2,2.17,0,2.0352,6.62,0,3,1797933600,ALL,pinnacle,,,ws_scan,,,6106386,,
 2026-12-22T04:19:57Z,basketball,NBA,Washington Wizards,Toronto Raptors,,,大分,ou,1.9,0,1.844,3.04,0,1,1797984000,ALL,pinnacle,,,drop,,219.5,5458388,1,odds_changed
-2026-12-22T04:23:16Z,football,Tunisia Ligue 1,Esperance Sportive de Tunis,ES Zarzis,,,让球主胜,hc,1.9,0,1.8595,2.18,0,2,1797944400,ALL,pinnacle,,,ws_scan,,-1.5,6090725,,
+2026-12-22T04:23:16Z,football,Tunisia Ligue 1,Esperance Sportive de Tunis,ES Zarzis,,,让球主胜,hc,1.9,0,1.8595,2.18,0,2,1797944400,ALL,pinnacle,,,ws_scan,,-1.5,6090725,1,odds_changed
 2026-12-22T04:34:12Z,ice_hockey,NHL,Pittsburgh Penguins,Buffalo Sabres,,,大分,ou,2.04,0,1.834,11.23,0,1,1797984000,BB,pinnacle,,,ws_scan,,6.5,5951354,,
 2026-12-22T04:52:55Z,football,Egypt Premier League,National Bank of Egypt SC,El Qanah,,,和局,1x2,3.37,2.2,2.3085,45.98,30,2,1797962400.0,BB,,,,push,,,,,
 2026-12-22T04:52:55Z,football,Indonesia Super League,Persebaya Surabaya,Persik Kediri,,,和局,1x2,3.36,2.26,2.3626,42.22,30,2,1797940800.0,BB,,,,push,,,,,
@@ -13105,7 +13105,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-22T09:09:23Z,football,Turkey Cup-Qualification,Istanbul Basaksehir,Bursaspor,,,主胜,1x2,1.64,1.3322,1.4797,10.83,10,3,1797953400.0,FB,,,,push,,,,,
 2026-12-22T09:25:24Z,basketball,Korea Basketball League,Samsung Thunders,Mobis Phoebus,,,主胜,1x2,2.18,0,2.1072,3.45,0,3,1797933600,BB,pinnacle,,,ws_scan,,,6076409,1,odds_changed
 2026-12-22T09:54:35Z,football,Saudi Arabia Division 1,AL Raed FC,Al Jandal,,,和局,1x2,3.58,0,2.388,49.92,0,2,1797941700,ALL,pinnacle,,,pin_drop,,,5349863,1,odds_changed
-2026-12-22T09:59:12Z,football,Tunisia Ligue 1,Esperance Sportive de Tunis,ES Zarzis,,,客胜,1x2,18.2,0,17.8308,2.07,0,2,1797944400,ALL,pinnacle,,,ws_scan,,,6090725,,
+2026-12-22T09:59:12Z,football,Tunisia Ligue 1,Esperance Sportive de Tunis,ES Zarzis,,,客胜,1x2,18.2,0,17.8308,2.07,0,2,1797944400,ALL,pinnacle,,,ws_scan,,,6090725,1,odds_changed
 2026-12-22T10:09:01Z,basketball,Qatar Basketball League,Al Ahli Qatar,Al Khor,,,客胜,1x2,8.4,0,8.2133,2.27,0,3,1797951600,ALL,pinnacle,,,ws_scan,,,6104893,1,odds_changed
 2026-12-22T10:15:22Z,football,Japan Emperor Cup,Sanfrecce Hiroshima,Gamba Osaka,,,主胜,1x2,1.63,0,1.5682,3.94,0,3,1798018200,ALL,pinnacle,,,ws_scan,,,6047225,,
 2026-12-22T10:19:07Z,football,Turkey Cup-Qualification,Konyaspor,Umraniyespor,,,客胜,1x2,8.6,0,8.2666,4.03,0,3,1797939000,ALL,pinnacle,,,ws_scan,,,6076943,1,odds_changed
@@ -13116,8 +13116,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-22T10:34:29Z,football,Indian Super League,Bengaluru FC,Punjab FC,,,和局,1x2,3.58,0,2.4878,43.9,0,2,1797939000,BB,pinnacle,,,pin_drop,,,6090264,,
 2026-12-22T10:43:37Z,basketball,China CBA,Jilin Northeast Tigers,Shandong Hi Speed Kirin,,,让分主胜,hc,1.93,0,1.8199,6.05,0,3,1797939300,ALL,pinnacle,,,pin_drop,,+3.5,5747289,1,odds_changed
 2026-12-22T10:48:42Z,football,Turkey Cup-Qualification,Sivasspor,Samsunspor,,,客胜,1x2,1.44,0,1.3337,7.97,0,3,1798027200,BB,pinnacle,,,ws_scan,,,6082665,1,odds_changed
-2026-12-22T10:48:53Z,football,Turkey Cup-Qualification,Konyaspor,Umraniyespor,,,让球主胜,hc,1.97,0,1.8904,4.21,0,3,1797939000,ALL,pinnacle,,,drop,,-1.5,6076943,,
-2026-12-22T10:48:53Z,football,Turkey Cup-Qualification,Konyaspor,Umraniyespor,,,让球主胜,hc,1.97,0,1.8904,4.21,0,3,1797939000,ALL,pinnacle,,,ws_scan,,-1.5,6076943,,
+2026-12-22T10:48:53Z,football,Turkey Cup-Qualification,Konyaspor,Umraniyespor,,,让球主胜,hc,1.97,0,1.8904,4.21,0,3,1797939000,ALL,pinnacle,,,drop,,-1.5,6076943,1,odds_changed
+2026-12-22T10:48:53Z,football,Turkey Cup-Qualification,Konyaspor,Umraniyespor,,,让球主胜,hc,1.97,0,1.8904,4.21,0,3,1797939000,ALL,pinnacle,,,ws_scan,,-1.5,6076943,1,odds_changed
 2026-12-22T10:51:20Z,football,Turkey Cup-Qualification,Sivasspor,Samsunspor,,,大球,ou,1.98,0,1.917,3.29,0,3,1798027200,BB,pinnacle,,,ws_scan,,3.0,6082665,1,odds_changed
 2026-12-22T10:53:48Z,basketball,Italy Basketball Serie A2,Elachem Vigevano 1955,Basket Mestre 1958,,,让分主胜,hc,1.88,0,1.8347,2.47,0,3,1798056000,ALL,pinnacle,,,ws_scan,,-3.5,5813670,,
 2026-12-22T11:00:29Z,football,Ethiopia Higher League,Homosha Shenga,Nib FC,,,和局,1x2,2.97,0,2.8587,3.89,0,3,1797942600,BB,pinnacle,,,drop,,,6106391,,
@@ -13127,3 +13127,5 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-22T11:00:48Z,football,Japan Emperor Cup,Shimizu S Pulse,Kashima Antlers,,,客胜,1x2,1.67,0,1.6198,3.1,0,3,1798020000,ALL,pinnacle,,,ws_scan,,,6229202,,
 2026-12-22T11:01:45Z,basketball,Georgia Basketball Super League,BC Kutaisi,BC Akhaltsikhe,,,大分,ou,1.81,0,1.6513,9.61,0,2,1798209000,ALL,pinnacle,,,ws_scan,,162.5,6092485,,
 2026-12-22T11:05:00Z,volleyball,Turkey Volleyball Efeler League,Onikisubat,Alanya Belediye,,,主胜,1x2,2.96,2.69,2.8525,3.77,50,2,1797955200.0,BB,,,,push,,,,,
+2026-12-22T11:08:25Z,tennis,World Tennis - M15 Bali Men Singles,Azuma Visaya (USA),Thijs Boogaard (NED),,,让盘主胜,hc,2.51,0,2.412,4.07,0,3,1797985800,BB,pinnacle,,,ws_scan,,+1.5,6114382,,
+2026-12-22T11:09:31Z,football,Egypt Premier League,National Bank of Egypt SC,El Qanah,,,和局,1x2,3.43,2.22,2.3189,47.91,30,2,1797962400.0,BB,,,,push,,,,,
