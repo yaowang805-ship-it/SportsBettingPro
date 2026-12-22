@@ -201,10 +201,9 @@ MANUAL_OBSERVE_RELEASE = {
     # ── 2026-11-05 试探释放(第一二档): line bug(WS/REST线值结构不一致)已修 + Power去水 + platt校准,
     # hc/ou/ht_ou/ht_hc(让球/大小球)与深冷门1x2 的历史负ROI是错线+Shin bias 冤枉的。clean cutoff 之后
     # 干净样本不足(0笔), 数据驱动判据会「不足→拦」, 故手动 grandfather 放行, 走 REAL_ROI_GATE 自动撤假正。
-    "basketball|1x2|客|<45%|live", "basketball|hc|主|*|early", "basketball|hc|主|45-55%|live",
-    "basketball|hc|主|55-65%|live", "basketball|hc|主|65-75%|live", "basketball|hc|客|45-55%|live",
+    "basketball|1x2|客|<45%|live", "basketball|hc|主|*|early",
+    "basketball|hc|主|55-65%|live", "basketball|hc|客|45-55%|live",
     "basketball|hc|客|55-65%|live",
-    "basketball|ou|大|45-55%|live", "basketball|ou|大|55-65%|live",
     "football|1x2|主|10-20%|live",
     "football|1x2|主|<10%|early", "football|1x2|主|<10%|live",
     "football|hc|主|50-55%|live",
@@ -217,11 +216,10 @@ MANUAL_OBSERVE_RELEASE = {
     "football|ou|大|10-20%|live", "football|ou|大|20-30%|live",
     "football|ou|大|40-50%|live",
     "football|ou|小|40-50%|live", "football|ou|小|50-55%|live", "football|ou|小|>70%|live",
-    "football|ou|小|55-60%|live",
     "ice_hockey|hc|客|55-65%|live", "ice_hockey|ou|大|*|early",
     "ice_hockey|ou|小|45-55%|live", "tennis|hc|主|*|early",
     "tennis|hc|客|*|early", "tennis|ou|大|60-80%|live",
-    "tennis|ou|小|40-60%|live", "tennis|ou|小|60-80%|live", "volleyball|hc|客|40-60%|live",
+    "tennis|ou|小|40-60%|live", "volleyball|hc|客|40-60%|live",
     "volleyball|hc|客|60-80%|live", "volleyball|ou|小|60-80%|live",
     # 2026-11-24 按CLV唯一标准释放(早盘, n>10且CLV正):
     # 2026-11-28 football|hc|主|50-55%|early 移入 MANUAL_OBSERVE_RELEASE_LIMITED(cap70 试探, 见 TRIAL_OVERRIDE)
@@ -279,6 +277,28 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("basketball", "ou", "小", "45-55%"),
     # 2026-12-18 滚球方向级撤回(篮球大球 full_release_live 需用 tuple 拦, MANUAL_OBSERVE_BLOCK 拦不住):
     ("basketball", "ou", "大", "*"),        # 滚球-4.4% n94
+    ("tennis", "hc", "客", "20-40%"),  # 2026-12-22 撤回
+    ("tennis", "hc", "客", "60-80%"),  # 2026-12-22 撤回
+    ("basketball", "hc", "客", "45-55%"),  # 2026-12-22 撤回
+    ("tennis", "1x2", "客", "<20%"),  # 2026-12-22 撤回
+    ("football", "1x2", "客", "<10%"),  # 2026-12-22 撤回
+    ("tennis", "1x2", "客", "20-40%"),  # 2026-12-22 撤回
+    ("tennis", "1x2", "主", "40-60%"),  # 2026-12-22 撤回
+    ("football", "1x2", "主", "<10%"),  # 2026-12-22 撤回
+    ("basketball", "1x2", "客", ">75%"),  # 2026-12-22 撤回
+    ("tennis", "1x2", "客", "40-60%"),  # 2026-12-22 撤回
+    ("football", "1x2", "客", "30-40%"),  # 2026-12-22 撤回
+    ("football", "1x2", "主", "20-30%"),  # 2026-12-22 撤回
+    ("football", "1x2", "主", "40-50%"),  # 2026-12-22 撤回
+    ("basketball", "hc", "主", "45-55%"),  # 2026-12-22 撤回
+    ("football", "1x2", "客", "40-50%"),  # 2026-12-22 撤回
+    ("basketball", "1x2", "主", "45-55%"),  # 2026-12-22 撤回
+    ("football", "1x2", "平", "30-40%"),  # 2026-12-22 撤回
+    ("basketball", "1x2", "主", "65-75%"),  # 2026-12-22 撤回
+    ("volleyball", "hc", "主", "60-80%"),  # 2026-12-22 撤回
+    ("football", "1x2", "主", "50-55%"),  # 2026-12-22 撤回
+    ("football", "1x2", "主", "60-70%"),  # 2026-12-22 撤回
+    ("baseball", "1x2", "主", "<55%"),  # 2026-12-22 撤回
 }
 
 # 2026-12-03 双正格子释放(最高优先级): 早盘 CLV>0 且 BBCLV>0 的格子显式释放。
@@ -288,51 +308,51 @@ MANUAL_FULL_RELEASE_BLOCK = {
 DOUBLE_POSITIVE_CELLS = {
     # ── 双正 + 实盘正 (cap 100) ──
     "basketball|1x2|主|55-65%|early": 100,
-    "basketball|1x2|主|65-75%|early": 100,
+    # 2026-12-22 CLV负即撤移除
     "basketball|1x2|主|>75%|early": 100,
-    "basketball|hc|客|45-55%|early": 100,
+    # 2026-12-22 CLV负即撤移除
     "football|1x2|主|30-40%|early": 100,
-    "football|1x2|主|40-50%|early": 100,
-    "football|1x2|客|30-40%|early": 100,
+    # 2026-12-22 CLV负即撤移除
+    # 2026-12-22 CLV负即撤移除
     # 2026-12-22 CLV负即撤移除(CLV-1.5%/实盘-15.7%)
     "ice_hockey|ou|小|55-65%|early": 100,
-    "tennis|1x2|主|40-60%|early": 100,
+    # 2026-12-22 CLV负即撤移除
     "tennis|hc|主|40-60%|early": 100,
-    "tennis|hc|客|20-40%|early": 100,
-    "tennis|hc|客|60-80%|early": 100,
+    # 2026-12-22 CLV负即撤移除
+    # 2026-12-22 CLV负即撤移除
     "tennis|ou|大|40-60%|early": 100,
     # ── 其他双正 (cap 30 试探) ──
     "american_football|ou|大|40-60%|early": 30,
     "american_football|ou|小|40-60%|early": 30,
     "baseball|1x2|主|<55%|early": 30,
     # 2026-12-22 CLV负即撤移除(CLV-12.6%/实盘-1.6%)
-    "basketball|1x2|主|45-55%|early": 30,
+    # 2026-12-22 CLV负即撤移除
     "basketball|1x2|客|45-55%|early": 30,
     "basketball|1x2|客|55-65%|early": 30,
-    "basketball|1x2|客|>75%|early": 30,
-    "basketball|hc|主|45-55%|early": 30,
-    "football|1x2|主|20-30%|early": 30,
+    # 2026-12-22 CLV负即撤移除
+    # 2026-12-22 CLV负即撤移除
+    # 2026-12-22 CLV负即撤移除
     "football|1x2|主|50-55%|early": 80,
     "football|1x2|主|55-60%|early": 30,
     "football|1x2|主|60-70%|early": 30,
-    "football|1x2|主|<10%|early": 30,
+    # 2026-12-22 CLV负即撤移除
     "football|1x2|客|10-20%|early": 30,
-    "football|1x2|客|40-50%|early": 30,
+    # 2026-12-22 CLV负即撤移除
     "football|1x2|客|50-55%|early": 30,
-    "football|1x2|客|<10%|early": 30,
+    # 2026-12-22 CLV负即撤移除
     "football|1x2|客|>70%|early": 30,
     "football|1x2|平|20-30%|early": 30,
-    "football|1x2|平|30-40%|early": 80,
+    # 2026-12-22 CLV负即撤移除
     "football|1x2|平|40-50%|early": 80,
     "football|hc|主|60-70%|early": 80,
-    "football|hc|主|50-55%|early": 30,
+    # 2026-12-22 CLV负即撤移除
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 80,
     # 2026-12-22 CLV负即撤移除(CLV-6.5%/实盘-28.7%)
     # 2026-12-22 CLV负即撤移除(CLV-23.8%/实盘无样本)
-    "tennis|1x2|客|20-40%|early": 30,
-    "tennis|1x2|客|40-60%|early": 30,
-    "tennis|1x2|客|<20%|early": 30,
+    # 2026-12-22 CLV负即撤移除
+    # 2026-12-22 CLV负即撤移除
+    # 2026-12-22 CLV负即撤移除
     "tennis|hc|主|20-40%|early": 30,
     "tennis|hc|主|60-80%|early": 80,
     "tennis|hc|主|>80%|early": 30,
@@ -403,6 +423,13 @@ MANUAL_OBSERVE_BLOCK = {
     "football|hc|客|50-55%|early",   # 2026-11-24 按CLV唯一标准撤回(CLV-17.5% n23)
     "football|hc|客|*|early",        # 2026-11-28 整方向撤回(CLV-22.6% 深负, lead-lag时机错)
     "tennis|hc|客|*|early",
+    "football|hc|主|50-55%|early",  # 2026-12-22 撤回
+    "basketball|hc|主|45-55%|live",  # 2026-12-22 撤回
+    "basketball|hc|主|65-75%|live",  # 2026-12-22 撤回
+    "basketball|ou|大|55-65%|live",  # 2026-12-22 撤回
+    "basketball|ou|大|45-55%|live",  # 2026-12-22 撤回
+    "football|ou|小|55-60%|live",  # 2026-12-22 撤回
+    "tennis|ou|小|60-80%|live",  # 2026-12-22 撤回
     # 2026-12-22 CLV负即撤(实盘+CLV双确认, 从 DOUBLE_POSITIVE_CELLS 移出):
     "basketball|1x2|主|<45%|early",   # CLV-12.6%(n175) 实盘-1.6%(n31)
     "tennis|1x2|主|20-40%|early",     # CLV-6.5%(n131) 实盘-28.7%(n30)
@@ -619,7 +646,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|ht_ou|大|>70%|live": 30,
     "ice_hockey|hc|客|55-65%|live": 30,
     "football|hc|客|50-55%|live": 30,
-    "football|ou|小|55-60%|live": 30,
+    # 2026-12-22 CLV负即撤移除(实盘-34.3%)
     "football|hc|客|60-70%|live": 30,
     "football|hc|客|>70%|live": 30,
     "football|hc|客|55-60%|live": 30,
@@ -628,12 +655,12 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "tennis|hc_games|主|40-60%|live": 30,
     "football|dc|X2|60-70%|live": 30,
     "tennis|hc_games|客|40-60%|live": 30,
-    "basketball|ou|大|45-55%|live": 30,
+    # 2026-12-22 CLV负即撤移除(实盘-33.3%)
     "football|1x2|客|10-20%|live": 30,
     "football|hc|主|>70%|live": 30,
     "football|hc|客|40-50%|live": 30,
     "tennis|ou|小|40-60%|live": 50,  # 2026-12-21 渐进加注40→50(每次+20%铁律, 四舍五入到10倍数防风控)
-    "tennis|ou|小|60-80%|live": 30,  # 2026-12-21 降回30: 近20天n=10/ROI-8.8%负+fair脏(隐含156%), 12-18方向放大150加错桶
+    # 2026-12-22 CLV负即撤移除(实盘-8.8%)
     "football|ou|小|40-50%|live": 150,  # 2026-12-18 足球小球方向放大(近30天+5.5% n254)
     "basketball|1x2|客|55-65%|live": 30,
 }
