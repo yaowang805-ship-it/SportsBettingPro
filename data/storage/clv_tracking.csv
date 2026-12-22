@@ -12041,7 +12041,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-19T20:15:36Z,basketball,Japan B.League Premier,Alvark Tokyo,Sendai 89Ers,,,让分客胜,hc,1.84,0,1.7988,2.29,0,3,1797746700,BB,pinnacle,,,ws_scan,,+1.5,5357569,1,odds_changed
 2026-12-19T20:15:57Z,basketball,Germany Pro B Basketball Bundesliga,Bayern Munchen II,TSG Reutlingen,,,主胜,1x2,7.2,0,6.6647,8.03,0,3,1797775200,BB,pinnacle,,,ws_scan,,,6101243,,
 2026-12-19T20:15:57Z,basketball,Taiwan University Basketball Association,University of Taipei,National Chengchi University,,,让分客胜,hc,1.87,0,1.6697,12.0,0,3,1797750000,BB,pinnacle,,,ws_scan,,-40.5,6084128,,
-2026-12-19T20:25:34Z,football,England EFL Trophy,Luton Town,Crystal Palace U21,,,客胜,1x2,12.9,0,11.5208,11.97,0,3,1797966000,BB,pinnacle,,,ws_scan,,,6087759,,
+2026-12-19T20:25:34Z,football,England EFL Trophy,Luton Town,Crystal Palace U21,,,客胜,1x2,12.9,0,11.5208,11.97,0,3,1797966000,BB,pinnacle,,,ws_scan,,,6087759,1,odds_changed
 2026-12-19T20:28:40Z,football,Antigua And Barbuda Premier League,Old Road FC,Green City FC,,,大球,ou,1.94,0,1.8846,2.94,0,2,1797714000,BB,pinnacle,,,ws_scan,,3.5,6087393,,
 2026-12-19T20:32:15Z,basketball,China CBA,Shanghai Sharks,Jiangsu Dragons,,,让分主胜,hc,1.91,0,1.8355,4.06,0,3,1797766500,ALL,pinnacle,,,ws_scan,,-14.5,5747234,1,odds_changed
 2026-12-19T20:33:45Z,basketball,China CBA,Shandong Hi Speed Kirin,Shenzhen Leopards,,,客胜,1x2,6.25,0,4.5689,36.8,0,3,1797766500,ALL,pinnacle,,,pin_drop,,,5747203,1,odds_changed
@@ -13144,3 +13144,9 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-22T11:30:57Z,football,Indonesia Super League,Madura United,Persita Tangerang,,,和局,1x2,3.47,2.3,2.4144,43.72,30,2,1798014600.0,BB,,,,push,,,,,
 2026-12-22T11:30:57Z,football,Thailand League 1,Sukhothai FC,BG Pathum United FC,,,和局,1x2,3.4,2.23,2.395,41.96,30,2,1798025400.0,BB,,,,push,,,,,
 2026-12-22T11:30:57Z,football,Japan Emperor Cup,Yokohama FC,Yokohama F Marinos,,,让球主胜,hc,1.79,1.4505,1.5718,13.89,0,3,1798020000.0,BB/FB,,,,push,,+0.5,,,
+2026-12-22T11:39:39Z,basketball,Poland BLK Women,Widzew Lodz (w),SKK Polonia Warszawa (w),,,让分主胜,hc,1.9,0,1.8573,2.3,0,4,1797966000,BB,pinnacle,,,ws_scan,,-3.5,5415645,,
+2026-12-22T11:41:20Z,football,Indonesia Super League,Persebaya Surabaya,Persik Kediri,,,主胜,1x2,1.98,0,1.8899,4.77,0,2,1797940800,ALL,pinnacle,,,ws_scan,,,6260519,,
+2026-12-22T11:41:20Z,football,Indonesia Super League,Persebaya Surabaya,Persik Kediri,,,让球主胜,hc,1.98,0,1.8904,4.74,0,2,1797940800,ALL,pinnacle,,,ws_scan,,-0.5,6260519,,
+2026-12-22T11:52:17Z,football,Thailand League 1,Bangkok United,Chiangrai United,,,让球客胜,hc,1.94,0,1.6418,18.16,0,2,1797940800,ALL,pinnacle,,,pin_drop,,+1,5285547,1,odds_changed
+2026-12-22T11:52:43Z,football,England EFL Trophy,Luton Town,Crystal Palace U21,,,让球主胜,hc,1.98,0,1.9216,3.04,0,3,1797966000,ALL,pinnacle,,,ws_scan,,-2.5,6087759,,
+2026-12-22T11:54:16Z,football,Saudi Arabia Division 1,Jeddah Club,Al Anwar Club,,,和局,1x2,3.35,2.19,2.3555,42.22,30,2,1797953100.0,BB,,,,push,,,,,
