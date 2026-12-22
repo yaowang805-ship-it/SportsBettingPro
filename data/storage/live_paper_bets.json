@@ -129434,7 +129434,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": 15.36
  },
  {
   "ts": 1797937730.273978,
@@ -129466,6 +129467,71 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 14.22
+ },
+ {
+  "ts": 1797937766.573754,
+  "match_id": 6076409,
+  "market_id": 156257830,
+  "option_type": 2,
+  "sport": 3,
+  "home": "首尔三星雷电",
+  "away": "蔚山现代太阳神",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": -8.0,
+  "bsc": [
+   44,
+   53
+  ],
+  "bb_odds": 2,
+  "fair": 2.0181,
+  "ev": 3.08,
+  "spread": null,
+  "bb_ts": 1797937765.992338,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1797937787.404306,
+  "match_id": 6076409,
+  "market_id": 156246153,
+  "option_type": 5,
+  "sport": 3,
+  "home": "首尔三星雷电",
+  "away": "蔚山现代太阳神",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 161.0,
+  "bsc": [
+   44,
+   53
+  ],
+  "bb_odds": 1.87,
+  "fair": 1.8037,
+  "ev": 4.22,
+  "spread": null,
+  "bb_ts": 1797937786.628743,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 4.68
  }
 ]
