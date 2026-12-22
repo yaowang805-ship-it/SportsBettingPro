@@ -294,7 +294,7 @@ DOUBLE_POSITIVE_CELLS = {
     "football|1x2|主|30-40%|early": 100,
     "football|1x2|主|40-50%|early": 100,
     "football|1x2|客|30-40%|early": 100,
-    "ice_hockey|ou|大|45-55%|early": 100,
+    # 2026-12-22 CLV负即撤移除(CLV-1.5%/实盘-15.7%)
     "ice_hockey|ou|小|55-65%|early": 100,
     "tennis|1x2|主|40-60%|early": 100,
     "tennis|hc|主|40-60%|early": 100,
@@ -305,7 +305,7 @@ DOUBLE_POSITIVE_CELLS = {
     "american_football|ou|大|40-60%|early": 30,
     "american_football|ou|小|40-60%|early": 30,
     "baseball|1x2|主|<55%|early": 30,
-    "basketball|1x2|主|<45%|early": 30,
+    # 2026-12-22 CLV负即撤移除(CLV-12.6%/实盘-1.6%)
     "basketball|1x2|主|45-55%|early": 30,
     "basketball|1x2|客|45-55%|early": 30,
     "basketball|1x2|客|55-65%|early": 30,
@@ -328,8 +328,8 @@ DOUBLE_POSITIVE_CELLS = {
     "football|hc|主|50-55%|early": 30,
     "football|ou|小|50-55%|early": 30,
     "football|ou|小|55-60%|early": 80,
-    "tennis|1x2|主|20-40%|early": 30,
-    "tennis|1x2|主|<20%|early": 30,
+    # 2026-12-22 CLV负即撤移除(CLV-6.5%/实盘-28.7%)
+    # 2026-12-22 CLV负即撤移除(CLV-23.8%/实盘无样本)
     "tennis|1x2|客|20-40%|early": 30,
     "tennis|1x2|客|40-60%|early": 30,
     "tennis|1x2|客|<20%|early": 30,
@@ -403,6 +403,11 @@ MANUAL_OBSERVE_BLOCK = {
     "football|hc|客|50-55%|early",   # 2026-11-24 按CLV唯一标准撤回(CLV-17.5% n23)
     "football|hc|客|*|early",        # 2026-11-28 整方向撤回(CLV-22.6% 深负, lead-lag时机错)
     "tennis|hc|客|*|early",
+    # 2026-12-22 CLV负即撤(实盘+CLV双确认, 从 DOUBLE_POSITIVE_CELLS 移出):
+    "basketball|1x2|主|<45%|early",   # CLV-12.6%(n175) 实盘-1.6%(n31)
+    "tennis|1x2|主|20-40%|early",     # CLV-6.5%(n131) 实盘-28.7%(n30)
+    "tennis|1x2|主|<20%|early",       # CLV-23.8%(n29) 实盘无样本
+    "ice_hockey|ou|大|45-55%|early",  # CLV-1.5%(n76) 实盘-15.7%(n22)
     # 2026-10-25 撤实盘负格(最近一周 REAL_ROI n≥5 且 ROI<0):
     # 篮球让球客胜55-65%早盘(-33.2%/13注)、足球让球客胜55-60%(-7.0%/20注)、60-70%(-12.0%/41注)、>70%(-6.3%/6注)。
     "basketball|hc|客|55-65%|early",
