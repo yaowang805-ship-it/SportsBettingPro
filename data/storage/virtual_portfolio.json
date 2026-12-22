@@ -1,5 +1,5 @@
 {
-  "balance": 12962.53,
+  "balance": 12872.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -782,6 +782,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1797993600.0,
       "created_at": "2026-12-22T02:43:55.859418+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_埃及国家银行_艾卡纳_和局",
+      "sport": "football",
+      "league": "埃及超级联赛",
+      "home_team": "埃及国家银行",
+      "away_team": "艾卡纳",
+      "home_cn": "埃及国家银行",
+      "away_cn": "艾卡纳",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.37,
+      "stake": 30,
+      "model_prob": 0.4332,
+      "ev_pct": 45.98,
+      "pin_odds": 2.2,
+      "fair_price": 2.3085,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797962400.0,
+      "created_at": "2026-12-22T04:52:54.896472+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_帕尔斯巴亚_佩斯克谏义里_和局",
+      "sport": "football",
+      "league": "印尼甲级联赛",
+      "home_team": "帕尔斯巴亚",
+      "away_team": "佩斯克谏义里",
+      "home_cn": "帕尔斯巴亚",
+      "away_cn": "佩斯克谏义里",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.36,
+      "stake": 30,
+      "model_prob": 0.4233,
+      "ev_pct": 42.22,
+      "pin_odds": 2.26,
+      "fair_price": 2.3626,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797940800.0,
+      "created_at": "2026-12-22T04:52:54.896531+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_吉达俱乐部_安瓦尔俱乐部_和局",
+      "sport": "football",
+      "league": "沙特阿拉伯甲级联赛",
+      "home_team": "吉达俱乐部",
+      "away_team": "安瓦尔俱乐部",
+      "home_cn": "吉达俱乐部",
+      "away_cn": "安瓦尔俱乐部",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.3,
+      "stake": 30,
+      "model_prob": 0.4251,
+      "ev_pct": 40.27,
+      "pin_odds": 2.19,
+      "fair_price": 2.3526,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1797953100.0,
+      "created_at": "2026-12-22T04:52:54.896585+00:00",
       "track_only": false
     }
   ],
@@ -22858,8 +22927,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-22",
-    "used": 250.0,
-    "bets": 7
+    "used": 340.0,
+    "bets": 10
   },
   "updated": null
 }
