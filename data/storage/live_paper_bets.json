@@ -112524,7 +112524,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": -23.11
  },
  {
   "ts": 1797897759.739706,
@@ -112556,7 +112557,8 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": null,
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "clv": -6.42
  },
  {
   "ts": 1797897806.63397,
@@ -112584,6 +112586,39 @@
   "profit": null,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": 29.55
+ },
+ {
+  "ts": 1797897910.760364,
+  "match_id": 5458367,
+  "market_id": 155898384,
+  "option_type": 2,
+  "sport": 3,
+  "home": "克利夫兰骑士",
+  "away": "纽约尼克斯",
+  "designation": "让球客胜",
+  "sub": "handicap",
+  "line": 2.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.92,
+  "fair": 1.7284,
+  "ev": 3.31,
+  "spread": null,
+  "bb_ts": 1797897910.536569,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
