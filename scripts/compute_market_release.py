@@ -299,6 +299,8 @@ MANUAL_FULL_RELEASE_BLOCK = {
     ("football", "1x2", "主", "50-55%"),  # 2026-12-22 撤回
     ("football", "1x2", "主", "60-70%"),  # 2026-12-22 撤回
     ("baseball", "1x2", "主", "<55%"),  # 2026-12-22 撤回
+    ("tennis", "1x2", "主", "60-80%"),  # 2026-12-23 撤 近30天-3.2% n50
+    ("football", "1x2", "主", ">70%"),  # 2026-12-23 撤 近30天-7.4% n19
 }
 
 # 2026-12-03 双正格子释放(最高优先级): 早盘 CLV>0 且 BBCLV>0 的格子显式释放。
@@ -513,6 +515,7 @@ MANUAL_OBSERVE_BLOCK = {
     "football|ou|大|>70%|live",         # 2026-12-20 拉齐后-31.7% n6
     "football|hc|主|40-50%|live",       # -17.2% n65 -335
     "basketball|ou|小|55-65%|live",     # -2.9% n87 -168
+    "basketball|ou|小|45-55%|live",     # 2026-12-23 撤回: 篮球小球整方向撤(12-01起 -3.1% n140, 45-55% -3.4% n56)
     "football|1x2|主|20-30%|live",      # -46.1% n15 -235
     # 2026-12-15 撤回: 足球让球主胜方向 12-12 后系统性转负(12-13~14: -326/-269)
     "football|hc|主|55-60%|early",      # 12-13释放后转负 -269 n19
@@ -589,7 +592,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     # 2026-10-18 释放 55-60%(近3天双正: 小球CLV+3.2%ROI+33.1% / 大球CLV+3.9%ROI+15.0%)
     # 2026-10-22 撤ou 55-60%(大校准-26.8%假溢价/小实盘-58.4%)。
     # 2026-10-28 用户要求: 滚球只留 4 个稳定盈利格(10-11以来 ROI>1% 且 n>30)。
-    "football|hc|主|>70%|live": 60,        # +16.8%/51
+    # 2026-12-23 撤 football|hc|主|>70%|live (近30天-19.8%)
     "football|hc|客|40-50%|live": 60,      # +17.4%/49
     "football|hc|客|>70%|live": 80,        # +1.7%/31
     # 2026-11-01 撤 tennis|ou|小|40-60%(纸面+7.8% 但实盘 ou 全线负, 假正), 已移 MANUAL_OBSERVE_BLOCK。
@@ -634,7 +637,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "basketball|1x2|主|45-55%|live": 100,
     "football|1x2|客|50-55%|live": 30,
     "football|ou|大|20-30%|live": 30,
-    "football|1x2|主|>70%|live": 30,
+    # 2026-12-23 撤 football|1x2|主|>70%|live (近30天-7.4%)
     "basketball|1x2|客|>75%|live": 30,
     "football|1x2|客|20-30%|live": 30,
     "football|1x2|客|40-50%|live": 30,
@@ -657,7 +660,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "tennis|hc_games|客|40-60%|live": 30,
     # 2026-12-22 CLV负即撤移除(实盘-33.3%)
     "football|1x2|客|10-20%|live": 30,
-    "football|hc|主|>70%|live": 30,
+    # 2026-12-23 撤 football|hc|主|>70%|live
     "football|hc|客|40-50%|live": 30,
     "tennis|ou|小|40-60%|live": 50,  # 2026-12-21 渐进加注40→50(每次+20%铁律, 四舍五入到10倍数防风控)
     # 2026-12-22 CLV负即撤移除(实盘-8.8%)
