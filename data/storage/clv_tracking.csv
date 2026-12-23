@@ -12807,7 +12807,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-21T12:56:43Z,football,Belgium Pro League,Standard Liege,Union Saint Gilloise,,,和局,1x2,4.24,0,2.7167,56.07,0,2,1798314300,ALL,pinnacle,,,pin_drop,,,5153197,1,odds_changed
 2026-12-21T12:58:26Z,basketball,NBA,Charlotte Hornets,Philadelphia 76ers,,,主胜,1x2,2.17,0,2.1058,3.05,0,1,1797897600,ALL,pinnacle,,,ws_scan,,,5458378,1,odds_changed
 2026-12-21T12:58:26Z,basketball,NBA,Cleveland Cavaliers,New York Knicks,,,让分客胜,hc,1.96,0,1.7666,10.95,0,1,1797897600,ALL,pinnacle,,,ws_scan,,+1.5,5458367,1,odds_changed
-2026-12-21T13:00:16Z,football,Thailand League 1,Uthai Thani FC,Buriram United FC,,,主胜,1x2,6.5,0,6.2806,3.49,0,2,1798027200,BB,pinnacle,,,ws_scan,,,5285554,,
+2026-12-21T13:00:16Z,football,Thailand League 1,Uthai Thani FC,Buriram United FC,,,主胜,1x2,6.5,0,6.2806,3.49,0,2,1798027200,BB,pinnacle,,,ws_scan,,,5285554,1,odds_changed
 2026-12-21T13:01:19Z,basketball,Taiwan Professional Basketball League,TaiwanBeer Leopards,New Taipei Kings,,,让分客胜,hc,1.88,0,1.7605,6.79,0,3,1798023600,BB,pinnacle,,,ws_scan,,-4.5,5593561,,
 2026-12-21T13:02:24Z,basketball,NBA,San Antonio Spurs,Milwaukee Bucks,,,客胜,1x2,6.05,0,3.8054,58.98,0,1,1797901200,ALL,pinnacle,,,pin_drop,,,6227952,,
 2026-12-21T13:02:27Z,basketball,Taiwan Professional Basketball League,TaiwanBeer Leopards,New Taipei Kings,,,主胜,1x2,2.9,0,2.7286,6.28,0,3,1798023600,BB,pinnacle,,,ws_scan,,,5593561,,
@@ -12852,7 +12852,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-21T14:30:36Z,basketball,Australia NBL,New Zealand Breakers,Brisbane Bullets,,,大分,ou,1.87,0,1.832,2.07,0,3,1797921000,ALL,pinnacle,,,ws_scan,,186.5,5074469,1,odds_changed
 2026-12-21T14:30:46Z,basketball,UAE Basketball League,AL Wahda,AL Bataeh,,,主胜,1x2,3.96,0,3.7806,4.75,0,3,1797865200,ALL,pinnacle,,,ws_scan,,,6110060,,
 2026-12-21T14:31:43Z,football,Saudi Arabia Division 1,AL Raed FC,Al Jandal,,,让球主胜,hc,1.89,0,1.8196,3.87,0,2,1797941700,ALL,pinnacle,,,ws_scan,,-0.5,6260722,,
-2026-12-21T14:31:43Z,football,Thailand League 1,Uthai Thani FC,Buriram United FC,,,让球主胜,hc,2.04,0,1.9404,5.13,0,2,1798027200,BB,pinnacle,,,ws_scan,,+1,5285554,,
+2026-12-21T14:31:43Z,football,Thailand League 1,Uthai Thani FC,Buriram United FC,,,让球主胜,hc,2.04,0,1.9404,5.13,0,2,1798027200,BB,pinnacle,,,ws_scan,,+1,5285554,1,odds_changed
 2026-12-21T14:31:49Z,football,England League One,Notts County,Cambridge United,,,主胜,1x2,2.11,0,2.0622,2.32,0,2,1798297200,ALL,pinnacle,,,ws_scan,,,6290670,,
 2026-12-21T14:33:05Z,basketball,Qatar Basketball League,Al Wakrah,Al Sadd,,,主胜,1x2,9.0,0,7.1116,26.55,0,3,1797865200,ALL,pinnacle,,,pin_drop,,,6071818,1,odds_changed
 2026-12-21T14:34:12Z,basketball,Iceland Basketball Premier League Women,KR Reykjavik (w),Valur Reykjavik (w),,,让分客胜,hc,1.83,0,1.6926,8.12,0,2,1797880500,ALL,pinnacle,,,ws_scan,,+5.5,6102534,,
@@ -13388,3 +13388,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-23T07:21:40Z,football,Japan Emperor Cup,Machida Zelvia,Kashiwa Reysol,,,和局,1x2,3.54,0,3.4046,3.98,0,3,1798018200,ALL,pinnacle,,,ws_scan,,,6047217,,
 2026-12-23T07:22:32Z,football,Scotland Championship,Arbroath FC,Inverness CT,,,和局,1x2,3.74,2.32,2.4384,53.38,30,2,1798054200.0,BB,,,,push,,,,,
 2026-12-23T07:22:32Z,football,Scotland Championship,Ayr United FC,Greenock Morton FC,,,和局,1x2,3.87,2.34,2.4686,56.77,30,2,1798055100.0,BB,,,,push,,,,,
+2026-12-23T07:24:09Z,football,Saudi Arabia Division 1,AL Najma,Al Saqer FC,,,和局,1x2,3.83,2.28,2.4608,55.64,30,2,1798028400.0,BB/FB,,,,push,,,,,
+2026-12-23T07:24:09Z,football,Thailand League 1,Sukhothai FC,BG Pathum United FC,,,和局,1x2,3.4,2.28,2.4492,38.82,30,2,1798025400.0,FB,,,,push,,,,,
+2026-12-23T07:24:09Z,football,UAE Pro League,Al Ittihad Kalba,FC Baniyas,,,和局,1x2,3.54,2.3,2.4052,47.18,30,2,1798030200.0,BB/FB,,,,push,,,,,
+2026-12-23T07:24:09Z,football,Uganda Premier League,Ntugasaze FC,UPDF FC,,,让球主胜,hc,1.76,1.4651,1.5958,10.29,0,2,1798030800.0,BB/FB,,,,push,,+0.5,,,
+2026-12-23T07:24:09Z,football,Egypt Second Division B,Cascada SC,Levels FC,,,让球主胜,hc,1.86,1.4739,1.6117,15.41,0,3,1798029000.0,BB/FB,,,,push,,+0.5,,,
