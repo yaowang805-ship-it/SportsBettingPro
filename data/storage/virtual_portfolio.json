@@ -1,5 +1,5 @@
 {
-  "balance": 13152.53,
+  "balance": 13122.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -644,6 +644,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798048800.0,
       "created_at": "2026-12-23T02:33:44.974996+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_伊蒂哈德卡尔巴_般尼亚斯_和局",
+      "sport": "football",
+      "league": "阿联酋超级联赛",
+      "home_team": "伊蒂哈德卡尔巴",
+      "away_team": "般尼亚斯",
+      "home_cn": "伊蒂哈德卡尔巴",
+      "away_cn": "般尼亚斯",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.56,
+      "stake": 30,
+      "model_prob": 0.4034,
+      "ev_pct": 43.59,
+      "pin_odds": 2.37,
+      "fair_price": 2.4792,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798030200.0,
+      "created_at": "2026-12-23T04:46:26.798522+00:00",
       "track_only": false
     }
   ],
@@ -22975,8 +22998,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-23",
-    "used": 30.0,
-    "bets": 1
+    "used": 60.0,
+    "bets": 2
   },
   "updated": null
 }
