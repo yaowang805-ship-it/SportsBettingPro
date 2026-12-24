@@ -460,13 +460,13 @@ def _recent_pnl(days=7):
 
 
 def _leadlag_decay():
-    """lead-lag 衰减熔断(2026-12-20 修正口径): 基于 bb_price_track.jsonl 的 catchup_sec(追平时间)。
+    """lead-lag 衰减监控(2026-12-25 改纯监控不熔断): 基于 bb_price_track.jsonl 的 catchup_sec(追平时间)。
 
     bb_price_track 是下注后 BB 价轨迹追踪: 追上 Pin(校准公平价)或超时10min落盘。
     catchup_sec = 追平时间(<600s=追上, =600s=超时未追上)。
     正常基线(2026-11-28 实测): 74% BB价10min内不追Pin, 能追平的仅26%/中位162s。
     衰减信号: 追平比例显著上升或追平时间缩短 = BB 追价变快 = lead-lag edge 变薄。
-    返回 "ok"(正常)/"half"(降注)/"stop"(停投)。数据不足时 "ok"(不熔断)。
+    返回恒 "ok"(纯监控不熔断)。检测到衰减只打印日志告警, 落盘/钉钉由 leadlag_measure.py 负责。
     """
     try:
         import json
@@ -490,11 +490,11 @@ def _leadlag_decay():
         caught = sorted(c for _, c in recent if c < 600)  # 追上的
         ratio = len(caught) / len(recent)  # 追平比例
         med = caught[len(caught) // 2] if caught else 600.0  # 追平时间中位
-        # 基线 26%追上/中位162s; 追平比例>50% 且 中位<100s = BB追价过快 = lead-lag 衰减
+        # 基线 26%追上/中位162s; 只告警不熔断(2026-12-25 用户定: 硬停无意义, 滑单/拒单/EV门槛已自然兜底)
         if ratio > 0.5 and med < 100:
-            return "stop"
-        if ratio > 0.4 and med < 130:
-            return "half"
+            print(f"  ⚠️ [leadlag监控] BB追价偏快: 追平{ratio:.0%}/中位{med:.0f}s (基线26%/162s), edge变薄(不熔断)", flush=True)
+        elif ratio > 0.4 and med < 130:
+            print(f"  ⚠️ [leadlag监控] BB追价略快: 追平{ratio:.0%}/中位{med:.0f}s (基线26%/162s)", flush=True)
         return "ok"
     except Exception:
         return "ok"
@@ -1792,15 +1792,8 @@ class SecondLevelMonitor:
             print(f"  ⏭️ gate={_reason} {sig.get('sub')}数据异常, 跳过 {tag}", flush=True)
             self._record_reject(sig, _reason)
             return
-        # 1.5) lead-lag 衰减熔断(2026-12-18 P2): 追价延迟跌破阈值 → 停投/降注
-        _decay = _leadlag_decay()
-        if _decay == "stop":
-            self._count_skip("leadlag_decay")
-            print(f"  ⏭️ gate=leadlag_decay 追价延迟跌破阈值, 停投 {tag}", flush=True)
-            self._record_reject(sig, "leadlag_decay_stop")
-            return
-        elif _decay == "half":
-            stake = int(round(stake * 0.5))
+        # 1.5) lead-lag 衰减监控(2026-12-25 改纯监控不熔断): 只打日志告警, 不拦截。硬停无意义——BB追价变快时滑单/拒单/EV门槛已自然兜底
+        _leadlag_decay()
         # 2) 单日亏损熔断: 当日实盘亏损超 DAILY_LOSS_LIMIT 即停
         _today_pnl = _recent_pnl(days=1)
         if _today_pnl < -DAILY_LOSS_LIMIT:
