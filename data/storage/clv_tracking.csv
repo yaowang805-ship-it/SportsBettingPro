@@ -13787,7 +13787,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-24T20:56:18Z,football,Egypt Premier League,Wadi Degla SC,Asyut Petroleum,,,主胜,1x2,1.77,0,1.7283,2.41,0,2,1798556400,ALL,pinnacle,,,ws_scan,,,6311999,,
 2026-12-24T21:19:41Z,basketball,Japan B.League Premier,Utsunomiya Brex,Kobe Storks,,,小分,ou,1.82,0,1.7394,4.63,0,2,1798193100,BB,pinnacle,,,ws_scan,,157.5,5357627,,
 2026-12-24T21:26:12Z,tennis,World Tennis - M15 Monastir Men Singles,Yassine Smiej (MAR),Arvid Nordquist (SWE),,,让盘主胜,hc,2.71,0,2.6075,3.93,0,3,1798192800,BB,pinnacle,,,ws_scan,,+1.5,6127565,,
-2026-12-24T21:35:15Z,basketball,NBA,New York Knicks,San Antonio Spurs,,,主胜,1x2,2.66,0,2.2369,18.92,0,1,1798218000,ALL,pinnacle,,,pin_drop,,,5426706,,
+2026-12-24T21:35:15Z,basketball,NBA,New York Knicks,San Antonio Spurs,,,主胜,1x2,2.66,0,2.2369,18.92,0,1,1798218000,ALL,pinnacle,,,pin_drop,,,5426706,1,odds_changed
 2026-12-24T21:36:49Z,basketball,NBA,Los Angeles Lakers,Philadelphia 76ers,,,客胜,1x2,2.24,0,2.1787,2.81,0,1,1798236000,ALL,pinnacle,,,ws_scan,,,5426704,1,odds_changed
 2026-12-24T21:36:49Z,basketball,NBA,Los Angeles Lakers,Philadelphia 76ers,,,让分客胜,hc,1.93,0,1.7364,11.15,0,1,1798236000,ALL,pinnacle,,,ws_scan,,+3.5,5426704,1,odds_changed
 2026-12-24T21:38:41Z,basketball,NBA,Minnesota Timberwolves,Oklahoma City Thunder,,,客胜,1x2,2.71,0,2.3071,17.46,0,1,1798246800,ALL,pinnacle,,,pin_drop,,,5279915,,
@@ -13811,3 +13811,5 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-24T22:47:59Z,football,Egypt Second Division A,Delta United Club,El Mansoura,,,让球主胜,hc,1.92,1.4808,1.6058,19.57,0,3,1798201800.0,BB/FB,,,,push,,+0.5,,,
 2026-12-24T22:47:59Z,football,Israel Liga Alef,Hapoel Marmorek FC,MS Jerusalem,,,让球主胜,hc,1.81,1.5025,1.6377,10.52,0,3,1798192800.0,BB,,,,push,,+0.5,,,
 2026-12-24T22:47:59Z,ice_hockey,Kontinental Hockey League,Amur Khabarovsk,Admiral Vladivostok,,,让球主胜,hc,2.17,2.02,2.0762,4.52,0,3,1798189200.0,BB/FB,,,,push,,-1,,,
+2026-12-24T22:48:28Z,american_football,NFL,Philadelphia Eagles,Houston Texans,,,主胜,1x2,3.44,2.45,2.7693,24.22,90,1,1798161300.0,BB/FB,,,,push,,,,,
+2026-12-24T22:48:28Z,american_football,NFL,Philadelphia Eagles,Houston Texans,,,让分主胜,hc,1.93,1.5556,1.614,19.58,90,1,1798161300.0,BB/FB,,,,push,,+6.5,,,
