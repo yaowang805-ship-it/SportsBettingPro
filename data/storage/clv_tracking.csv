@@ -14116,7 +14116,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-26T01:44:10Z,basketball,China CBA,Shanxi Loongs,Qingdao Eagles,,,让分主胜,hc,1.84,0,1.7643,4.29,0,3,1798284900,ALL,pinnacle,,,drop,,-4.5,5747103,,
 2026-12-26T01:44:10Z,basketball,China CBA,Shanxi Loongs,Qingdao Eagles,,,让分主胜,hc,1.84,0,1.7643,4.29,0,3,1798284900,ALL,pinnacle,,,ws_scan,,-4.5,5747103,,
 2026-12-26T01:53:41Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Sendai 89Ers,,,主胜,1x2,7.4,0,6.7271,10.0,0,2,1798265100,BB,pinnacle,,,ws_scan,,,5357578,1,odds_changed
-2026-12-26T02:04:23Z,football,Taiwan Mulan Football League Women,Taichung Sakura (w),Taipei Bravo (w),,,让球主胜,hc,1.95,0,1.8111,7.67,0,4,1798268400,ALL,pinnacle,,,ws_scan,,-1,5630584,,
+2026-12-26T02:04:23Z,football,Taiwan Mulan Football League Women,Taichung Sakura (w),Taipei Bravo (w),,,让球主胜,hc,1.95,0,1.8111,7.67,0,4,1798268400,ALL,pinnacle,,,ws_scan,,-1,5630584,1,odds_changed
 2026-12-26T02:07:02Z,basketball,Japan B.League One,Kumamoto Volters,Saitama Broncos,,,大分,ou,1.86,0,1.7322,7.38,0,3,1798261500,BB,pinnacle,,,pin_drop,,171.5,5326893,,
 2026-12-26T02:08:06Z,ice_hockey,AHL,Toronto Marlies,Belleville Senators,,,大分,ou,1.86,0,1.8232,2.02,0,3,1798398000,BB,pinnacle,,,ws_scan,,5.5,5975732,,
 2026-12-26T02:11:35Z,football,England Northern Premier League Division One,North Ferriby FC,Grimsby Borough FC,,,客胜,1x2,4.26,0,4.0481,5.23,0,2,1798293600,ALL,pinnacle,,,ws_scan,,,6107150,,
@@ -14127,3 +14127,10 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-26T02:45:18Z,american_football,NFL,Indianapolis Colts,Cincinnati Bengals,,,主胜,1x2,4.24,2.98,3.3156,27.88,50,1,1798320600.0,BB/FB,,,,push,,,,,
 2026-12-26T02:45:18Z,football,England League Two,Oldham Athletic,York City FC,,,和局,1x2,3.65,2.38,2.4975,46.15,30,2,1798297200.0,FB,,,,push,,,,,
 2026-12-26T02:45:18Z,football,England National League North,Chorley FC,Morecambe FC,,,和局,1x2,3.54,2.32,2.4962,41.82,30,3,1798297200.0,BB,,,,push,,,,,
+2026-12-26T02:52:55Z,basketball,Australia NBL,Tasmania Jackjumpers,SE Melbourne Phoenix,,,小分,ou,1.92,0,1.8768,2.3,0,3,1798273800,ALL,pinnacle,,,ws_scan,,186.5,6095004,,
+2026-12-26T02:56:01Z,basketball,Japan B.League Premier,Shinshu Brave Warriors,Nagasaki Velca,,,小分,ou,1.82,0,1.7641,3.17,0,2,1798257900,BB,pinnacle,,,ws_scan,,166.5,5357612,,
+2026-12-26T02:56:01Z,basketball,Japan B.League Premier,Shinshu Brave Warriors,Nagasaki Velca,,,小分,ou,1.82,0,1.7641,3.17,0,2,1798257900,BB,pinnacle,,,drop,,166.5,5357612,,
+2026-12-26T02:58:05Z,american_football,NFL,Indianapolis Colts,Cincinnati Bengals,,,小分,ou,1.87,0,1.8258,2.42,0,1,1798320600,BB,pinnacle,,,ws_scan,,53.5,6081621,,
+2026-12-26T03:00:33Z,football,Taiwan Mulan Football League Women,Taichung Sakura (w),Taipei Bravo (w),,,大球,ou,1.76,0,1.7219,2.21,0,4,1798268400,ALL,pinnacle,,,ws_scan,,2.5,6290707,,
+2026-12-26T03:00:38Z,volleyball,Italy Serie A1 Women,Volley Bergamo (w),Busto Arsizio Volley (w),,,客胜,1x2,3.15,0,2.9244,7.71,0,2,1798311600,ALL,pinnacle,,,ws_scan,,,5201734,,
+2026-12-26T03:05:39Z,ice_hockey,NHL,San Jose Sharks,Vegas Golden Knights,,,大分,ou,1.69,1.4184,1.5894,6.33,50,1,1798340400.0,BB/FB,,,,push,,1.5,,,
