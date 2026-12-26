@@ -1,5 +1,5 @@
 {
-  "balance": 13372.53,
+  "balance": 13292.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -437,6 +437,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798320600.0,
       "created_at": "2026-12-26T13:55:35.901760+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_迈阿密海豚_洛杉矶闪电_让分主胜(+45)",
+      "sport": "american_football",
+      "league": "NFL 美国职业美式足球",
+      "home_team": "迈阿密海豚",
+      "away_team": "洛杉矶闪电",
+      "home_cn": "迈阿密海豚",
+      "away_cn": "洛杉矶闪电",
+      "market": "handicap",
+      "market_type": "让分主胜(+4.5)",
+      "sub_market": "hc",
+      "line": "+4.5",
+      "odds": 1.86,
+      "stake": 40,
+      "model_prob": 0.5958,
+      "ev_pct": 10.82,
+      "pin_odds": 1.6135,
+      "fair_price": 1.6784,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798394400.0,
+      "created_at": "2026-12-26T22:41:33.897493+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_迈阿密海豚_洛杉矶闪电_主胜",
+      "sport": "american_football",
+      "league": "NFL 美国职业美式足球",
+      "home_team": "迈阿密海豚",
+      "away_team": "洛杉矶闪电",
+      "home_cn": "迈阿密海豚",
+      "away_cn": "洛杉矶闪电",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.82,
+      "stake": 40,
+      "model_prob": 0.3879,
+      "ev_pct": 9.4,
+      "pin_odds": 2.3,
+      "fair_price": 2.5777,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798394400.0,
+      "created_at": "2026-12-26T22:41:33.897555+00:00",
       "track_only": false
     }
   ],
@@ -23247,9 +23293,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2026-12-26",
-    "used": 420.0,
-    "bets": 13
+    "date": "2026-12-27",
+    "used": 80.0,
+    "bets": 2
   },
   "updated": null
 }
