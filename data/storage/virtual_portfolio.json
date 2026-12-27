@@ -1,5 +1,5 @@
 {
-  "balance": 13112.53,
+  "balance": 13072.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -598,6 +598,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798420800.0,
       "created_at": "2026-12-27T02:24:31.425518+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_焦亚德尔科莱_拉戈内格罗瑞纳兹_主胜",
+      "sport": "volleyball",
+      "league": "意大利排球乙级联赛",
+      "home_team": "焦亚德尔科莱",
+      "away_team": "拉戈内格罗瑞纳兹",
+      "home_cn": "焦亚德尔科莱",
+      "away_cn": "拉戈内格罗瑞纳兹",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.43,
+      "stake": 40,
+      "model_prob": 0.4484,
+      "ev_pct": 8.95,
+      "pin_odds": 2.12,
+      "fair_price": 2.2304,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798394400.0,
+      "created_at": "2026-12-27T02:28:35.407771+00:00",
       "track_only": false
     }
   ],
@@ -23409,8 +23432,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-27",
-    "used": 260.0,
-    "bets": 7
+    "used": 300.0,
+    "bets": 8
   },
   "updated": null
 }
