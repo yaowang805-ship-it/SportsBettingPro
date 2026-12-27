@@ -1,5 +1,5 @@
 {
-  "balance": 12792.53,
+  "balance": 12762.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -782,6 +782,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798420800.0,
       "created_at": "2026-12-27T22:50:20.324946+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_斯彭尼穆尔城_赫布恩镇_和局",
+      "sport": "football",
+      "league": "英格兰足球议会联赛-北部",
+      "home_team": "斯彭尼穆尔城",
+      "away_team": "赫布恩镇",
+      "home_cn": "斯彭尼穆尔城",
+      "away_cn": "赫布恩镇",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.57,
+      "stake": 30,
+      "model_prob": 0.4024,
+      "ev_pct": 43.67,
+      "pin_odds": 2.31,
+      "fair_price": 2.4849,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798470000.0,
+      "created_at": "2026-12-27T23:00:55.417139+00:00",
       "track_only": false
     }
   ],
@@ -23593,8 +23616,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-28",
-    "used": 40.0,
-    "bets": 1
+    "used": 70.0,
+    "bets": 2
   },
   "updated": null
 }
