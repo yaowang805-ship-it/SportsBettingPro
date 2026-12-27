@@ -14460,7 +14460,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-26T16:06:10Z,basketball,Lithuania LKL Basketball,Taurage,BC Siauliai,,,主胜,1x2,2.77,0,2.687,3.09,0,2,1798304400,ALL,pinnacle,,,ws_scan,,,6110890,1,odds_changed
 2026-12-26T16:09:15Z,basketball,Turkey Basketball Super League,Bordo Sportif RS,Esenler Erokspor,,,让分客胜,hc,1.96,0,1.898,3.27,0,2,1798383600,ALL,pinnacle,,,ws_scan,,+2.5,6129546,,
 2026-12-26T16:11:03Z,basketball,Israel Basketball Super League,Maccabi Tel Aviv,Ironi Ness Ziona,,,小分,ou,1.89,0,1.773,6.6,0,2,1798301700,ALL,pinnacle,,,drop,,165.5,5520859,1,odds_changed
-2026-12-26T16:12:11Z,basketball,VTB United League,BC Unics Kazan,CSKA Moscow,,,让分客胜,hc,1.85,0,1.7761,4.16,0,3,1798374600,ALL,pinnacle,,,ws_scan,,-4.5,5470564,,
+2026-12-26T16:12:11Z,basketball,VTB United League,BC Unics Kazan,CSKA Moscow,,,让分客胜,hc,1.85,0,1.7761,4.16,0,3,1798374600,ALL,pinnacle,,,ws_scan,,-4.5,5470564,1,odds_changed
 2026-12-26T16:14:41Z,basketball,NBA,Washington Wizards,Portland Trail Blazers,,,主胜,1x2,2.89,0,2.2621,27.76,0,1,1798308000,ALL,pinnacle,,,pin_drop,,,5458401,1,odds_changed
 2026-12-26T16:15:39Z,basketball,NBA,Washington Wizards,Portland Trail Blazers,,,小分,ou,1.86,0,1.7805,4.47,0,1,1798308000,ALL,pinnacle,,,ws_scan,,223.5,6227977,,
 2026-12-26T16:21:07Z,football,England National League,Sutton United,Southend United,,,让球主胜,hc,1.82,0,1.6347,11.34,0,3,1798470000,ALL,pinnacle,,,ws_scan,,+0.5,5321206,,
@@ -14705,8 +14705,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-27T11:17:24Z,basketball,Spain Basketball Primera FEB,Caja 87 Baloncesto,CB Gran Canaria,,,让分客胜,hc,1.82,0,1.6847,8.03,0,3,1798371000,ALL,pinnacle,,,ws_scan,,-12.5,6130799,,
 2026-12-27T11:26:15Z,football,Ghana Premier League,Karela United FC,Heart of Lions,,,大球,ou,1.97,0,1.8928,4.08,0,2,1798383600,ALL,pinnacle,,,ws_scan,,2.5,6131560,,
 2026-12-27T11:27:37Z,football,Ghana Premier League,Dreams FC,Young Apostles FC,,,大球,ou,1.76,0,1.7244,2.06,0,2,1798383600,ALL,pinnacle,,,ws_scan,,2.0,6131529,,
-2026-12-27T11:30:10Z,basketball,VTB United League,BC Unics Kazan,CSKA Moscow,,,大分,ou,1.87,0,1.7083,9.47,0,3,1798374600,ALL,pinnacle,,,ws_scan,,164.5,5470564,,
-2026-12-27T11:30:11Z,basketball,VTB United League,BC Unics Kazan,CSKA Moscow,,,大分,ou,1.87,0,1.7083,9.47,0,3,1798374600,ALL,pinnacle,,,drop,,164.5,5470564,,
+2026-12-27T11:30:10Z,basketball,VTB United League,BC Unics Kazan,CSKA Moscow,,,大分,ou,1.87,0,1.7083,9.47,0,3,1798374600,ALL,pinnacle,,,ws_scan,,164.5,5470564,1,odds_changed
+2026-12-27T11:30:11Z,basketball,VTB United League,BC Unics Kazan,CSKA Moscow,,,大分,ou,1.87,0,1.7083,9.47,0,3,1798374600,ALL,pinnacle,,,drop,,164.5,5470564,1,odds_changed
 2026-12-27T11:38:32Z,american_football,NFL,Pittsburgh Steelers,Carolina Panthers,,,让分主胜,hc,1.88,1.7246,1.8171,3.46,50,1,1798394400.0,BB/FB,,,,push,,+3,,,
 2026-12-27T11:38:34Z,football,Qatar Stars Cup,Al Shahaniya,Al Mesaimeer,,,客胜,1x2,4.63,0,4.3198,7.18,0,3,1798471800,BB,pinnacle,,,ws_scan,,,6108094,,
 2026-12-27T11:38:43Z,football,Ethiopia Premier League Women,Sidama Bunna SC (w),Dire Dawa (w),,,让球主胜,hc,1.95,0,1.8901,3.17,0,2,1798376400,ALL,pinnacle,,,ws_scan,,-0.5,6135421,,
@@ -14721,3 +14721,6 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-27T12:16:44Z,american_football,NFL,Atlanta Falcons,Tampa Bay Buccaneers,,,主胜,1x2,2.49,2.17,2.4167,3.03,40,1,1798394400.0,BB/FB,,,,push,,,,,
 2026-12-27T12:19:28Z,american_football,NFL,Miami Dolphins,Los Angeles Chargers,,,让分主胜,hc,1.88,1.6098,1.6759,12.18,40,1,1798394400.0,BB/FB,,,,push,,+4.5,,,
 2026-12-27T12:19:28Z,american_football,NFL,Miami Dolphins,Los Angeles Chargers,,,主胜,1x2,2.82,2.3,2.5777,9.4,40,1,1798394400.0,BB/FB,,,,push,,,,,
+2026-12-27T12:19:32Z,basketball,Croatia Basketball Premier League,KK Dubrovnik,KK Dinamo Zagreb,,,大分,ou,1.84,0,1.733,6.17,0,2,1798477200,ALL,pinnacle,,,ws_scan,,162.5,6310749,,
+2026-12-27T12:29:52Z,football,Portugal Segunda Liga,SC Farense,Portimonense SC,,,和局,1x2,3.29,2.17,2.2582,45.69,30,2,1798403400.0,BB,,,,push,,,,,
+2026-12-27T12:29:52Z,football,Australia A-League Women,Western Sydney Wanderers FC (w),Canberra United (w),,,和局,1x2,3.6,2.32,2.4437,47.32,30,4,1798437600.0,FB,,,,push,,,,,
