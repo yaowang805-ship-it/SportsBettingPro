@@ -1,30 +1,7 @@
 {
-  "balance": 12842.53,
+  "balance": 12872.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
-    {
-      "id": "bb_vs_pin_1x2_加鲁达亚克萨_伊森穆朗_和局",
-      "sport": "football",
-      "league": "印尼甲级联赛",
-      "home_team": "加鲁达亚克萨",
-      "away_team": "伊森穆朗",
-      "home_cn": "加鲁达亚克萨",
-      "away_cn": "伊森穆朗",
-      "market": "1x2",
-      "market_type": "和局",
-      "sub_market": "1x2",
-      "line": "",
-      "odds": 3.53,
-      "stake": 30,
-      "model_prob": 0.4008,
-      "ev_pct": 41.48,
-      "pin_odds": 2.37,
-      "fair_price": 2.4951,
-      "source": "bb_vs_pinnacle",
-      "commence_time": 1798286400.0,
-      "created_at": "2026-12-25T12:03:17.128394+00:00",
-      "track_only": false
-    },
     {
       "id": "bb_vs_pin_1x2_PFU蓝猫_(女)_电装蜜蜂_(女)_主胜",
       "sport": "volleyball",
@@ -23657,6 +23634,21 @@
       "home_cn": "卡塔蒙耶路撒冷",
       "away_cn": "海法",
       "market_type": "客胜"
+    },
+    {
+      "id": "bb_vs_pin_1x2_加鲁达亚克萨_伊森穆朗_和局",
+      "match": "30¥ @ 3.53 (超时作废)",
+      "date": "2026-12-28T12:30:16.592713+00:00",
+      "stake": 30,
+      "odds": 3.53,
+      "profit": 0.0,
+      "status": "void",
+      "source": "bb_vs_pinnacle",
+      "league": "印尼甲级联赛",
+      "sport": "football",
+      "home_cn": "加鲁达亚克萨",
+      "away_cn": "伊森穆朗",
+      "market_type": "和局"
     }
   ],
   "daily_budget": {
