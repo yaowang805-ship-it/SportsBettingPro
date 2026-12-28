@@ -34902,5 +34902,38 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -6.67
+ },
+ {
+  "ts": 1798446641.870728,
+  "match_id": 6124907,
+  "market_id": 156798017,
+  "option_type": 4,
+  "sport": 1,
+  "home": "阿雷马",
+  "away": "培斯塔坦格朗",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 3.0,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.19,
+  "fair": 2.1479,
+  "ev": 5.74,
+  "spread": null,
+  "bb_ts": 1798446641.034613,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 118.22,
+  "clv": -6.76
  }
 ]
