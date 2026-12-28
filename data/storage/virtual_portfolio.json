@@ -1,5 +1,5 @@
 {
-  "balance": 12712.53,
+  "balance": 12662.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -828,6 +828,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798477200.0,
       "created_at": "2026-12-28T01:00:52.341565+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_VK_奥斯特拉发_普利布兰_主胜",
+      "sport": "volleyball",
+      "league": "捷克排球甲级联赛",
+      "home_team": "VK 奥斯特拉发",
+      "away_team": "普利布兰",
+      "home_cn": "VK 奥斯特拉发",
+      "away_cn": "普利布兰",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.85,
+      "stake": 50,
+      "model_prob": 0.3619,
+      "ev_pct": 3.14,
+      "pin_odds": 2.54,
+      "fair_price": 2.7633,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798477200.0,
+      "created_at": "2026-12-28T01:04:55.444265+00:00",
       "track_only": false
     }
   ],
@@ -23639,8 +23662,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-28",
-    "used": 120.0,
-    "bets": 3
+    "used": 170.0,
+    "bets": 4
   },
   "updated": null
 }

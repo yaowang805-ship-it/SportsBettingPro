@@ -14815,7 +14815,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-27T17:30:26Z,basketball,NBA,Cleveland Cavaliers,Washington Wizards,,,让分客胜,hc,1.84,0,1.7811,3.31,0,1,1798412400,ALL,pinnacle,,,pin_drop,,+11.5,6227997,,
 2026-12-27T17:31:03Z,basketball,Kosovo Basketball Superliga,KB Trepca,KB Prishtina,,,客胜,1x2,8.25,0,7.9875,3.29,0,2,1798396200,ALL,pinnacle,,,ws_scan,,,5521360,,
 2026-12-27T17:40:31Z,football,Ethiopia Premier League,Ethiopian Medhin,Halaba Ketema,,,主胜,1x2,2.24,0,2.1292,5.2,0,2,1798461000,ALL,pinnacle,,,ws_scan,,,6322566,,
-2026-12-27T17:45:52Z,american_football,NFL,Dallas Cowboys,Jacksonville Jaguars,,,大分,ou,1.92,0,1.8781,2.23,0,1,1798420800,BB,pinnacle,,,ws_scan,,55.5,5484204,,
+2026-12-27T17:45:52Z,american_football,NFL,Dallas Cowboys,Jacksonville Jaguars,,,大分,ou,1.92,0,1.8781,2.23,0,1,1798420800,BB,pinnacle,,,ws_scan,,55.5,5484204,1,odds_changed
 2026-12-27T17:53:47Z,basketball,NBA,New York Knicks,Brooklyn Nets,,,客胜,1x2,4.46,0,3.0555,45.97,0,1,1798412400,ALL,pinnacle,,,pin_drop,,,5458390,1,odds_changed
 2026-12-27T17:59:21Z,basketball,NBA,Cleveland Cavaliers,Washington Wizards,,,小分,ou,1.9,0,1.8292,3.87,0,1,1798412400,ALL,pinnacle,,,ws_scan,,229.5,6227997,,
 2026-12-27T17:59:34Z,volleyball,Italy Serie A2,Gioia del Colle,Rinascita Lagonegro,,,让分主胜,hc,1.84,0,1.6953,8.54,0,3,1798394400,BB,pinnacle,,,ws_scan,,+1.5,6103753,,
@@ -14906,3 +14906,5 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-28T00:50:51Z,american_football,NFL,Los Angeles Chargers,Kansas City Chiefs,,,让分主胜,hc,1.87,0,1.6259,15.01,0,1,1798938000,BB,pinnacle,,,pin_drop,,+7.5,5484228,,
 2026-12-28T01:00:46Z,volleyball,Czech Republic Volleyball Extraliga,Volejbal Brno,Kladno Volejbal CZ,,,主胜,1x2,2.32,0,2.1964,5.63,0,2,1798477200,BB,pinnacle,,,ws_scan,,,6108466,,
 2026-12-28T01:00:53Z,volleyball,Czech Republic Volleyball Extraliga,Volejbal Brno,Kladno Volejbal CZ,,,主胜,1x2,2.32,2.04,2.1964,5.63,50,2,1798477200.0,BB/FB,,,,push,,,,,
+2026-12-28T01:02:09Z,volleyball,Czech Republic Volleyball Extraliga,VK Ostrava,VK Pribram,,,主胜,1x2,2.85,0,2.6546,7.36,0,2,1798477200,BB,pinnacle,,,ws_scan,,,6108462,,
+2026-12-28T01:04:56Z,volleyball,Czech Republic Volleyball Extraliga,VK Ostrava,VK Pribram,,,主胜,1x2,2.85,2.54,2.7633,3.14,50,2,1798477200.0,BB/FB,,,,push,,,,,
