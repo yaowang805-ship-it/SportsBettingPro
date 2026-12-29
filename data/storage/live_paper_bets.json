@@ -57174,9 +57174,9 @@
   "spread": null,
   "bb_ts": 1798516088.267543,
   "stake": 50,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 48.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -57184,7 +57184,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -24.59
+  "clv": -24.59,
+  "final_score": [
+   88,
+   98
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1798516106.482004,
