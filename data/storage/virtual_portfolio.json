@@ -1,5 +1,5 @@
 {
-  "balance": 12952.53,
+  "balance": 12892.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -667,6 +667,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798573500.0,
       "created_at": "2026-12-29T04:01:00.769543+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_米尔沃尔_朴茨茅斯_和局",
+      "sport": "football",
+      "league": "英格兰冠军联赛",
+      "home_team": "米尔沃尔",
+      "away_team": "朴茨茅斯",
+      "home_cn": "米尔沃尔",
+      "away_cn": "朴茨茅斯",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.33,
+      "stake": 30,
+      "model_prob": 0.4369,
+      "ev_pct": 45.47,
+      "pin_odds": 2.21,
+      "fair_price": 2.2891,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798573500.0,
+      "created_at": "2026-12-29T04:06:35.363690+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_克鲁_特兰米尔_和局",
+      "sport": "football",
+      "league": "英格兰乙级联赛",
+      "home_team": "克鲁",
+      "away_team": "特兰米尔",
+      "home_cn": "克鲁",
+      "away_cn": "特兰米尔",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.5,
+      "stake": 30,
+      "model_prob": 0.4165,
+      "ev_pct": 45.78,
+      "pin_odds": 2.29,
+      "fair_price": 2.4008,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798573500.0,
+      "created_at": "2026-12-29T04:06:35.363763+00:00",
       "track_only": false
     }
   ],
@@ -23658,8 +23704,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-29",
-    "used": 180.0,
-    "bets": 6
+    "used": 240.0,
+    "bets": 8
   },
   "updated": null
 }
