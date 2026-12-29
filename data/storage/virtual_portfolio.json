@@ -1,5 +1,5 @@
 {
-  "balance": 12842.53,
+  "balance": 12792.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -736,6 +736,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798592400.0,
       "created_at": "2026-12-29T04:55:23.374175+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_西雅图海怪_费城飞人_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "西雅图海怪",
+      "away_team": "费城飞人",
+      "home_cn": "西雅图海怪",
+      "away_cn": "费城飞人",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 1.91,
+      "stake": 50,
+      "model_prob": 0.5528,
+      "ev_pct": 5.59,
+      "pin_odds": 1.7353,
+      "fair_price": 1.8089,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798598400.0,
+      "created_at": "2026-12-29T05:21:10.316311+00:00",
       "track_only": false
     }
   ],
@@ -23727,8 +23750,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-29",
-    "used": 290.0,
-    "bets": 9
+    "used": 340.0,
+    "bets": 10
   },
   "updated": null
 }
