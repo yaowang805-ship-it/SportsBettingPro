@@ -14628,7 +14628,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-27T05:39:17Z,basketball,Croatia Basketball Premier League,Kvarner 2010,KK Split,,,让分主胜,hc,1.94,0,1.7715,9.51,0,2,1798477200,ALL,pinnacle,,,ws_scan,,+3.5,6310751,,
 2026-12-27T05:48:31Z,basketball,China CBA,Zhejiang Golden Bulls,Ningbo Rockets,,,小分,ou,1.89,0,1.7276,9.4,0,3,1798371300,ALL,pinnacle,,,ws_scan,,165.5,6103398,,
 2026-12-27T05:48:31Z,basketball,China CBA,Zhejiang Golden Bulls,Ningbo Rockets,,,小分,ou,1.89,0,1.7276,9.4,0,3,1798371300,ALL,pinnacle,,,drop,,165.5,6103398,,
-2026-12-27T05:49:14Z,football,England League One,Wycombe Wanderers,Stevenage FC,,,让球主胜,hc,1.97,0,1.9284,2.16,0,2,1798573500,ALL,pinnacle,,,ws_scan,,-0.5,6112295,,
+2026-12-27T05:49:14Z,football,England League One,Wycombe Wanderers,Stevenage FC,,,让球主胜,hc,1.97,0,1.9284,2.16,0,2,1798573500,ALL,pinnacle,,,ws_scan,,-0.5,6112295,1,odds_changed
 2026-12-27T05:57:00Z,basketball,Australia NBL,Brisbane Bullets,Cairns Taipans,,,小分,ou,1.93,0,1.8901,2.11,0,3,1798351200,ALL,pinnacle,,,ws_scan,,196.5,5074488,1,odds_changed
 2026-12-27T05:57:00Z,basketball,Australia NBL,Brisbane Bullets,Cairns Taipans,,,小分,ou,1.93,0,1.8901,2.11,0,3,1798351200,ALL,pinnacle,,,drop,,196.5,5074488,1,odds_changed
 2026-12-27T06:00:25Z,ice_hockey,NHL,St. Louis Blues,New York Rangers,,,大分,ou,1.97,0,1.8559,6.15,0,1,1798408800,BB,pinnacle,,,ws_scan,,6.0,5976666,,
@@ -15324,3 +15324,5 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-29T10:06:27Z,football,England League Two,Grimsby Town,Oldham Athletic,,,大球,ou,2.05,0,1.9964,2.69,0,2,1798573500,ALL,pinnacle,,,ws_scan,,3.0,6312422,,
 2026-12-29T10:11:44Z,football,Morocco Botola Pro,RS Berkane,FUS Rabat,,,大球,ou,1.82,0,1.7388,4.67,0,2,1798660800,ALL,pinnacle,,,ws_scan,,2.0,6130680,,
 2026-12-29T10:21:15Z,football,England Championship League,Bristol City,Stoke City,,,和局,1x2,3.35,2.19,2.2572,48.41,30,2,1798573500.0,BB,,,,push,,,,,
+2026-12-29T10:24:58Z,football,England League One,Blackpool,Bradford City,,,和局,1x2,3.53,2.32,2.4058,46.73,30,2,1798573500.0,FB,,,,push,,,,,
+2026-12-29T10:24:58Z,football,England League One,Blackpool,Bradford City,,,让球主胜,hc,1.88,1.5208,1.6295,15.37,0,2,1798573500.0,BB,,,,push,,+0.5,,,
