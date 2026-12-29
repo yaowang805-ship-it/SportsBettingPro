@@ -15181,8 +15181,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-29T02:11:13Z,basketball,British Basketball Super League,Caledonia Gladiators,Cheshire Phoenix,,,主胜,1x2,2.55,0,2.4932,2.28,0,2,1798572600,ALL,pinnacle,,,ws_scan,,,6311504,,
 2026-12-29T02:18:05Z,football,Algeria Ligue 2,CR Beni Thour,JSM Skikda,,,主胜,1x2,3.38,0,3.2525,3.92,0,3,1798549200,ALL,pinnacle,,,ws_scan,,,6311929,,
 2026-12-29T02:25:45Z,basketball,Turkey Basketball Super League Women,Botas SK (w),Emlak Konut SK (w),,,客胜,1x2,1.75,0,1.7156,2.0,0,2,1798639200,ALL,pinnacle,,,ws_scan,,,6320249,,
-2026-12-29T02:56:14Z,basketball,Turkey Basketball Super League Women,Botas SK (w),Emlak Konut SK (w),,,让分客胜,hc,1.92,0,1.8696,2.69,0,2,1798639200,ALL,pinnacle,,,ws_scan,,-4.5,6118585,,
-2026-12-29T02:56:34Z,basketball,Turkey Basketball Super League Women,Botas SK (w),Emlak Konut SK (w),,,主胜,1x2,2.67,0,2.5993,2.72,0,2,1798639200,ALL,pinnacle,,,ws_scan,,,6118585,,
+2026-12-29T02:56:14Z,basketball,Turkey Basketball Super League Women,Botas SK (w),Emlak Konut SK (w),,,让分客胜,hc,1.92,0,1.8696,2.69,0,2,1798639200,ALL,pinnacle,,,ws_scan,,-4.5,6118585,1,odds_changed
+2026-12-29T02:56:34Z,basketball,Turkey Basketball Super League Women,Botas SK (w),Emlak Konut SK (w),,,主胜,1x2,2.67,0,2.5993,2.72,0,2,1798639200,ALL,pinnacle,,,ws_scan,,,6118585,1,odds_changed
 2026-12-29T03:01:54Z,basketball,NBA,Charlotte Hornets,Orlando Magic,,,大分,ou,1.92,0,1.8268,5.1,0,1,1798588800,ALL,pinnacle,,,ws_scan,,205.5,6228029,,
 2026-12-29T03:03:05Z,football,Algeria Ligue 2,RC Kouba,GC Mascara,,,小球,ou,1.96,0,1.919,2.14,0,3,1798549200,ALL,pinnacle,,,ws_scan,,2.0,6311931,,
 2026-12-29T03:05:30Z,football,Algeria Ligue 2,MO Constantine,JS Djijel,,,主胜,1x2,1.66,0,1.6234,2.25,0,3,1798549200,ALL,pinnacle,,,ws_scan,,,6311839,,
@@ -15320,3 +15320,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-29T09:24:58Z,football,England League One,Blackpool,Bradford City,,,让球主胜,hc,1.87,1.5263,1.6349,14.38,0,2,1798573500.0,BB,,,,push,,+0.5,,,
 2026-12-29T09:24:58Z,football,England League Two,Gillingham FC,Barnet FC,,,让球主胜,hc,1.88,1.5076,1.6241,15.75,0,2,1798573500.0,BB,,,,push,,+0.5,,,
 2026-12-29T09:24:58Z,football,Australia A-League Women,Brisbane Roar FC (w),Perth Glory FC (w),,,让球主胜,hc,1.89,1.4975,1.6202,16.65,0,4,1798609800.0,FB,,,,push,,+0.5,,,
+2026-12-29T09:45:51Z,ice_hockey,Sweden Hockey Allsvenskan,IK Oskarshamn,Nybro Vikings IF,,,让球主胜,hc,1.94,0,1.877,3.35,0,2,1798567200,BB,pinnacle,,,ws_scan,,-1.5,6113020,,
+2026-12-29T10:06:27Z,football,England League Two,Grimsby Town,Oldham Athletic,,,大球,ou,2.05,0,1.9964,2.69,0,2,1798573500,ALL,pinnacle,,,ws_scan,,3.0,6312422,,
+2026-12-29T10:11:44Z,football,Morocco Botola Pro,RS Berkane,FUS Rabat,,,大球,ou,1.82,0,1.7388,4.67,0,2,1798660800,ALL,pinnacle,,,ws_scan,,2.0,6130680,,
+2026-12-29T10:21:15Z,football,England Championship League,Bristol City,Stoke City,,,和局,1x2,3.35,2.19,2.2572,48.41,30,2,1798573500.0,BB,,,,push,,,,,
