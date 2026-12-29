@@ -58101,5 +58101,37 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -0.68
+ },
+ {
+  "ts": 1798522785.1997519,
+  "match_id": 5458421,
+  "market_id": 158027387,
+  "option_type": 5,
+  "sport": 3,
+  "home": "丹佛掘金",
+  "away": "明尼苏达森林狼",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 218.5,
+  "bsc": [
+   82,
+   89
+  ],
+  "bb_odds": 1.88,
+  "fair": 1.8497,
+  "ev": 3.97,
+  "spread": null,
+  "bb_ts": 1798522784.24176,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
  }
 ]
