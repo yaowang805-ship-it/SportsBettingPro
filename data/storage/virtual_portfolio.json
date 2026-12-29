@@ -1,5 +1,5 @@
 {
-  "balance": 12762.53,
+  "balance": 12682.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -782,6 +782,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798572600.0,
       "created_at": "2026-12-29T05:28:31.553875+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_匹兹堡企鹅_卡罗莱纳飓风_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "匹兹堡企鹅",
+      "away_team": "卡罗莱纳飓风",
+      "home_cn": "匹兹堡企鹅",
+      "away_cn": "卡罗莱纳飓风",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 1.89,
+      "stake": 50,
+      "model_prob": 0.5516,
+      "ev_pct": 4.26,
+      "pin_odds": 1.7407,
+      "fair_price": 1.8128,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798588800.0,
+      "created_at": "2026-12-29T05:47:17.682736+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_北安普敦_切尔滕汉姆_和局",
+      "sport": "football",
+      "league": "英格兰乙级联赛",
+      "home_team": "北安普敦",
+      "away_team": "切尔滕汉姆",
+      "home_cn": "北安普敦",
+      "away_cn": "切尔滕汉姆",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.45,
+      "stake": 30,
+      "model_prob": 0.422,
+      "ev_pct": 45.59,
+      "pin_odds": 2.26,
+      "fair_price": 2.3697,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798573500.0,
+      "created_at": "2026-12-29T05:47:17.682780+00:00",
       "track_only": false
     }
   ],
@@ -23773,8 +23819,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-29",
-    "used": 370.0,
-    "bets": 11
+    "used": 450.0,
+    "bets": 13
   },
   "updated": null
 }
