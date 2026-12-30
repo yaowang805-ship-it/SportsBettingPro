@@ -1,5 +1,5 @@
 {
-  "balance": 12462.53,
+  "balance": 12422.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -828,6 +828,52 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798609800.0,
       "created_at": "2026-12-30T01:14:42.057768+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_布里斯班狮吼_珀斯光荣_和局",
+      "sport": "football",
+      "league": "澳大利亚甲级联赛",
+      "home_team": "布里斯班狮吼",
+      "away_team": "珀斯光荣",
+      "home_cn": "布里斯班狮吼",
+      "away_cn": "珀斯光荣",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.93,
+      "stake": 30,
+      "model_prob": 0.4273,
+      "ev_pct": 67.92,
+      "pin_odds": 2.24,
+      "fair_price": 2.3404,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798620000.0,
+      "created_at": "2026-12-30T01:15:11.414626+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_马肯尼全明星_泰鼎_FC_客胜",
+      "sport": "football",
+      "league": "赞比亚超级联赛",
+      "home_team": "马肯尼全明星",
+      "away_team": "泰鼎 FC",
+      "home_cn": "马肯尼全明星",
+      "away_cn": "泰鼎 FC",
+      "market": "1x2",
+      "market_type": "客胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 1.95,
+      "stake": 10,
+      "model_prob": 0.544,
+      "ev_pct": 6.09,
+      "pin_odds": 1.7634,
+      "fair_price": 1.8381,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798635600.0,
+      "created_at": "2026-12-30T01:15:11.414679+00:00",
       "track_only": false
     }
   ],
@@ -23894,8 +23940,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-30",
-    "used": 170.0,
-    "bets": 5
+    "used": 210.0,
+    "bets": 7
   },
   "updated": null
 }
