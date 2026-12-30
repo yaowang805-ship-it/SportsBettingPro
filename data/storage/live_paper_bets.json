@@ -86966,5 +86966,38 @@
   "clv_anchor": null,
   "clv_elapsed_s": null,
   "clv": -7.47
+ },
+ {
+  "ts": 1798593096.462409,
+  "match_id": 6072377,
+  "market_id": 158244660,
+  "option_type": 5,
+  "sport": 3,
+  "home": "瓦尔迪维亚",
+  "away": "奎利普尔",
+  "designation": "小球",
+  "sub": "over_under",
+  "line": 157.0,
+  "bsc": [
+   69,
+   66
+  ],
+  "bb_odds": 2.03,
+  "fair": 2.041,
+  "ev": 5.45,
+  "spread": null,
+  "bb_ts": 1798593096.027657,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -7.61
  }
 ]
