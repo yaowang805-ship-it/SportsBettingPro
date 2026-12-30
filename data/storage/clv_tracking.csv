@@ -15662,7 +15662,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-30T07:12:33Z,basketball,Slovakia Basketball League,Nitra Blue Wings,Slovan Bratislava,,,让分客胜,hc,1.82,0,1.6486,10.39,0,3,1798650000,BB,pinnacle,,,ws_scan,,-5.5,5304681,,
 2026-12-30T07:13:38Z,football,Hong Kong Premier League,North District FC,Eastern SC,,,客胜,1x2,4.16,0,3.8187,8.94,0,2,1798786800,ALL,pinnacle,,,ws_scan,,,6107526,1,odds_changed
 2026-12-30T07:13:42Z,football,Iraq Stars League,Al Minaa,Al Shorta SC,,,让球主胜,hc,1.76,0,1.6445,7.03,0,2,1798637400,ALL,pinnacle,,,ws_scan,,+0.5,5442581,,
-2026-12-30T07:16:41Z,football,France Ligue 1,Paris FC,Le Havre AC,,,客胜,1x2,8.55,0,8.2906,3.13,0,1,1798992900,ALL,pinnacle,,,ws_scan,,,6037046,,
+2026-12-30T07:16:41Z,football,France Ligue 1,Paris FC,Le Havre AC,,,客胜,1x2,8.55,0,8.2906,3.13,0,1,1798992900,ALL,pinnacle,,,ws_scan,,,6037046,1,odds_changed
 2026-12-30T07:24:32Z,football,Rwanda Premier League,Al Hilal Omdurman,Amagaju,,,让球主胜,hc,1.85,0,1.7434,6.11,0,2,1798635600,ALL,pinnacle,,,ws_scan,,-2,6118012,,
 2026-12-30T07:31:32Z,basketball,Australia NBL,Illawarra Hawks,SE Melbourne Phoenix,,,客胜,1x2,2.29,0,2.1302,7.5,0,3,1798698600,ALL,pinnacle,,,ws_scan,,,5074524,,
 2026-12-30T07:31:32Z,basketball,Australia NBL,Illawarra Hawks,SE Melbourne Phoenix,,,让分客胜,hc,1.9,0,1.8001,5.55,0,3,1798698600,ALL,pinnacle,,,ws_scan,,+3.5,5074524,,
@@ -15714,3 +15714,18 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-30T12:09:54Z,volleyball,Czech Republic Volleyball Extraliga,Odolena Voda,Kladno Volejbal CZ,,,主胜,1x2,2.7,2.4,2.5946,4.06,50,2,1798650000.0,BB/FB,,,,push,,,,,
 2026-12-30T12:10:17Z,football,UEFA Nations League A-Playoff,Slovenia,Wales,,,和局,1x2,3.6,0,2.2476,60.17,0,3,1806176700,ALL,pinnacle,,,pin_drop,,,6116109,,
 2026-12-30T12:10:23Z,football,England Premier League,Ipswich Town,Chelsea FC,,,和局,1x2,4.01,2.4,2.4731,62.14,30,1,1798661700.0,FB,,,,push,,,,,
+2026-12-30T12:12:11Z,tennis,World Tennis - M25 Marrakech Men Singles,Taha Baadi (MAR),Alex Marti Pujolras (ESP),,,主胜,1x2,4.77,0,4.6409,2.78,0,3,1798636740,BB,pinnacle,,,ws_scan,,,6148058,,
+2026-12-30T12:16:08Z,football,Spain Tercera Division,CD Bezana,Castro FC,,,让球客胜,hc,1.99,0,1.695,17.4,0,4,1798657200,ALL,pinnacle,,,pin_drop,,+1,6323606,,
+2026-12-30T12:19:27Z,basketball,Korea Basketball League,Anyang Jung Kwan Jang Red Boosters,Samsung Thunders,,,小分,ou,1.87,0,1.7309,8.04,0,3,1798720200,BB,pinnacle,,,ws_scan,,161.5,6123081,1,odds_changed
+2026-12-30T12:20:07Z,football,UEFA Nations League A-Playoff,Bosnia and Herzegovina,Denmark,,,让球主胜,hc,1.81,0,1.6421,10.23,0,3,1806003900,BB,pinnacle,,,ws_scan,,+0.5,5947759,,
+2026-12-30T12:20:34Z,football,UEFA Nations League A-Playoff,Ireland,Croatia,,,主胜,1x2,4.03,0,3.6686,9.85,0,3,1806176700,ALL,pinnacle,,,ws_scan,,,6116100,,
+2026-12-30T12:20:34Z,football,UEFA Nations League A-Playoff,Ireland,Croatia,,,让球主胜,hc,2.03,0,1.8339,10.69,0,3,1806176700,ALL,pinnacle,,,ws_scan,,+0.5,6116100,,
+2026-12-30T12:21:27Z,football,Egypt Second Division B,Diamond SC,Al Shanwani,,,大球,ou,1.99,0,1.8701,6.41,0,3,1798633800,BB,pinnacle,,,pin_drop,,2.5,6147858,,
+2026-12-30T12:22:41Z,tennis,World Tennis - M25 Marrakech Men Singles,Taha Baadi (MAR),Alex Marti Pujolras (ESP),,,主胜,1x2,4.77,0,4.6409,2.78,0,3,1798637280,BB,pinnacle,,,ws_scan,,,6148058,,
+2026-12-30T12:22:43Z,tennis,World Tennis - M25 Bali Men Singles,Ryuki Matsuda (JPN),Gunawan Trismuwantara (INA),,,让盘客胜,hc,2.88,0,2.8048,2.68,0,3,1798677000,BB,pinnacle,,,ws_scan,,+1.5,6155000,,
+2026-12-30T12:24:18Z,football,Egypt Second Division B,Gezira,Delphi,,,大球,ou,1.94,0,1.9006,2.07,0,3,1798633800,BB,pinnacle,,,drop,,2.5,6147874,1,odds_changed
+2026-12-30T12:25:38Z,basketball,Sweden Basketball League,Boras Basket,Hogsbo Basket,,,客胜,1x2,9.0,0,7.9205,13.63,0,3,1798653840,ALL,pinnacle,,,pin_drop,,,6108849,,
+2026-12-30T12:32:43Z,tennis,World Tennis - M25 Marrakech Men Singles,Taha Baadi (MAR),Alex Marti Pujolras (ESP),,,主胜,1x2,4.77,0,4.6409,2.78,0,3,1798637760,BB,pinnacle,,,ws_scan,,,6148058,,
+2026-12-30T12:40:03Z,basketball,NBA,Golden State Warriors,Houston Rockets,,,大分,ou,1.94,0,1.8926,2.5,0,1,1798686000,ALL,pinnacle,,,ws_scan,,220.5,6228040,,
+2026-12-30T12:41:34Z,football,Rwanda Premier League,Al Hilal Omdurman,Amagaju,,,小球,ou,1.94,0,1.8925,2.51,0,2,1798635600,ALL,pinnacle,,,ws_scan,,3.0,6321767,,
+2026-12-30T12:42:23Z,football,Saudi Arabia Division 1,Damac FC,AL Jabalain FC,,,和局,1x2,3.19,2.16,2.3146,37.82,30,2,1798720800.0,BB,,,,push,,,,,
