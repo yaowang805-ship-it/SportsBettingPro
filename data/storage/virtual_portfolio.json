@@ -1,5 +1,5 @@
 {
-  "balance": 12772.53,
+  "balance": 12722.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -598,6 +598,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798684200.0,
       "created_at": "2026-12-30T22:40:19.418884+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_over_under_维加斯黄金骑士_圣路易斯蓝调_大分(60)",
+      "sport": "ice_hockey",
+      "league": "NHL 美国冰球联盟",
+      "home_team": "维加斯黄金骑士",
+      "away_team": "圣路易斯蓝调",
+      "home_cn": "维加斯黄金骑士",
+      "away_cn": "圣路易斯蓝调",
+      "market": "over_under",
+      "market_type": "大分(6.0)",
+      "sub_market": "ou",
+      "line": "6.0",
+      "odds": 1.86,
+      "stake": 50,
+      "model_prob": 0.5578,
+      "ev_pct": 3.74,
+      "pin_odds": 1.7299,
+      "fair_price": 1.7929,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798747200.0,
+      "created_at": "2026-12-30T22:44:18.290980+00:00",
       "track_only": false
     }
   ],
@@ -23874,8 +23897,8 @@
   ],
   "daily_budget": {
     "date": "2026-12-31",
-    "used": 50.0,
-    "bets": 1
+    "used": 100.0,
+    "bets": 2
   },
   "updated": null
 }
