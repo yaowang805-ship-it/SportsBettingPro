@@ -15893,5 +15893,13 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-31T04:16:37Z,football,Jamaica Premier League,Tivoli Gardens,Tru Juice FC,,,让球主胜,hc,1.92,0,1.7161,11.88,0,2,1798747200,ALL,pinnacle,,,ws_scan,,+0.5,5784764,,
 2026-12-31T04:46:09Z,football,Wales Cymru Premier,Airbus UK Broughton,Connahs Quay Nomads FC,,,让球主胜,hc,2.0,0,1.7052,17.29,0,2,1798720200,ALL,pinnacle,,,pin_drop,,+0.5,5212169,,
 2026-12-31T04:50:05Z,football,Northern Ireland Championship,Strabane Athletic FC,Warrenpoint Town FC,,,主胜,1x2,3.54,0,3.4254,3.34,0,2,1798729200,ALL,pinnacle,,,ws_scan,,,6333780,,
-2026-12-31T05:03:58Z,basketball,Australia NBL,Cairns Taipans,New Zealand Breakers,,,客胜,1x2,2.58,0,2.5203,2.37,0,3,1798705800,ALL,pinnacle,,,ws_scan,,,5074538,,
+2026-12-31T05:03:58Z,basketball,Australia NBL,Cairns Taipans,New Zealand Breakers,,,客胜,1x2,2.58,0,2.5203,2.37,0,3,1798705800,ALL,pinnacle,,,ws_scan,,,5074538,1,odds_changed
 2026-12-31T05:15:44Z,football,Australia A-League,Central Coast Mariners FC,Melbourne City FC,,,和局,1x2,4.46,2.18,2.3224,92.04,30,2,1798704000.0,BB,,,,push,,,,,
+2026-12-31T05:17:53Z,football,Germany Bundesliga,Werder Bremen,Union Berlin,,,让球客胜,hc,1.93,0,1.6468,17.19,0,1,1799591400,ALL,pinnacle,,,pin_drop,,+1,5202692,,
+2026-12-31T05:22:58Z,basketball,Australia WNBL,Townsville Fire (w),Bendigo Spirit (w),,,小分,ou,1.89,0,1.723,9.69,0,4,1798704000,ALL,pinnacle,,,drop,,164.5,6124250,1,odds_changed
+2026-12-31T05:28:39Z,basketball,Australia NBL,Illawarra Hawks,SE Melbourne Phoenix,,,小分,ou,1.94,0,1.8869,2.82,0,3,1798698600,ALL,pinnacle,,,drop,,200.5,5074524,1,odds_changed
+2026-12-31T05:39:01Z,tennis,World Tennis - M25 Marrakech Men Singles,Yassine Dlimi (MAR),Tiago Pereira (POR),,,让盘主胜,hc,1.67,0,1.6242,2.82,0,3,1798718400,BB,pinnacle,,,ws_scan,,+1.5,6158166,,
+2026-12-31T05:40:48Z,basketball,Australia WNBL,Townsville Fire (w),Bendigo Spirit (w),,,让分客胜,hc,1.86,0,1.8205,2.17,0,4,1798704000,ALL,pinnacle,,,drop,,+5.5,5010650,,
+2026-12-31T05:54:24Z,football,Israel Liga Alef,Hapoel Herzliya,Kfar Saba 1928,,,主胜,1x2,1.99,0,1.9208,3.6,0,3,1798732800,BB,pinnacle,,,ws_scan,,,6157626,,
+2026-12-31T06:09:13Z,ice_hockey,AHL,Coachella Valley Firebirds,San Diego Gulls,,,大分,ou,1.92,0,1.7995,6.7,0,3,1798765200,BB,pinnacle,,,ws_scan,,5.5,6128826,,
+2026-12-31T06:10:06Z,ice_hockey,AHL,Coachella Valley Firebirds,San Diego Gulls,,,大分,ou,1.92,1.6897,1.7995,6.7,50,3,1798765200.0,BB/FB,,,,push,,5.5,,,
