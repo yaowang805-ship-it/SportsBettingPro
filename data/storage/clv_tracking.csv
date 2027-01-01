@@ -14934,8 +14934,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-28T03:11:38Z,football,Scotland Highland League,Nairn County,Inverurie Loco Works,,,让球主胜,hc,1.94,0,1.834,5.78,0,3,1798470000,ALL,pinnacle,,,ws_scan,,+1,6074797,,
 2026-12-28T03:36:18Z,american_football,NFL,Miami Dolphins,Buffalo Bills,,,主胜,1x2,9.0,0,4.8743,84.64,0,1,1798999200,BB,pinnacle,,,pin_drop,,,5484226,,
 2026-12-28T04:02:16Z,football,England National League,FC Halifax Town,Scunthorpe United,,,让球客胜,hc,1.86,0,1.5954,16.58,0,3,1798470000,ALL,pinnacle,,,pin_drop,,+1,5321203,,
-2026-12-28T04:13:32Z,football,Saudi Arabia Professional League,Al Diriyah,AL Shabab FC (KSA),,,和局,1x2,3.69,0,2.65,39.25,0,3,1798901700,BB,pinnacle,,,pin_drop,,,6136491,,
-2026-12-28T04:13:32Z,football,Saudi Arabia Professional League,Al Diriyah,AL Shabab FC (KSA),,,让球主胜,hc,1.87,0,1.6358,14.32,0,3,1798901700,BB,pinnacle,,,pin_drop,,+0.5,6136491,,
+2026-12-28T04:13:32Z,football,Saudi Arabia Professional League,Al Diriyah,AL Shabab FC (KSA),,,和局,1x2,3.69,0,2.65,39.25,0,3,1798901700,BB,pinnacle,,,pin_drop,,,6136491,1,odds_changed
+2026-12-28T04:13:32Z,football,Saudi Arabia Professional League,Al Diriyah,AL Shabab FC (KSA),,,让球主胜,hc,1.87,0,1.6358,14.32,0,3,1798901700,BB,pinnacle,,,pin_drop,,+0.5,6136491,1,odds_changed
 2026-12-28T04:28:57Z,basketball,China CBA,Shandong Hi Speed Kirin,Liaoning Flying Leopards,,,小分,ou,1.88,0,1.8418,2.07,0,3,1798457700,ALL,pinnacle,,,pin_drop,,190.5,6111425,,
 2026-12-28T04:30:48Z,basketball,China CBA,Shandong Hi Speed Kirin,Liaoning Flying Leopards,,,让分主胜,hc,1.84,0,1.7691,4.01,0,3,1798457700,ALL,pinnacle,,,drop,,+1.5,5747292,1,odds_changed
 2026-12-28T04:30:48Z,basketball,China CBA,Shandong Hi Speed Kirin,Liaoning Flying Leopards,,,让分主胜,hc,1.84,0,1.7691,4.01,0,3,1798457700,ALL,pinnacle,,,ws_scan,,+1.5,5747292,1,odds_changed
@@ -16381,3 +16381,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T22:43:19Z,football,England National League,Sutton United,Harrogate Town,,,让球主胜,hc,1.81,1.5102,1.6373,10.55,0,3,1798902000.0,BB,,,,push,,+0.5,,,
 2027-01-01T22:43:19Z,football,England National League North,Scarborough Athletic,Chester FC,,,让球主胜,hc,1.93,1.5263,1.659,16.34,0,3,1798902000.0,FB,,,,push,,+0.5,,,
 2027-01-01T22:43:19Z,football,Saudi Arabia Professional League,Al Diriyah,AL Shabab FC (KSA),,,让球主胜,hc,1.84,1.5263,1.6514,11.42,0,3,1798901700.0,BB/FB,,,,push,,+0.5,,,
+2027-01-01T23:04:27Z,football,Qatar Emir Cup,AL Markhiya,Al Khor SC,,,客胜,1x2,3.21,0,3.1467,2.01,0,3,1798905600,ALL,pinnacle,,,ws_scan,,,6133798,,
+2027-01-01T23:28:13Z,ice_hockey,NHL,Columbus Blue Jackets,Boston Bruins,,,大分,ou,1.9,0,1.8434,3.07,0,1,1798934400,BB,pinnacle,,,ws_scan,,6.0,6138698,,
+2027-01-01T23:50:24Z,volleyball,Japan SV League Women,Denso Airybees (w),Gunma Bank Green Wings (w),,,主胜,1x2,2.74,0,2.5377,7.97,0,4,1798866300,ALL,pinnacle,,,ws_scan,,,5274431,,
+2027-01-01T23:51:40Z,volleyball,Japan SV League Women,Denso Airybees (w),Gunma Bank Green Wings (w),,,主胜,1x2,2.74,2.29,2.5377,7.97,50,4,1798866300.0,BB,,,,push,,,,,
