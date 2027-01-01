@@ -1,5 +1,5 @@
 {
-  "balance": 12712.53,
+  "balance": 12622.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -529,6 +529,75 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798815600.0,
       "created_at": "2027-01-01T09:55:48.072848+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_北安普敦_布里斯托尔城流浪_和局",
+      "sport": "football",
+      "league": "英格兰乙级联赛",
+      "home_team": "北安普敦",
+      "away_team": "布里斯托尔城流浪",
+      "home_cn": "北安普敦",
+      "away_cn": "布里斯托尔城流浪",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.14,
+      "stake": 30,
+      "model_prob": 0.4585,
+      "ev_pct": 43.98,
+      "pin_odds": 2.09,
+      "fair_price": 2.1809,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798902000.0,
+      "created_at": "2027-01-01T22:43:15.196774+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_拉茨流浪者_阿布罗斯_和局",
+      "sport": "football",
+      "league": "苏格兰冠军联赛",
+      "home_team": "拉茨流浪者",
+      "away_team": "阿布罗斯",
+      "home_cn": "拉茨流浪者",
+      "away_cn": "阿布罗斯",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.76,
+      "stake": 30,
+      "model_prob": 0.4235,
+      "ev_pct": 59.25,
+      "pin_odds": 2.24,
+      "fair_price": 2.361,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798902000.0,
+      "created_at": "2027-01-01T22:43:15.196820+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_巴福特城_布拉克利_和局",
+      "sport": "football",
+      "league": "英格兰足球全国联赛北区",
+      "home_team": "巴福特城",
+      "away_team": "布拉克利",
+      "home_cn": "巴福特城",
+      "away_cn": "布拉克利",
+      "market": "1x2",
+      "market_type": "和局",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 3.5,
+      "stake": 30,
+      "model_prob": 0.4065,
+      "ev_pct": 42.27,
+      "pin_odds": 2.29,
+      "fair_price": 2.4601,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798902000.0,
+      "created_at": "2027-01-01T22:43:15.196849+00:00",
       "track_only": false
     }
   ],
@@ -24029,9 +24098,9 @@
     }
   ],
   "daily_budget": {
-    "date": "2027-01-01",
-    "used": 430.0,
-    "bets": 13
+    "date": "2027-01-02",
+    "used": 90.0,
+    "bets": 3
   },
   "updated": null
 }
