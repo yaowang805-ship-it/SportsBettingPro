@@ -65054,9 +65054,9 @@
   "spread": null,
   "bb_ts": 1798790597.453038,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -40.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -65064,7 +65064,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -55.2
+  "clv": -55.2,
+  "final_score": [
+   3,
+   1
+  ],
+  "line_semantics": "relative"
  },
  {
   "ts": 1798790624.047211,
@@ -65087,9 +65092,9 @@
   "spread": null,
   "bb_ts": 1798790623.629289,
   "stake": 80,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -80.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -65097,7 +65102,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 28.96,
-  "clv": 6.24
+  "clv": 6.24,
+  "final_score": [
+   0,
+   2
+  ]
  },
  {
   "ts": 1798790680.426293,
@@ -66968,5 +66977,37 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 488.73,
   "clv": -8.81
+ },
+ {
+  "ts": 1798797839.5111082,
+  "match_id": 6101195,
+  "market_id": 158853017,
+  "option_type": 1,
+  "sport": 5,
+  "home": "玛雅·查林斯卡 (波兰)",
+  "away": "贝琳达·班琪 (瑞士)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": 4.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.81,
+  "fair": 1.7421,
+  "ev": 6.38,
+  "spread": null,
+  "bb_ts": 1798797838.2263098,
+  "stake": 70,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]
