@@ -66392,16 +66392,20 @@
   "spread": null,
   "bb_ts": 1798793900.5365498,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 54.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
-  "clv_elapsed_s": null
+  "clv_elapsed_s": null,
+  "final_score": [
+   2,
+   0
+  ]
  },
  {
   "ts": 1798794109.3027358,
@@ -68226,9 +68230,9 @@
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
   "sbo_direction": "none",
-  "clv_sign": null,
-  "clv_anchor": null,
-  "clv_elapsed_s": null,
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 409.24,
   "clv": -6.53
  },
  {
@@ -68262,5 +68266,38 @@
   "clv_sign": null,
   "clv_anchor": "no_outcome",
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1798801120.303286,
+  "match_id": 6161405,
+  "market_id": 158710730,
+  "option_type": 2,
+  "sport": 5,
+  "home": "加布里尔·博西奥 (意大利)",
+  "away": "乔瓦尼·乔卡 (意大利)",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 8.6,
+  "fair": 5.3852,
+  "ev": 6.66,
+  "spread": null,
+  "bb_ts": 1798801119.499603,
+  "stake": 20,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 6.09,
+  "clv": 73.74
  }
 ]
