@@ -83431,6 +83431,39 @@
   "sbo_direction": "none",
   "clv_sign": -1,
   "clv_anchor": "drop",
-  "clv_elapsed_s": 17.49
+  "clv_elapsed_s": 17.49,
+  "clv": 26.14
+ },
+ {
+  "ts": 1798847775.88944,
+  "match_id": 6101220,
+  "market_id": 158783159,
+  "option_type": 1,
+  "sport": 5,
+  "home": "黛安·帕里 (法国)",
+  "away": "艾玛·拉杜卡努 (英国)",
+  "designation": "让局主胜",
+  "sub": "handicap_games",
+  "line": 3.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 1.83,
+  "fair": 1.8232,
+  "ev": 3.06,
+  "spread": null,
+  "bb_ts": 1798847775.604521,
+  "stake": 50,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
  }
 ]
