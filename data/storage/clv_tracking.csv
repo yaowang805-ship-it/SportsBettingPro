@@ -15489,7 +15489,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-29T19:47:08Z,football,Belgium Pro League,KVC Westerlo,KV Kortrijk,,,和局,1x2,3.79,0,2.6729,41.79,0,2,1800128700,ALL,pinnacle,,,pin_drop,,,5153200,1,odds_changed
 2026-12-29T19:55:08Z,football,England League One,Reading FC,Peterborough United,,,让球客胜,hc,1.97,0,1.6489,19.47,0,2,1798574400,ALL,pinnacle,,,pin_drop,,+1,6312436,,
 2026-12-29T20:00:10Z,basketball,Portugal Basketball League,SC Braga,Ovarense Basquetebol,,,客胜,1x2,2.01,0,1.9196,4.71,0,2,1798578000,ALL,pinnacle,,,ws_scan,,,6108856,1,odds_changed
-2026-12-29T20:11:33Z,football,England Championship League,Middlesbrough FC,Preston North End,,,客胜,1x2,12.8,0,11.9287,7.3,0,2,1798815600,ALL,pinnacle,,,ws_scan,,,6131728,,
+2026-12-29T20:11:33Z,football,England Championship League,Middlesbrough FC,Preston North End,,,客胜,1x2,12.8,0,11.9287,7.3,0,2,1798815600,ALL,pinnacle,,,ws_scan,,,6131728,1,odds_changed
 2026-12-29T20:11:49Z,football,England League One,Stockport County FC,Burton Albion,,,客胜,1x2,11.5,0,11.1055,3.55,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,6340611,,
 2026-12-29T20:11:55Z,football,England League One,Leyton Orient,Oxford United,,,大球,ou,1.81,0,1.7719,2.15,0,2,1798815600,ALL,pinnacle,,,ws_scan,,2.5,6318955,,
 2026-12-29T20:11:55Z,football,England League Two,Walsall FC,Cheltenham Town,,,让球客胜,hc,1.8,0,1.6157,11.41,0,2,1798815600,ALL,pinnacle,,,ws_scan,,+1,6333502,,
@@ -16166,8 +16166,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T09:33:22Z,football,England Championship League,Bristol City,West Ham United,,,和局,1x2,3.76,2.37,2.4531,53.28,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T09:33:22Z,football,England League One,Sheffield Wednesday,Huddersfield Town,,,和局,1x2,3.59,2.4,2.4892,44.22,30,2,1798815600.0,FB,,,,push,,,,,
 2027-01-01T09:33:22Z,football,England League Two,Crewe Alexandra,Oldham Athletic,,,和局,1x2,3.5,2.31,2.4095,45.26,30,2,1798815600.0,FB,,,,push,,,,,
-2027-01-01T09:37:56Z,football,Israel Liga Alef,Hapoel Hadera,FC Holon Yermiyahu,,,让球客胜,hc,1.94,0,1.8826,3.05,0,3,1798798800,BB,pinnacle,,,ws_scan,,+0.5,5409675,,
-2027-01-01T09:38:59Z,football,Israel Liga Alef,Hapoel Hadera,FC Holon Yermiyahu,,,客胜,1x2,3.45,0,3.1042,11.14,0,3,1798798800,BB,pinnacle,,,ws_scan,,,5409675,,
+2027-01-01T09:37:56Z,football,Israel Liga Alef,Hapoel Hadera,FC Holon Yermiyahu,,,让球客胜,hc,1.94,0,1.8826,3.05,0,3,1798798800,BB,pinnacle,,,ws_scan,,+0.5,5409675,1,odds_changed
+2027-01-01T09:38:59Z,football,Israel Liga Alef,Hapoel Hadera,FC Holon Yermiyahu,,,客胜,1x2,3.45,0,3.1042,11.14,0,3,1798798800,BB,pinnacle,,,ws_scan,,,5409675,1,odds_changed
 2027-01-01T09:44:14Z,football,England League One,Wigan Athletic,Bradford City,,,和局,1x2,3.16,0,2.2027,43.46,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333427,,
 2027-01-01T09:44:39Z,football,England Championship League,Watford FC,Queens Park Rangers,,,和局,1x2,3.66,2.38,2.4588,48.85,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T09:44:39Z,football,England League One,Wigan Athletic,Bradford City,,,和局,1x2,3.16,2.13,2.2027,43.46,30,2,1798815600.0,FB,,,,push,,,,,
@@ -16197,8 +16197,13 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T10:08:47Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,小分,ou,1.87,0,1.8281,2.29,0,2,1798869900,BB,pinnacle,,,ws_scan,,162.5,5357557,1,odds_changed
 2027-01-01T10:09:20Z,football,England Championship League,Birmingham City,Portsmouth FC,,,和局,1x2,3.69,2.31,2.3873,54.57,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T10:10:31Z,football,England Premier League,Leeds United,Everton FC,,,和局,1x2,3.51,2.23,2.2886,53.37,30,1,1798833600.0,FB,,,,push,,,,,
-2027-01-01T10:10:31Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,让分客胜,hc,1.84,0,1.7841,3.13,0,2,1798869900,BB,pinnacle,,,ws_scan,,+1.5,5357550,,
-2027-01-01T10:10:31Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,小分,ou,1.87,0,1.8281,2.29,0,2,1798869900,BB,pinnacle,,,ws_scan,,157.5,5357550,,
+2027-01-01T10:10:31Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,让分客胜,hc,1.84,0,1.7841,3.13,0,2,1798869900,BB,pinnacle,,,ws_scan,,+1.5,5357550,1,odds_changed
+2027-01-01T10:10:31Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,小分,ou,1.87,0,1.8281,2.29,0,2,1798869900,BB,pinnacle,,,ws_scan,,157.5,5357550,1,odds_changed
 2027-01-01T10:11:07Z,football,England Championship League,Bristol City,West Ham United,,,和局,1x2,3.82,2.37,2.451,55.85,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T10:12:10Z,football,England League One,Sheffield Wednesday,Huddersfield Town,,,和局,1x2,3.58,2.4,2.4907,43.73,30,2,1798815600.0,FB,,,,push,,,,,
 2027-01-01T10:12:10Z,football,England League Two,Crewe Alexandra,Oldham Athletic,,,和局,1x2,3.5,2.31,2.4095,45.26,30,2,1798815600.0,FB,,,,push,,,,,
+2027-01-01T10:13:43Z,basketball,Japan B.League Premier,Saga Ballooners,Osaka Evessa,,,小分,ou,1.86,0,1.8088,2.83,0,2,1798866300,BB,pinnacle,,,drop,,157.5,5357545,1,odds_changed
+2027-01-01T10:13:55Z,football,Australia A-League,Central Coast Mariners FC,Western Sydney Wanderers FC,,,和局,1x2,4.76,0,2.9274,62.6,0,2,1799397600,BB,pinnacle,,,pin_drop,,,5276795,,
+2027-01-01T10:15:52Z,football,Israel Liga Alef,Hapoel Hadera,FC Holon Yermiyahu,,,主胜,1x2,1.96,0,1.8973,3.3,0,3,1798798800,BB,pinnacle,,,drop,,,5409675,1,odds_changed
+2027-01-01T10:15:52Z,football,Israel Liga Alef,Hapoel Hadera,FC Holon Yermiyahu,,,主胜,1x2,1.96,0,1.8841,4.03,0,3,1798798800,BB,pinnacle,,,ws_scan,,,5409675,1,odds_changed
+2027-01-01T10:17:16Z,football,England Championship League,West Bromwich Albion,Stoke City,,,和局,1x2,3.31,2.17,2.2343,48.14,30,2,1798815600.0,BB,,,,push,,,,,
