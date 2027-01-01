@@ -83400,5 +83400,37 @@
   "clv_anchor": "drop",
   "clv_elapsed_s": 39.29,
   "clv": -5.86
+ },
+ {
+  "ts": 1798847739.7660139,
+  "match_id": 6164638,
+  "market_id": 158852542,
+  "option_type": 2,
+  "sport": 5,
+  "home": "伊丽莎白·曼迪里克 (美国)",
+  "away": "维罗妮卡·埃尔亚韦茨 (斯洛文尼亚)",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 3.34,
+  "fair": 2.4955,
+  "ev": 4.6,
+  "spread": null,
+  "bb_ts": 1798847739.481921,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": -1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 17.49
  }
 ]
