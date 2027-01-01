@@ -15512,7 +15512,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-29T20:42:27Z,football,England Championship League,Southampton FC,Cardiff City,,,和局,1x2,4.15,0,2.9738,39.55,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333488,,
 2026-12-29T20:42:27Z,football,England Championship League,Bristol City,West Ham United,,,和局,1x2,3.89,0,2.5556,52.21,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333484,,
 2026-12-29T20:49:53Z,football,England Championship League,Derby County,Blackburn Rovers,,,和局,1x2,3.31,0,2.3353,41.74,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333485,,
-2026-12-29T21:12:56Z,football,England Championship League,Birmingham City,Portsmouth FC,,,和局,1x2,3.37,0,2.3881,41.12,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6131660,,
+2026-12-29T21:12:56Z,football,England Championship League,Birmingham City,Portsmouth FC,,,和局,1x2,3.37,0,2.3881,41.12,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6131660,1,odds_changed
 2026-12-29T21:15:03Z,football,England Championship League,Burnley FC,Sheffield United FC,,,和局,1x2,3.41,0,2.3925,42.53,0,2,1798824600,ALL,pinnacle,,,pin_drop,,,6132439,1,odds_changed
 2026-12-29T21:16:32Z,football,England Championship League,Swansea City,Charlton Athletic,,,让球客胜,hc,1.85,0,1.5983,15.75,0,2,1798815600,ALL,pinnacle,,,pin_drop,,+1,6333489,,
 2026-12-29T21:24:45Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Shimane Susanoo Magic,,,大分,ou,1.85,0,1.7093,8.23,0,3,1798607100,BB,pinnacle,,,pin_drop,,163.5,5357531,1,odds_changed
@@ -16101,7 +16101,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-31T23:51:39Z,basketball,NBA,Phoenix Suns,New York Knicks,,,客胜,1x2,2.03,0,1.9624,3.44,0,1,1798768800,ALL,pinnacle,,,ws_scan,,,5458458,1,odds_changed
 2026-12-31T23:51:40Z,basketball,NBA,Phoenix Suns,New York Knicks,,,客胜,1x2,2.03,0,1.9624,3.44,0,1,1798768800,ALL,pinnacle,,,drop,,,5458458,1,odds_changed
 2026-12-31T23:53:29Z,ice_hockey,AHL,Iowa Wild,Texas Stars,,,大分,ou,2.03,0,1.8699,8.56,0,3,1798761600,BB,pinnacle,,,ws_scan,,5.5,6128821,,
-2026-12-31T23:58:20Z,football,England Championship League,Birmingham City,Portsmouth FC,,,小球,ou,1.97,0,1.9212,2.54,0,2,1798815600,ALL,pinnacle,,,ws_scan,,2.5,6131660,,
+2026-12-31T23:58:20Z,football,England Championship League,Birmingham City,Portsmouth FC,,,小球,ou,1.97,0,1.9212,2.54,0,2,1798815600,ALL,pinnacle,,,ws_scan,,2.5,6131660,1,odds_changed
 2026-12-31T23:59:32Z,tennis,WTA - Brisbane International,Anastasia Zakharova (RUS),Irina Camelia Begu (ROU),,,让盘主胜,hc,1.85,0,1.8063,2.42,0,3,1798761900,BB,pinnacle,,,ws_scan,,-1.5,6160139,,
 2027-01-01T00:08:43Z,basketball,Austria Basketball Superliga,Kapfenberg Bulls,Oberwart Gunners,,,让分主胜,hc,1.92,0,1.8624,3.09,0,2,1798912800,ALL,pinnacle,,,ws_scan,,+1.5,6160892,,
 2027-01-01T00:59:18Z,ice_hockey,AHL,Coachella Valley Firebirds,San Diego Gulls,,,让球主胜,hc,2.06,0,1.9401,6.18,0,3,1798765200,BB,pinnacle,,,ws_scan,,-0.5,6128826,,
@@ -16213,8 +16213,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T10:22:56Z,football,England Championship League,Bristol City,West Ham United,,,和局,1x2,3.81,2.36,2.4427,55.97,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T10:22:56Z,football,England League One,Sheffield Wednesday,Huddersfield Town,,,和局,1x2,3.6,2.4,2.4907,44.54,30,2,1798815600.0,FB,,,,push,,,,,
 2027-01-01T10:22:56Z,football,England League Two,Crewe Alexandra,Oldham Athletic,,,和局,1x2,3.5,2.31,2.4095,45.26,30,2,1798815600.0,FB,,,,push,,,,,
-2027-01-01T10:23:45Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,让分客胜,hc,1.91,0,1.8419,3.69,0,2,1798869900,BB,pinnacle,,,drop,,-3.5,5357557,,
-2027-01-01T10:23:45Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,让分客胜,hc,1.91,0,1.8419,3.69,0,2,1798869900,BB,pinnacle,,,ws_scan,,-3.5,5357557,,
+2027-01-01T10:23:45Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,让分客胜,hc,1.91,0,1.8419,3.69,0,2,1798869900,BB,pinnacle,,,drop,,-3.5,5357557,1,odds_changed
+2027-01-01T10:23:45Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,让分客胜,hc,1.91,0,1.8419,3.69,0,2,1798869900,BB,pinnacle,,,ws_scan,,-3.5,5357557,1,odds_changed
 2027-01-01T10:30:33Z,football,England Championship League,Birmingham City,Portsmouth FC,,,和局,1x2,3.7,2.31,2.3904,54.79,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T10:30:33Z,football,England League One,Wigan Athletic,Bradford City,,,和局,1x2,3.1,2.14,2.2121,40.14,30,2,1798815600.0,FB,,,,push,,,,,
 2027-01-01T10:32:58Z,football,England Premier League,Leeds United,Everton FC,,,和局,1x2,3.53,2.23,2.2886,54.24,30,1,1798833600.0,FB,,,,push,,,,,
@@ -16229,3 +16229,6 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T10:43:51Z,football,England Championship League,Bristol City,West Ham United,,,和局,1x2,3.83,2.37,2.453,56.14,30,2,1798815600.0,BB,,,,push,,,,,
 2027-01-01T10:43:51Z,football,England League One,Sheffield Wednesday,Huddersfield Town,,,和局,1x2,3.58,2.4,2.4907,43.73,10,2,1798815600.0,FB,,,,push,,,,,
 2027-01-01T10:43:51Z,football,England League Two,Crewe Alexandra,Oldham Athletic,,,和局,1x2,3.43,2.31,2.4095,42.35,0,2,1798815600.0,FB,,,,push,,,,,
+2027-01-01T10:47:11Z,football,England League One,AFC Wimbledon,Peterborough United,,,和局,1x2,3.59,0,2.5014,43.52,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333410,,
+2027-01-01T10:53:30Z,tennis,World Tennis - M25 Marrakech Men Singles,Sandro Kopp (AUT),Ivan Gakhov (RUS),,,大分,ou,1.34,0,1.2822,4.5,0,3,1798801200,BB,pinnacle,,,ws_scan,,8.5,6161988,,
+2027-01-01T10:58:37Z,football,England Championship League,Birmingham City,Portsmouth FC,,,和局,1x2,3.68,2.31,2.3891,54.03,30,2,1798815600.0,BB,,,,push,,,,,
