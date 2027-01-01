@@ -65907,9 +65907,9 @@
   "spread": null,
   "bb_ts": 1798792615.9299881,
   "stake": 40,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "won",
+  "profit": 37.6,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -65917,7 +65917,12 @@
   "clv_sign": null,
   "clv_anchor": null,
   "clv_elapsed_s": null,
-  "clv": -21.75
+  "clv": -21.75,
+  "final_score": [
+   69,
+   96
+  ],
+  "line_semantics": "pregame"
  },
  {
   "ts": 1798792726.973197,
@@ -65940,9 +65945,9 @@
   "spread": null,
   "bb_ts": 1798792726.372889,
   "stake": 60,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -60.0,
   "sim_rejected": true,
   "sim_reject_reason": "rejected_odds_changed",
   "anchor": "pin",
@@ -65950,7 +65955,11 @@
   "clv_sign": 1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 205.54,
-  "clv": -7.19
+  "clv": -7.19,
+  "final_score": [
+   69,
+   96
+  ]
  },
  {
   "ts": 1798792765.218685,
@@ -65973,9 +65982,9 @@
   "spread": null,
   "bb_ts": 1798792764.385379,
   "stake": 70,
-  "settled": false,
-  "result": null,
-  "profit": null,
+  "settled": true,
+  "result": "lost",
+  "profit": -70.0,
   "sim_rejected": false,
   "sim_reject_reason": null,
   "anchor": "pin",
@@ -65983,7 +65992,11 @@
   "clv_sign": -1,
   "clv_anchor": "drop",
   "clv_elapsed_s": 5.57,
-  "clv": -4.25
+  "clv": -4.25,
+  "final_score": [
+   80,
+   84
+  ]
  },
  {
   "ts": 1798792853.636191,
@@ -67779,6 +67792,103 @@
   "sbo_direction": "none",
   "clv_sign": null,
   "clv_anchor": "no_outcome",
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1798799836.296984,
+  "match_id": 6161396,
+  "market_id": 158710760,
+  "option_type": 2,
+  "sport": 5,
+  "home": "哈齐姆·纳奥 (叙利亚)",
+  "away": "悉尼·齐克 (德国)",
+  "designation": "客胜",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 8.15,
+  "fair": 5.0942,
+  "ev": 7.73,
+  "spread": null,
+  "bb_ts": 1798799834.9479702,
+  "stake": 20,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": 1,
+  "clv_anchor": "drop",
+  "clv_elapsed_s": 9.78,
+  "clv": 91.97
+ },
+ {
+  "ts": 1798799964.345688,
+  "match_id": 6162034,
+  "market_id": 158856418,
+  "option_type": 4,
+  "sport": 1,
+  "home": "亚尔曼尼亚联",
+  "away": "亚洲狮",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 0.5,
+  "bsc": [
+   0,
+   0
+  ],
+  "bb_odds": 2.2,
+  "fair": 2.2128,
+  "ev": 3.5,
+  "spread": null,
+  "bb_ts": 1798799962.729609,
+  "stake": 40,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null
+ },
+ {
+  "ts": 1798799972.509384,
+  "match_id": 5409629,
+  "market_id": 158585950,
+  "option_type": 4,
+  "sport": 1,
+  "home": "艾佐尔夏普尔",
+  "away": "AS耶路撒冷",
+  "designation": "大球",
+  "sub": "over_under",
+  "line": 3.0,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 2.02,
+  "fair": 1.952,
+  "ev": 4.19,
+  "spread": null,
+  "bb_ts": 1798799972.0129411,
+  "stake": 60,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": false,
+  "sim_reject_reason": null,
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
   "clv_elapsed_s": null
  }
 ]
