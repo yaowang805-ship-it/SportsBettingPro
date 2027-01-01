@@ -67371,5 +67371,38 @@
   "clv_sign": null,
   "clv_anchor": "no_outcome",
   "clv_elapsed_s": null
+ },
+ {
+  "ts": 1798798856.641102,
+  "match_id": 5409629,
+  "market_id": 157748636,
+  "option_type": 3,
+  "sport": 1,
+  "home": "艾佐尔夏普尔",
+  "away": "AS耶路撒冷",
+  "designation": "和局",
+  "sub": "opportunities",
+  "line": null,
+  "bsc": [
+   1,
+   0
+  ],
+  "bb_odds": 11.7,
+  "fair": 15.9532,
+  "ev": 7.32,
+  "spread": null,
+  "bb_ts": 1798798855.2992241,
+  "stake": 10,
+  "settled": false,
+  "result": null,
+  "profit": null,
+  "sim_rejected": true,
+  "sim_reject_reason": "rejected_odds_changed",
+  "anchor": "pin",
+  "sbo_direction": "none",
+  "clv_sign": null,
+  "clv_anchor": null,
+  "clv_elapsed_s": null,
+  "clv": -8.59
  }
 ]
