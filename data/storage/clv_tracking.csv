@@ -15503,7 +15503,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-29T20:13:14Z,football,England Championship League,Norwich City,Lincoln City,,,和局,1x2,4.18,0,2.467,69.44,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333487,,
 2026-12-29T20:13:17Z,basketball,Austria Basketball Superliga,Oberwart Gunners,SKN St. Polten Basketball,,,客胜,1x2,9.0,0,8.0904,11.24,0,2,1798653600,ALL,pinnacle,,,ws_scan,,,6052530,,
 2026-12-29T20:13:37Z,football,England Championship League,West Bromwich Albion,Stoke City,,,和局,1x2,3.2,0,2.3179,38.06,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333491,,
-2026-12-29T20:14:33Z,football,England League One,Plymouth Argyle,Luton Town,,,让球主胜,hc,1.8,0,1.6165,11.35,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,6134111,,
+2026-12-29T20:14:33Z,football,England League One,Plymouth Argyle,Luton Town,,,让球主胜,hc,1.8,0,1.6165,11.35,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,6134111,1,odds_changed
 2026-12-29T20:15:36Z,tennis,World Tennis - W35 Pune Women Singles,Sahaja Yamalapalli (IND),Kamilla Bartone (LAT),,,让盘主胜,hc,1.84,0,1.7924,2.65,0,3,1798603200,BB,pinnacle,,,drop,,-1.5,6146617,,
 2026-12-29T20:15:37Z,tennis,World Tennis - W35 Pune Women Singles,Sahaja Yamalapalli (IND),Kamilla Bartone (LAT),,,让盘主胜,hc,1.84,0,1.7924,2.65,0,3,1798603200,BB,pinnacle,,,ws_scan,,-1.5,6146617,,
 2026-12-29T20:35:45Z,football,Saudi Arabia Professional League,Abha Club,AL Fateh SC,,,和局,1x2,3.4,0,2.3869,42.44,0,3,1798807800,ALL,pinnacle,,,pin_drop,,,6128954,,
@@ -15989,7 +15989,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-31T12:58:36Z,basketball,China CBA,Tianjin Pioneers,Sichuan Blue Whales,,,小分,ou,1.87,0,1.7144,9.08,0,3,1798803300,ALL,pinnacle,,,ws_scan,,190.5,5747020,1,odds_changed
 2026-12-31T12:58:36Z,basketball,China CBA,Shandong Hi Speed Kirin,Zhejiang Guangsha Lions,,,小分,ou,1.87,0,1.7105,9.32,0,3,1798803300,ALL,pinnacle,,,ws_scan,,182.5,5747202,1,odds_changed
 2026-12-31T12:59:18Z,basketball,China CBA,Tianjin Pioneers,Sichuan Blue Whales,,,让分主胜,hc,1.95,0,1.7431,11.87,0,3,1798803300,ALL,pinnacle,,,drop,,-9.5,5747020,1,odds_changed
-2026-12-31T12:59:59Z,basketball,China CBA,Guangzhou Loong Lions,Jiangsu Dragons,,,让分客胜,hc,1.91,0,1.864,2.47,0,3,1798803300,ALL,pinnacle,,,pin_drop,,+2.5,5747094,,
+2026-12-31T12:59:59Z,basketball,China CBA,Guangzhou Loong Lions,Jiangsu Dragons,,,让分客胜,hc,1.91,0,1.864,2.47,0,3,1798803300,ALL,pinnacle,,,pin_drop,,+2.5,5747094,1,odds_changed
 2026-12-31T13:00:31Z,basketball,China CBA,Tianjin Pioneers,Sichuan Blue Whales,,,客胜,1x2,4.3,0,4.1071,4.7,0,3,1798803300,ALL,pinnacle,,,drop,,,5747020,1,odds_changed
 2026-12-31T13:00:39Z,basketball,China CBA,Ningbo Rockets,Xinjiang Flying Tigers,,,大分,ou,1.83,0,1.7327,5.61,0,3,1798803300,ALL,pinnacle,,,ws_scan,,170.5,5747005,1,odds_changed
 2026-12-31T13:02:20Z,basketball,China CBA,Shandong Hi Speed Kirin,Zhejiang Guangsha Lions,,,大分,ou,1.88,0,1.7684,6.31,0,3,1798803300,ALL,pinnacle,,,ws_scan,,180.5,6333478,,
@@ -16130,6 +16130,12 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T05:03:54Z,ice_hockey,NHL,Chicago Blackhawks,Boston Bruins,,,大分,ou,1.99,0,1.8703,6.4,0,1,1798833600,BB,pinnacle,,,ws_scan,,6.0,6128858,,
 2027-01-01T05:05:34Z,basketball,Japan B.League Premier,Kawasaki Brave Thunders,Akita Northern Happinets,,,让分主胜,hc,1.83,0,1.7847,2.54,0,3,1798783500,BB,pinnacle,,,drop,,-5.5,5357551,1,odds_changed
 2027-01-01T05:41:27Z,football,Sierra Leone Premier League,Mighty Blackpool,Diamond Stars,,,主胜,1x2,3.08,0,3.0152,2.15,0,2,1798820100,ALL,pinnacle,,,ws_scan,,,6153900,,
-2027-01-01T05:55:03Z,basketball,China CBA,Guangzhou Loong Lions,Jiangsu Dragons,,,客胜,1x2,2.24,0,2.1771,2.89,0,3,1798803300,ALL,pinnacle,,,drop,,,5747094,,
-2027-01-01T05:55:02Z,basketball,China CBA,Guangzhou Loong Lions,Jiangsu Dragons,,,客胜,1x2,2.24,0,2.1771,2.89,0,3,1798803300,ALL,pinnacle,,,ws_scan,,,5747094,,
+2027-01-01T05:55:03Z,basketball,China CBA,Guangzhou Loong Lions,Jiangsu Dragons,,,客胜,1x2,2.24,0,2.1771,2.89,0,3,1798803300,ALL,pinnacle,,,drop,,,5747094,1,odds_changed
+2027-01-01T05:55:02Z,basketball,China CBA,Guangzhou Loong Lions,Jiangsu Dragons,,,客胜,1x2,2.24,0,2.1771,2.89,0,3,1798803300,ALL,pinnacle,,,ws_scan,,,5747094,1,odds_changed
 2027-01-01T05:59:41Z,ice_hockey,NHL,Anaheim Ducks,New Jersey Devils,,,大分,ou,2.0,1.7752,1.8157,10.15,50,1,1798837200.0,BB/FB,,,,push,,6.5,,,
+2027-01-01T06:00:26Z,football,Spain LaLiga,Real Sociedad,CA Osasuna,,,大球,ou,2.03,0,1.9811,2.47,0,1,1798911000,ALL,pinnacle,,,drop,,3.0,5192454,1,odds_changed
+2027-01-01T06:00:26Z,football,Spain LaLiga,Real Sociedad,CA Osasuna,,,大球,ou,2.03,0,1.9832,2.36,0,1,1798911000,ALL,pinnacle,,,ws_scan,,3.0,5192454,1,odds_changed
+2027-01-01T06:01:48Z,football,Hong Kong Premier League,Eastern District,Lee Man FC,,,客胜,1x2,1.8,0,1.7116,5.16,0,2,1798873200,ALL,pinnacle,,,ws_scan,,,6107527,,
+2027-01-01T06:02:11Z,football,England National League,Woking FC,Scunthorpe United,,,和局,1x2,3.87,0,2.7681,39.81,0,3,1798902000,ALL,pinnacle,,,pin_drop,,,5321153,,
+2027-01-01T06:02:11Z,football,England National League,Altrincham FC,Yeovil Town,,,和局,1x2,3.57,0,2.5602,39.44,0,3,1798902000,ALL,pinnacle,,,pin_drop,,,5321169,,
+2027-01-01T06:03:14Z,football,Australia A-League Women,Canberra United (w),Melbourne Victory FC (w),,,和局,1x2,3.25,2.19,2.3102,40.68,30,4,1798869600.0,BB,,,,push,,,,,
