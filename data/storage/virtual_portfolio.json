@@ -1,5 +1,5 @@
 {
-  "balance": 12622.53,
+  "balance": 12592.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -552,6 +552,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798907400.0,
       "created_at": "2027-01-02T07:14:08.425973+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_handicap_丽莎·皮加托_(意大利)_艾狮·达斯_(新西兰)_让盘主胜(-15)",
+      "sport": "tennis",
+      "league": "WTA - 奥克兰公开赛",
+      "home_team": "丽莎·皮加托 (意大利)",
+      "away_team": "艾狮·达斯 (新西兰)",
+      "home_cn": "丽莎·皮加托 (意大利)",
+      "away_cn": "艾狮·达斯 (新西兰)",
+      "market": "handicap",
+      "market_type": "让盘主胜(-1.5)",
+      "sub_market": "hc",
+      "line": "-1.5",
+      "odds": 1.47,
+      "stake": 30,
+      "model_prob": 0.7244,
+      "ev_pct": 6.49,
+      "pin_odds": 1.346,
+      "fair_price": 1.3804,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798931400.0,
+      "created_at": "2027-01-02T08:44:51.339589+00:00",
       "track_only": false
     }
   ],
@@ -24173,8 +24196,8 @@
   ],
   "daily_budget": {
     "date": "2027-01-02",
-    "used": 330.0,
-    "bets": 9
+    "used": 360.0,
+    "bets": 10
   },
   "updated": null
 }
