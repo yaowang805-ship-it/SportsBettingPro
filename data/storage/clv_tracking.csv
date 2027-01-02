@@ -16393,7 +16393,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T23:54:12Z,football,England Northern Premier League Division One,Grimsby Borough FC,Lincoln United FC,,,让球主胜,hc,1.94,1.4673,1.6268,19.25,0,2,1798902000.0,FB,,,,push,,+0.5,,,
 2027-01-01T23:54:12Z,football,England National League,Sutton United,Harrogate Town,,,让球主胜,hc,1.81,1.5102,1.6373,10.55,0,3,1798902000.0,BB,,,,push,,+0.5,,,
 2027-01-01T23:54:12Z,football,England National League North,Scarborough Athletic,Chester FC,,,让球主胜,hc,1.93,1.5263,1.659,16.34,0,3,1798902000.0,FB,,,,push,,+0.5,,,
-2027-01-01T23:54:18Z,basketball,Japan B.League Premier,Shimane Susanoo Magic,Ibaraki Robots,,,小分,ou,1.86,0,1.7905,3.88,0,2,1798869900,BB,pinnacle,,,drop,,161.5,5357554,,
+2027-01-01T23:54:18Z,basketball,Japan B.League Premier,Shimane Susanoo Magic,Ibaraki Robots,,,小分,ou,1.86,0,1.7905,3.88,0,2,1798869900,BB,pinnacle,,,drop,,161.5,5357554,1,odds_changed
 2027-01-01T23:54:57Z,basketball,Australia NBL,Adelaide 36Ers,SE Melbourne Phoenix,,,小分,ou,1.9,0,1.8465,2.89,0,3,1798878600,ALL,pinnacle,,,ws_scan,,188.5,5074472,,
 2027-01-01T23:56:30Z,volleyball,Japan SV League Women,Denso Airybees (w),Gunma Bank Green Wings (w),,,主胜,1x2,2.74,2.29,2.5377,7.97,50,4,1798866300.0,BB,,,,push,,,,,
 2027-01-01T23:56:30Z,tennis,WTA - Auckland Open,Aishi Das (NZL),Gabriela Knutson (CZE),,,主胜,1x2,5.7,4.27,4.9051,16.21,0,2,1798855200.0,BB/FB,,,,push,,,,,
@@ -16429,3 +16429,27 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-02T01:09:38Z,ice_hockey,NHL,Los Angeles Kings,New Jersey Devils,,,大分,ou,1.91,0,1.8671,2.3,0,1,1798941600,BB,pinnacle,,,ws_scan,,6.0,6138726,,
 2027-01-02T01:16:09Z,football,England National League North,Bedford Town Football Club,Brackley Town FC,,,和局,1x2,3.5,0,2.4616,42.18,0,3,1798902000,ALL,pinnacle,,,pin_drop,,,5282796,,
 2027-01-02T01:17:16Z,football,England National League North,Scarborough Athletic,Chester FC,,,和局,1x2,3.43,2.25,2.4193,41.78,30,3,1798902000.0,BB,,,,push,,,,,
+2027-01-02T01:25:03Z,basketball,Japan B.League Premier,Levanga Hokkaido,Utsunomiya Brex,,,大分,ou,1.9,0,1.8472,2.86,0,2,1798866300,BB,pinnacle,,,drop,,173.5,5357552,1,odds_changed
+2027-01-02T01:31:45Z,basketball,Australia WNBL,Tasmania Jewels (w),Perth Lynx (w),,,小分,ou,1.85,0,1.7009,8.77,0,4,1798862400,BB,pinnacle,,,ws_scan,,184.5,6153667,1,odds_changed
+2027-01-02T01:31:46Z,basketball,Australia WNBL,Tasmania Jewels (w),Perth Lynx (w),,,小分,ou,1.85,0,1.7009,8.77,0,4,1798862400,BB,pinnacle,,,drop,,184.5,6153667,1,odds_changed
+2027-01-02T01:31:45Z,basketball,Australia WNBL,Tasmania Jewels (w),Perth Lynx (w),,,小分,ou,1.85,0,1.7009,8.77,0,4,1798862400,BB,pinnacle,,,pin_drop,,184.5,6153667,1,odds_changed
+2027-01-02T01:41:28Z,football,Ethiopia Premier League,Ethiopia Nigd Bank,Sheger Ketema,,,客胜,1x2,3.39,0,3.0797,10.08,0,2,1798893000,ALL,pinnacle,,,ws_scan,,,6382648,,
+2027-01-02T01:41:53Z,football,Saudi Arabia Division 2,Al Sharq,Al Lewaa Club,,,主胜,1x2,1.97,0,1.7638,11.69,0,3,1798892100,BB,pinnacle,,,ws_scan,,,6133173,,
+2027-01-02T01:42:07Z,basketball,NBA,Chicago Bulls,Los Angeles Lakers,,,小分,ou,1.93,0,1.7836,8.21,0,1,1798938000,ALL,pinnacle,,,ws_scan,,232.5,5458466,,
+2027-01-02T01:45:58Z,basketball,NBA,Charlotte Hornets,Cleveland Cavaliers,,,小分,ou,1.9,0,1.8584,2.24,0,1,1798912800,ALL,pinnacle,,,drop,,219.5,5458436,,
+2027-01-02T01:45:58Z,basketball,NBA,Charlotte Hornets,Cleveland Cavaliers,,,小分,ou,1.9,0,1.8584,2.24,0,1,1798912800,ALL,pinnacle,,,pin_drop,,219.5,5458436,,
+2027-01-02T01:45:59Z,basketball,NBA,Charlotte Hornets,Cleveland Cavaliers,,,小分,ou,1.9,0,1.8584,2.24,0,1,1798912800,ALL,pinnacle,,,ws_scan,,219.5,5458436,,
+2027-01-02T01:47:33Z,basketball,NBA,Denver Nuggets,New York Knicks,,,大分,ou,1.95,0,1.9026,2.49,0,1,1798927200,ALL,pinnacle,,,drop,,223.5,6291813,,
+2027-01-02T02:04:42Z,basketball,Australia WNBL,Tasmania Jewels (w),Perth Lynx (w),,,让分主胜,hc,1.89,0,1.85,2.16,0,4,1798862400,BB,pinnacle,,,drop,,+1.5,6153667,1,odds_changed
+2027-01-02T02:11:43Z,football,Ethiopia Premier League,Wolaita Dicha SC,Sidama Bunna SC,,,主胜,1x2,2.97,0,2.9104,2.05,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6376547,,
+2027-01-02T02:11:43Z,football,UAE Division 1,Dibba Al Fujairah,Dubai City FC,,,大球,ou,1.89,0,1.8284,3.37,0,2,1798894200,ALL,pinnacle,,,ws_scan,,3.0,6348376,,
+2027-01-02T02:14:34Z,football,Saudi Arabia Division 2,Najran SC,Al Jubail,,,主胜,1x2,2.11,0,2.0485,3.0,0,3,1798893900,ALL,pinnacle,,,ws_scan,,,6133186,1,odds_changed
+2027-01-02T02:18:12Z,basketball,NBA,Phoenix Suns,Sacramento Kings,,,大分,ou,1.95,0,1.902,2.53,0,1,1798941600,ALL,pinnacle,,,ws_scan,,224.5,5458482,,
+2027-01-02T02:24:11Z,basketball,Japan B.League Premier,Shimane Susanoo Magic,Ibaraki Robots,,,大分,ou,1.92,0,1.8236,5.29,0,2,1798869900,BB,pinnacle,,,ws_scan,,160.5,5357554,1,odds_changed
+2027-01-02T02:31:59Z,basketball,Australia NBL,Adelaide 36Ers,SE Melbourne Phoenix,,,让分主胜,hc,1.92,0,1.8446,4.09,0,3,1798878600,ALL,pinnacle,,,drop,,-4.5,5074472,,
+2027-01-02T02:38:11Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,大分,ou,1.83,0,1.7835,2.61,0,2,1798866300,BB,pinnacle,,,ws_scan,,162.5,5357615,,
+2027-01-02T02:40:40Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,大分,ou,1.82,0,1.7468,4.19,0,2,1798869900,BB,pinnacle,,,drop,,163.5,5357557,1,odds_changed
+2027-01-02T02:55:52Z,football,UAE Division 1,Dibba Al Fujairah,Dubai City FC,,,客胜,1x2,8.7,0,8.3231,4.53,0,2,1798894200,ALL,pinnacle,,,ws_scan,,,6159433,,
+2027-01-02T03:00:08Z,tennis,WTA - Auckland Open,Justina Mikulskyte (LTU),Emiliana Arango (COL),,,主胜,1x2,3.99,0,3.8913,2.54,0,2,1798859400,BB,pinnacle,,,ws_scan,,,6164580,,
+2027-01-02T03:01:02Z,football,England Northern Premier League Division One,Grimsby Borough FC,Lincoln United FC,,,小球,ou,2.0,0,1.9538,2.37,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,6378745,,
+2027-01-02T03:03:43Z,football,Australia A-League Women,Western Sydney Wanderers FC (w),Adelaide United FC (w),,,和局,1x2,3.35,2.26,2.3602,41.94,30,4,1798873200.0,FB,,,,push,,,,,
