@@ -1,5 +1,5 @@
 {
-  "balance": 12582.53,
+  "balance": 12532.53,
   "initial_bankroll": 20000.0,
   "pending_bets": [
     {
@@ -598,6 +598,29 @@
       "source": "bb_vs_pinnacle",
       "commence_time": 1798931400.0,
       "created_at": "2027-01-02T08:46:54.933406+00:00",
+      "track_only": false
+    },
+    {
+      "id": "bb_vs_pin_1x2_尼路费_(女)_加拉塔萨雷_(女)_主胜",
+      "sport": "volleyball",
+      "league": "土耳其女子排球超级联赛",
+      "home_team": "尼路费 (女)",
+      "away_team": "加拉塔萨雷 (女)",
+      "home_cn": "尼路费 (女)",
+      "away_cn": "加拉塔萨雷 (女)",
+      "market": "1x2",
+      "market_type": "主胜",
+      "sub_market": "1x2",
+      "line": "",
+      "odds": 2.57,
+      "stake": 50,
+      "model_prob": 0.4026,
+      "ev_pct": 3.48,
+      "pin_odds": 2.25,
+      "fair_price": 2.4836,
+      "source": "bb_vs_pinnacle",
+      "commence_time": 1798981200.0,
+      "created_at": "2027-01-02T13:02:52.868151+00:00",
       "track_only": false
     }
   ],
@@ -24219,8 +24242,8 @@
   ],
   "daily_budget": {
     "date": "2027-01-02",
-    "used": 370.0,
-    "bets": 11
+    "used": 420.0,
+    "bets": 12
   },
   "updated": null
 }
