@@ -16331,7 +16331,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T17:07:04Z,basketball,Germany Basketball Bundesliga,Bayern Munich,Ratiopharm Ulm,,,让分主胜,hc,1.9,0,1.8568,2.33,0,2,1798898400,ALL,pinnacle,,,ws_scan,,-14.5,6077348,,
 2027-01-01T17:17:36Z,basketball,NBA,Washington Wizards,San Antonio Spurs,,,让分主胜,hc,1.92,0,1.8411,4.29,0,1,1798840800,ALL,pinnacle,,,ws_scan,,+12.5,6291819,,
 2027-01-01T17:18:32Z,football,England National League South,Dover Athletic FC,Maidstone United FC,,,和局,1x2,3.63,0,2.5827,40.55,0,3,1798902000,ALL,pinnacle,,,pin_drop,,,5322351,,
-2027-01-01T17:34:17Z,basketball,NBA,Detroit Pistons,Orlando Magic,,,客胜,1x2,3.17,0,2.5006,26.77,0,1,1798849800,ALL,pinnacle,,,pin_drop,,,5458437,,
+2027-01-01T17:34:17Z,basketball,NBA,Detroit Pistons,Orlando Magic,,,客胜,1x2,3.17,0,2.5006,26.77,0,1,1798849800,ALL,pinnacle,,,pin_drop,,,5458437,1,odds_changed
 2027-01-01T17:43:24Z,basketball,Germany Pro A Basketball Bundesliga,ETB Miners,Artland Dragons,,,让分客胜,hc,1.79,0,1.6926,5.76,0,3,1798988400,ALL,pinnacle,,,ws_scan,,+1.5,6347681,,
 2027-01-01T17:48:44Z,basketball,NBA,Utah Jazz,Boston Celtics,,,小分,ou,1.91,0,1.8629,2.53,0,1,1798857000,ALL,pinnacle,,,drop,,226.5,5458444,1,odds_changed
 2027-01-01T17:48:44Z,basketball,NBA,Utah Jazz,Boston Celtics,,,小分,ou,1.91,0,1.8629,2.53,0,1,1798857000,ALL,pinnacle,,,ws_scan,,226.5,5458444,1,odds_changed
@@ -16414,3 +16414,10 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-02T00:05:51Z,football,England Northern Premier League Division One,Grimsby Borough FC,Lincoln United FC,,,让球主胜,hc,1.94,1.4673,1.6268,19.25,0,2,1798902000.0,FB,,,,push,,+0.5,,,
 2027-01-02T00:05:51Z,football,England National League,Sutton United,Harrogate Town,,,让球主胜,hc,1.81,1.5102,1.6373,10.55,0,3,1798902000.0,BB,,,,push,,+0.5,,,
 2027-01-02T00:05:51Z,football,England National League North,Scarborough Athletic,Chester FC,,,让球主胜,hc,1.93,1.5263,1.659,16.34,0,3,1798902000.0,FB,,,,push,,+0.5,,,
+2027-01-02T00:06:31Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,大分,ou,1.89,0,1.8157,4.09,0,2,1798869900,BB,pinnacle,,,pin_drop,,155.5,5357550,1,odds_changed
+2027-01-02T00:06:30Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,大分,ou,1.89,0,1.8157,4.09,0,2,1798869900,BB,pinnacle,,,ws_scan,,155.5,5357550,1,odds_changed
+2027-01-02T00:06:31Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,大分,ou,1.89,0,1.8157,4.09,0,2,1798869900,BB,pinnacle,,,drop,,155.5,5357550,1,odds_changed
+2027-01-02T00:09:25Z,volleyball,Japan SV League,Toray Arrows,Suntory Sunbirds,,,主胜,1x2,4.94,0,4.84,2.07,0,3,1798869900,ALL,pinnacle,,,ws_scan,,,5273921,,
+2027-01-02T00:12:17Z,basketball,NBA,Houston Rockets,Dallas Mavericks,,,让分主胜,hc,1.97,0,1.927,2.23,0,1,1798853400,ALL,pinnacle,,,ws_scan,,-13.5,6291827,,
+2027-01-02T00:13:09Z,football,England National League North,Spalding United,Hereford FC,,,和局,1x2,3.53,0,2.5434,38.79,0,3,1798902000,ALL,pinnacle,,,pin_drop,,,5282787,,
+2027-01-02T00:34:29Z,football,England National League North,Scarborough Athletic,Chester FC,,,和局,1x2,3.43,2.25,2.4193,41.78,30,3,1798902000.0,BB,,,,push,,,,,
