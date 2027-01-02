@@ -16371,7 +16371,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T22:07:53Z,football,England National League South,Billericay Town,Folkestone Invicta,,,让球主胜,hc,2.01,0,1.9515,3.0,0,3,1798902000,ALL,pinnacle,,,pin_drop,,-1,5322337,,
 2027-01-01T22:10:40Z,football,England Premier League,Nottingham Forest,Fulham FC,,,让球客胜,hc,2.02,0,1.9794,2.05,0,1,1798902001,ALL,pinnacle,,,ws_scan,,+0.5,6252652,,
 2027-01-01T22:17:33Z,football,Scotland League Two,Forfar Athletic FC,Kelty Hearts FC,,,小球,ou,1.98,0,1.9347,2.34,0,3,1798902000,ALL,pinnacle,,,ws_scan,,2.5,6345508,,
-2027-01-01T22:21:00Z,football,England Premier League,Nottingham Forest,Fulham FC,,,让球客胜,hc,2.02,0,1.9794,2.05,0,1,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,5130978,,
+2027-01-01T22:21:00Z,football,England Premier League,Nottingham Forest,Fulham FC,,,让球客胜,hc,2.02,0,1.9794,2.05,0,1,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,5130978,1,odds_changed
 2027-01-01T22:43:19Z,football,England League Two,Northampton Town,Bristol Rovers,,,和局,1x2,3.14,2.09,2.1809,43.98,30,2,1798902000.0,BB,,,,push,,,,,
 2027-01-01T22:43:19Z,football,Scotland Championship,Raith Rovers FC,Arbroath FC,,,和局,1x2,3.76,2.24,2.361,59.25,30,2,1798902000.0,BB,,,,push,,,,,
 2027-01-01T22:43:19Z,football,England National League North,Bedford Town Football Club,Brackley Town FC,,,和局,1x2,3.5,2.29,2.4601,42.27,30,3,1798902000.0,BB,,,,push,,,,,
@@ -16677,7 +16677,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-02T13:17:45Z,football,Scotland League One,Montrose FC,Cove Rangers FC,,,大球,ou,1.96,0,1.9054,2.87,0,2,1798902000,ALL,pinnacle,,,ws_scan,,2.5,6340605,,
 2027-01-02T13:17:46Z,football,Scotland League One,Montrose FC,Cove Rangers FC,,,大球,ou,1.96,0,1.913,2.46,0,2,1798902000,ALL,pinnacle,,,drop,,2.5,6340605,,
 2027-01-02T13:19:58Z,basketball,Jordan Basketball Division 1,Gaza Hashem,KFR Almaa,,,让分主胜,hc,1.9,0,1.8412,3.19,0,2,1798902000,BB,pinnacle,,,ws_scan,,-20.5,6165122,1,odds_changed
-2027-01-02T13:23:19Z,football,England Premier League,Nottingham Forest,Fulham FC,,,和局,1x2,3.51,0,2.2693,54.67,0,1,1798902000,ALL,pinnacle,,,pin_drop,,,5130978,,
+2027-01-02T13:23:19Z,football,England Premier League,Nottingham Forest,Fulham FC,,,和局,1x2,3.51,0,2.2693,54.67,0,1,1798902000,ALL,pinnacle,,,pin_drop,,,5130978,1,odds_changed
 2027-01-02T13:24:25Z,basketball,Australia NBL,Brisbane Bullets,Melbourne United,,,主胜,1x2,2.66,0,2.3762,11.95,0,3,1798956000,ALL,pinnacle,,,pin_drop,,,5074527,,
 2027-01-02T13:25:03Z,basketball,NBA,Oklahoma City Thunder,Utah Jazz,,,小分,ou,1.92,0,1.8683,2.77,0,1,1798938000,ALL,pinnacle,,,ws_scan,,230.5,5458476,,
 2027-01-02T13:29:15Z,football,Wales Cymru Championship North,Bala Town FC,Porthmadog FC,,,让球主胜,hc,1.79,0,1.7493,2.33,0,2,1798898400,ALL,pinnacle,,,ws_scan,,-1.5,6347434,,
@@ -16700,3 +16700,10 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-02T13:44:46Z,football,Tunisia Ligue 1,CS Sfaxien,US Monastir,,,让球主胜,hc,1.95,0,1.8295,6.58,0,2,1798981200,ALL,pinnacle,,,ws_scan,,-0.5,6155844,,
 2027-01-02T13:45:41Z,american_football,NFL,Los Angeles Chargers,Kansas City Chiefs,,,主胜,1x2,4.03,2.7,3.3489,20.34,40,1,1798938000.0,BB/FB,,,,push,,,,,
 2027-01-02T13:45:41Z,american_football,NFL,Los Angeles Chargers,Kansas City Chiefs,,,让分主胜,hc,1.86,1.5291,1.5693,18.52,40,1,1798938000.0,BB/FB,,,,push,,+7.5,,,
+2027-01-02T13:51:35Z,basketball,Lithuania Basketball Cup,BC Juventus Utena,BC Zalgiris Kaunas,,,主胜,1x2,7.0,0,5.5108,27.02,0,3,1798899600,ALL,pinnacle,,,pin_drop,,,6133784,,
+2027-01-02T13:53:35Z,basketball,NBA,Charlotte Hornets,Cleveland Cavaliers,,,主胜,1x2,2.15,0,2.1017,2.3,0,1,1798912800,ALL,pinnacle,,,ws_scan,,,5458436,,
+2027-01-02T13:53:50Z,basketball,NBA,Denver Nuggets,New York Knicks,,,客胜,1x2,2.39,0,2.1989,8.69,0,1,1798927200,ALL,pinnacle,,,ws_scan,,,5458461,,
+2027-01-02T13:53:50Z,basketball,NBA,Denver Nuggets,New York Knicks,,,让分客胜,hc,1.85,0,1.6803,10.1,0,1,1798927200,ALL,pinnacle,,,ws_scan,,+4.5,5458461,,
+2027-01-02T13:55:49Z,volleyball,Finland Volleyball Mestaruusliiga,Raision Loimu,AC Oulu,,,让分主胜,hc,1.84,0,1.7198,6.99,0,2,1798905600,ALL,pinnacle,,,ws_scan,,+1.5,6108286,,
+2027-01-02T13:57:33Z,football,England League One,Stockport County FC,Burton Albion,,,让球主胜,hc,1.87,0,1.8285,2.27,0,2,1798902000,ALL,pinnacle,,,ws_scan,,-1.5,6340611,,
+2027-01-02T13:57:47Z,volleyball,Finland Volleyball Mestaruusliiga,Raision Loimu,AC Oulu,,,让分主胜,hc,1.84,1.4717,1.7198,6.99,50,2,1798905600.0,FB,,,,push,,+1.5,,,
