@@ -335,7 +335,7 @@ DOUBLE_POSITIVE_CELLS = {
     # 2026-12-22 CLV负即撤移除
     # 2026-12-22 CLV负即撤移除
     "football|1x2|主|50-55%|early": 80,
-    "football|1x2|主|55-60%|early": 30,
+    "football|1x2|主|55-60%|early": 50,  # 2027-01-02 加注+20(实盘+20.9% n28)
     "football|1x2|主|60-70%|early": 30,
     # 2026-12-22 CLV负即撤移除
     "football|1x2|客|10-20%|early": 30,
@@ -628,7 +628,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|hc|客|30-40%|live": 30,
     "volleyball|hc|客|40-60%|live": 30,
     "football|1x2|主|55-60%|live": 30,
-    "ice_hockey|ou|小|45-55%|live": 40,  # 2026-12-18 渐进加注30→40(四舍五入到10倍数防风控)
+    "ice_hockey|ou|小|45-55%|live": 60,  # 2027-01-02 加注+20(实盘+20.5% n105)
     "football|ht|主|30-40%|live": 30,
     "volleyball|ou|小|60-80%|live": 30,
     "football|ht|客|20-30%|live": 30,
@@ -653,7 +653,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|hc|客|60-70%|live": 30,
     "football|hc|客|>70%|live": 30,
     "football|hc|客|55-60%|live": 30,
-    "basketball|hc|主|55-65%|live": 30,
+    "basketball|hc|主|55-65%|live": 40,  # 2027-01-02 加注+10(实盘+4.6% n146)
     "football|hc|主|50-55%|live": 30,
     "tennis|hc_games|主|40-60%|live": 30,
     "football|dc|X2|60-70%|live": 30,
@@ -662,7 +662,7 @@ MANUAL_OBSERVE_RELEASE_LIMITED = {
     "football|1x2|客|10-20%|live": 30,
     # 2026-12-23 撤 football|hc|主|>70%|live
     "football|hc|客|40-50%|live": 30,
-    "tennis|ou|小|40-60%|live": 50,  # 2026-12-21 渐进加注40→50(每次+20%铁律, 四舍五入到10倍数防风控)
+    "tennis|ou|小|40-60%|live": 70,  # 2027-01-02 加注+20(实盘+30.8% n61)
     # 2026-12-22 CLV负即撤移除(实盘-8.8%)
     "football|ou|小|40-50%|live": 150,  # 2026-12-18 足球小球方向放大(近30天+5.5% n254)
     "basketball|1x2|客|55-65%|live": 30,

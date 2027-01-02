@@ -16056,11 +16056,11 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2026-12-31T18:13:34Z,ice_hockey,NHL,Tampa Bay Lightning,Montreal Canadiens,,,大分,ou,1.92,0,1.8452,4.05,0,1,1798743600,BB,pinnacle,,,ws_scan,,5.5,5997155,,
 2026-12-31T18:21:04Z,basketball,Germany Pro A Basketball Bundesliga,VFL Kirchheim Knights,Giessen 46Ers,,,客胜,1x2,3.23,0,3.0661,5.34,0,3,1798909200,BB,pinnacle,,,ws_scan,,,5326476,1,odds_changed
 2026-12-31T18:21:04Z,basketball,Slovakia Basketball League,BC Prievidza,MBK Handlova,,,客胜,1x2,3.93,0,3.7788,4.0,0,3,1798909200,BB,pinnacle,,,ws_scan,,,5306151,,
-2026-12-31T18:21:07Z,basketball,Germany Pro A Basketball Bundesliga,BG Gottingen,PS Karlsruhe Lions,,,客胜,1x2,3.23,0,3.0661,5.34,0,3,1798911000,BB,pinnacle,,,ws_scan,,,5326477,,
-2026-12-31T18:29:09Z,basketball,British Basketball Super League,London Lions,Sheffield Sharks,,,让分主胜,hc,1.91,0,1.8695,2.17,0,2,1798912800,ALL,pinnacle,,,ws_scan,,-6.5,6133975,,
+2026-12-31T18:21:07Z,basketball,Germany Pro A Basketball Bundesliga,BG Gottingen,PS Karlsruhe Lions,,,客胜,1x2,3.23,0,3.0661,5.34,0,3,1798911000,BB,pinnacle,,,ws_scan,,,5326477,1,odds_changed
+2026-12-31T18:29:09Z,basketball,British Basketball Super League,London Lions,Sheffield Sharks,,,让分主胜,hc,1.91,0,1.8695,2.17,0,2,1798912800,ALL,pinnacle,,,ws_scan,,-6.5,6133975,1,odds_changed
 2026-12-31T18:32:11Z,basketball,British Basketball Super League,London Lions,Sheffield Sharks,,,小分,ou,1.87,0,1.8241,2.52,0,2,1798912800,ALL,pinnacle,,,ws_scan,,155.5,6340790,,
 2026-12-31T18:35:19Z,football,Egypt Premier League,Zamalek SC,Wadi Degla SC,,,和局,1x2,3.14,0,2.1308,47.36,0,2,1799085600,ALL,pinnacle,,,pin_drop,,,6143382,,
-2026-12-31T18:41:37Z,basketball,British Basketball Super League,London Lions,Sheffield Sharks,,,客胜,1x2,2.98,0,2.8749,3.66,0,2,1798912800,ALL,pinnacle,,,ws_scan,,,6133975,,
+2026-12-31T18:41:37Z,basketball,British Basketball Super League,London Lions,Sheffield Sharks,,,客胜,1x2,2.98,0,2.8749,3.66,0,2,1798912800,ALL,pinnacle,,,ws_scan,,,6133975,1,odds_changed
 2026-12-31T18:51:49Z,tennis,World Tennis - W35 Pune Women Singles,Maria Golovina (RUS),Victoria Milovanova (RUS),,,让盘主胜,hc,1.4,0,1.3673,2.39,0,3,1798783200,BB,pinnacle,,,ws_scan,,+1.5,6161909,,
 2026-12-31T19:00:53Z,basketball,NBA,New Orleans Pelicans,Los Angeles Lakers,,,让分客胜,hc,1.91,0,1.736,10.03,0,1,1798765200,ALL,pinnacle,,,ws_scan,,-10.5,6286973,,
 2026-12-31T19:01:54Z,football,UAE Pro League,Hatta SC,Shabab Al Ahli,,,让球主胜,hc,1.88,0,1.8065,4.07,0,2,1798991100,ALL,pinnacle,,,ws_scan,,+1.5,6261755,,
@@ -16187,8 +16187,8 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T10:04:56Z,basketball,Japan B.League Premier,Levanga Hokkaido,Utsunomiya Brex,,,让分客胜,hc,1.94,0,1.8019,7.66,0,2,1798866300,BB,pinnacle,,,ws_scan,,+6.5,5357552,1,odds_changed
 2027-01-01T10:04:56Z,basketball,Japan B.League Premier,Levanga Hokkaido,Utsunomiya Brex,,,小分,ou,1.87,0,1.7196,8.75,0,2,1798866300,BB,pinnacle,,,ws_scan,,175.5,5357552,1,odds_changed
 2027-01-01T10:06:04Z,football,Tanzania Premier League,Coastal Union FC,Mbeya City FC,,,大球,ou,1.99,0,1.8475,7.71,0,2,1798808400,ALL,pinnacle,,,ws_scan,,2.0,6329764,,
-2027-01-01T10:06:07Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,客胜,1x2,3.35,0,3.2135,4.25,0,2,1798866300,BB,pinnacle,,,ws_scan,,,5357615,,
-2027-01-01T10:06:07Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,小分,ou,1.87,0,1.7729,5.48,0,2,1798866300,BB,pinnacle,,,ws_scan,,164.5,5357615,,
+2027-01-01T10:06:07Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,客胜,1x2,3.35,0,3.2135,4.25,0,2,1798866300,BB,pinnacle,,,ws_scan,,,5357615,1,odds_changed
+2027-01-01T10:06:07Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,小分,ou,1.87,0,1.7729,5.48,0,2,1798866300,BB,pinnacle,,,ws_scan,,164.5,5357615,1,odds_changed
 2027-01-01T10:07:20Z,basketball,Japan B.League Premier,Sendai 89Ers,Kyoto Hannaryz,,,客胜,1x2,4.61,0,4.4655,3.24,0,2,1798866300,BB,pinnacle,,,ws_scan,,,5357544,1,odds_changed
 2027-01-01T10:07:20Z,basketball,Japan B.League Premier,Sendai 89Ers,Kyoto Hannaryz,,,小分,ou,1.87,0,1.7729,5.48,0,2,1798866300,BB,pinnacle,,,ws_scan,,162.5,5357544,1,odds_changed
 2027-01-01T10:07:35Z,football,England Championship League,Birmingham City,Portsmouth FC,,,和局,1x2,3.69,2.31,2.3892,54.45,30,2,1798815600.0,BB,,,,push,,,,,
@@ -16275,7 +16275,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-01T13:56:55Z,football,England League One,Leyton Orient,Oxford United,,,和局,1x2,3.67,0,2.4873,47.55,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6128958,1,odds_changed
 2027-01-01T13:57:17Z,basketball,Poland Basketball League,Trefl Sopot,Anwil Wloclawek,,,让分主胜,hc,1.91,0,1.8401,3.8,0,3,1798975800,ALL,pinnacle,,,ws_scan,,+2.5,6165249,,
 2027-01-01T13:57:20Z,basketball,Turkey Basketball Super League,Anadolu Efes SK,Pinar Karsiyaka,,,大分,ou,1.8,0,1.7581,2.38,0,2,1798979400,ALL,pinnacle,,,ws_scan,,163.5,6161201,,
-2027-01-01T13:59:11Z,football,Vietnam Cup,Nam Dinh FC,Xuan Thien Phu Tho FC,,,让球主胜,hc,1.78,0,1.6343,8.91,0,3,1798887600,BB,pinnacle,,,ws_scan,,-2,6119071,,
+2027-01-01T13:59:11Z,football,Vietnam Cup,Nam Dinh FC,Xuan Thien Phu Tho FC,,,让球主胜,hc,1.78,0,1.6343,8.91,0,3,1798887600,BB,pinnacle,,,ws_scan,,-2,6119071,1,odds_changed
 2027-01-01T14:03:02Z,football,England League Two,Walsall FC,Cheltenham Town,,,和局,1x2,3.99,0,2.703,47.61,0,2,1798815600,ALL,pinnacle,,,pin_drop,,,6333502,,
 2027-01-01T14:04:01Z,football,Qatar Emir Cup,AL Markhiya,Al Khor SC,,,主胜,1x2,2.05,0,1.994,2.81,0,3,1798905600,ALL,pinnacle,,,ws_scan,,,6340642,,
 2027-01-01T14:05:30Z,basketball,China CBA,Fujian Sturgeons,Liaoning Flying Leopards,,,让分主胜,hc,1.93,0,1.8541,4.1,0,3,1798889700,ALL,pinnacle,,,ws_scan,,+3.5,6340539,,
@@ -16447,7 +16447,7 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-02T02:18:12Z,basketball,NBA,Phoenix Suns,Sacramento Kings,,,大分,ou,1.95,0,1.902,2.53,0,1,1798941600,ALL,pinnacle,,,ws_scan,,224.5,5458482,,
 2027-01-02T02:24:11Z,basketball,Japan B.League Premier,Shimane Susanoo Magic,Ibaraki Robots,,,大分,ou,1.92,0,1.8236,5.29,0,2,1798869900,BB,pinnacle,,,ws_scan,,160.5,5357554,1,odds_changed
 2027-01-02T02:31:59Z,basketball,Australia NBL,Adelaide 36Ers,SE Melbourne Phoenix,,,让分主胜,hc,1.92,0,1.8446,4.09,0,3,1798878600,ALL,pinnacle,,,drop,,-4.5,5074472,,
-2027-01-02T02:38:11Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,大分,ou,1.83,0,1.7835,2.61,0,2,1798866300,BB,pinnacle,,,ws_scan,,162.5,5357615,,
+2027-01-02T02:38:11Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,大分,ou,1.83,0,1.7835,2.61,0,2,1798866300,BB,pinnacle,,,ws_scan,,162.5,5357615,1,odds_changed
 2027-01-02T02:40:40Z,basketball,Japan B.League Premier,Nagasaki Velca,Hiroshima Dragonflies,,,大分,ou,1.82,0,1.7468,4.19,0,2,1798869900,BB,pinnacle,,,drop,,163.5,5357557,1,odds_changed
 2027-01-02T02:55:52Z,football,UAE Division 1,Dibba Al Fujairah,Dubai City FC,,,客胜,1x2,8.7,0,8.3231,4.53,0,2,1798894200,ALL,pinnacle,,,ws_scan,,,6159433,,
 2027-01-02T03:00:08Z,tennis,WTA - Auckland Open,Justina Mikulskyte (LTU),Emiliana Arango (COL),,,主胜,1x2,3.99,0,3.8913,2.54,0,2,1798859400,BB,pinnacle,,,ws_scan,,,6164580,,
@@ -16461,3 +16461,121 @@ timestamp,sport,league,home,away,home_pin,away_pin,designation,sub_market,bb_odd
 2027-01-02T03:09:57Z,football,England League One,Plymouth Argyle,Luton Town,,,让球主胜,hc,1.97,1.5435,1.6545,19.07,0,2,1798902000.0,BB,,,,push,,+0.5,,,
 2027-01-02T03:09:57Z,football,England National League,Sutton United,Harrogate Town,,,让球主胜,hc,1.83,1.5181,1.6401,11.58,0,3,1798902000.0,BB,,,,push,,+0.5,,,
 2027-01-02T03:09:57Z,football,England National League North,Scarborough Athletic,Chester FC,,,让球主胜,hc,1.93,1.5263,1.659,16.34,0,3,1798902000.0,FB,,,,push,,+0.5,,,
+2027-01-02T03:10:07Z,basketball,Japan B.League Premier,Levanga Hokkaido,Utsunomiya Brex,,,让分主胜,hc,1.83,0,1.7898,2.24,0,2,1798866300,BB,pinnacle,,,drop,,-4.5,5357552,1,odds_changed
+2027-01-02T03:10:07Z,basketball,Japan B.League Premier,Levanga Hokkaido,Utsunomiya Brex,,,让分主胜,hc,1.83,0,1.7898,2.24,0,2,1798866300,BB,pinnacle,,,ws_scan,,-4.5,5357552,1,odds_changed
+2027-01-02T03:10:34Z,football,England League One,Stockport County FC,Burton Albion,,,小球,ou,2.04,0,1.9915,2.44,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,6340611,,
+2027-01-02T03:11:32Z,football,Wales Cymru Championship South,Pure Swansea,Afan Lido,,,客胜,1x2,7.5,0,6.9192,8.39,0,2,1798898400,BB,pinnacle,,,ws_scan,,,6134033,,
+2027-01-02T03:11:36Z,football,Wales Cymru Championship South,Pontardawe Town FC,Llanelli Town,,,让球主胜,hc,1.94,0,1.8931,2.48,0,2,1798898400,ALL,pinnacle,,,ws_scan,,-1.5,6134034,,
+2027-01-02T03:11:36Z,football,Wales Cymru Championship North,Mold Alexandra FC,Brickfield Rangers FC,,,客胜,1x2,2.85,0,2.7842,2.36,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6151261,,
+2027-01-02T03:11:36Z,football,Wales Cymru Championship North,Gresford Athletic,Llanuwchllyn,,,让球主胜,hc,1.84,0,1.6652,10.5,0,2,1798898400,ALL,pinnacle,,,ws_scan,,+0.5,6151272,,
+2027-01-02T03:11:39Z,football,Northern Ireland NCL Premier,Saint James Swifts,Dollingstown,,,小球,ou,1.97,0,1.9235,2.42,0,3,1798898400,BB,pinnacle,,,ws_scan,,3.0,6166331,1,odds_changed
+2027-01-02T03:11:39Z,football,Wales Cymru Championship North,Bangor 1876 FC,Denbigh Town,,,客胜,1x2,4.16,0,3.7274,11.61,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6151274,,
+2027-01-02T03:11:39Z,football,Wales Cymru Championship North,Holyhead Hotspur,CPD Y Rhyl 1879,,,客胜,1x2,2.9,0,2.8069,3.32,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6151282,,
+2027-01-02T03:11:49Z,football,Wales Cymru Championship North,Gresford Athletic,Llanuwchllyn,,,大球,ou,1.74,0,1.7014,2.27,0,2,1798898400,ALL,pinnacle,,,ws_scan,,3.0,6151272,,
+2027-01-02T03:12:04Z,football,Wales Cymru Championship South,Pontardawe Town FC,Llanelli Town,,,客胜,1x2,7.25,0,6.7421,7.53,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6340928,,
+2027-01-02T03:12:04Z,football,Wales Cymru Championship North,Gresford Athletic,Llanuwchllyn,,,主胜,1x2,3.19,0,3.0343,5.13,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6347482,,
+2027-01-02T03:12:04Z,football,Wales Cymru Championship North,Ruthin Town,Buckley Town,,,客胜,1x2,2.11,0,2.0616,2.35,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6347488,,
+2027-01-02T03:12:04Z,football,Wales Cymru Championship North,Bangor 1876 FC,Denbigh Town,,,让球客胜,hc,1.76,0,1.6626,5.86,0,2,1798898400,ALL,pinnacle,,,ws_scan,,+1,6347438,,
+2027-01-02T03:14:28Z,football,Wales Cymru Championship South,Baglan Dragons,Llantwit Major,,,让球客胜,hc,1.97,0,1.894,4.01,0,2,1798898400,ALL,pinnacle,,,ws_scan,,+0.5,6134032,1,odds_changed
+2027-01-02T03:14:40Z,football,Wales Cymru Championship South,Ynyshir Albions,Caerau Ely FC,,,客胜,1x2,1.98,0,1.9318,2.5,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6134037,,
+2027-01-02T03:14:40Z,football,Wales Cymru Championship South,Ynyshir Albions,Caerau Ely FC,,,让球主胜,hc,1.76,0,1.6957,3.79,0,2,1798898400,ALL,pinnacle,,,ws_scan,,+0.5,6134037,,
+2027-01-02T03:20:06Z,football,England Isthmian League Premier Division,Burgess Hill Town,Whitehawk FC,,,客胜,1x2,7.0,0,6.4621,8.32,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5322635,,
+2027-01-02T03:21:38Z,football,England Isthmian League Premier Division,Carshalton Athletic FC,Three Bridges,,,客胜,1x2,2.87,0,2.7362,4.89,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5282648,,
+2027-01-02T03:21:38Z,football,England Isthmian League Premier Division,Chatham Town,Dartford FC,,,主胜,1x2,2.96,0,2.8145,5.17,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5282624,,
+2027-01-02T03:22:02Z,football,England Isthmian League Premier Division,Dulwich Hamlet,Leatherhead FC,,,主胜,1x2,2.71,0,2.5827,4.93,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5282622,,
+2027-01-02T03:23:52Z,football,England Isthmian League Premier Division,St Albans City,Cheshunt FC,,,大球,ou,1.84,0,1.6935,8.65,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,5322660,,
+2027-01-02T03:24:53Z,football,England Isthmian League Premier Division,Welling United,Cray Wanderers,,,主胜,1x2,2.02,0,1.8566,8.8,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5282657,,
+2027-01-02T03:26:02Z,football,England Isthmian League Premier Division,St Albans City,Cheshunt FC,,,客胜,1x2,6.6,0,6.0732,8.67,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5322660,,
+2027-01-02T03:26:23Z,basketball,NBA,New Orleans Pelicans,Miami Heat,,,小分,ou,1.92,0,1.8688,2.74,0,1,1798934400,ALL,pinnacle,,,pin_drop,,231.5,6291821,,
+2027-01-02T03:26:33Z,basketball,Australia WNBL,Tasmania Jewels (w),Perth Lynx (w),,,主胜,1x2,2.67,0,2.5987,2.74,0,4,1798862400,BB,pinnacle,,,ws_scan,,,6153667,1,odds_changed
+2027-01-02T03:26:33Z,football,England Northern Premier League,Ashton United FC,Curzon Ashton FC,,,主胜,1x2,3.76,0,3.601,4.41,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5322071,,
+2027-01-02T03:28:24Z,football,England Northern Premier League,Bury FC,Hyde United FC,,,小球,ou,1.96,0,1.8712,4.75,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,5322072,,
+2027-01-02T03:30:11Z,football,England Northern Premier League,Quorn FC,Ilkeston Town FC,,,让球客胜,hc,1.81,0,1.6322,10.89,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+1,5322084,,
+2027-01-02T03:30:46Z,football,England Northern Premier League,Redcar Athletic,Stockton Town,,,大球,ou,1.95,0,1.8387,6.05,0,2,1798902000,BB,pinnacle,,,ws_scan,,3.0,5322076,,
+2027-01-02T03:31:38Z,football,England Northern Premier League,Warrington Town,Leek Town FC,,,主胜,1x2,2.13,0,2.0308,4.88,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5281736,,
+2027-01-02T03:32:14Z,football,England Northern Premier League,Redcar Athletic,Stockton Town,,,主胜,1x2,1.56,0,1.5105,3.28,0,2,1798902000,BB,pinnacle,,,ws_scan,,,5322076,,
+2027-01-02T03:33:05Z,football,England Northern Premier League,Redcar Athletic,Stockton Town,,,让球客胜,hc,1.87,0,1.7189,8.79,0,2,1798902000,BB,pinnacle,,,ws_scan,,+1,5322076,,
+2027-01-02T03:33:45Z,football,England Southern League Premier Division Central,Alvechurch,Rushall Olympic,,,主胜,1x2,2.14,0,1.9625,9.05,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5471764,,
+2027-01-02T03:34:09Z,football,England Southern League Premier Division Central,Banbury United,Anstey Nomads,,,主胜,1x2,4.17,0,4.0002,4.25,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5471765,,
+2027-01-02T03:34:09Z,football,England Southern League Premier Division Central,Banbury United,Anstey Nomads,,,小球,ou,1.98,0,1.9077,3.79,0,2,1798902000,ALL,pinnacle,,,ws_scan,,2.5,5471765,,
+2027-01-02T03:34:15Z,football,Scotland Premiership,Motherwell FC,ST Johnstone FC,,,小球,ou,2.05,0,2.0098,2.0,0,2,1798902000,ALL,pinnacle,,,ws_scan,,2.5,6136476,,
+2027-01-02T03:35:02Z,football,England Southern League Premier Division Central,Halesowen Town FC,Redditch United,,,主胜,1x2,1.86,0,1.7862,4.13,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5142294,,
+2027-01-02T03:35:59Z,football,England Southern League Premier Division Central,Leamington FC,Stourbridge FC,,,大球,ou,1.92,0,1.8144,5.82,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,5471769,,
+2027-01-02T03:37:02Z,football,England Southern League Premier Division Central,Leamington FC,Stourbridge FC,,,客胜,1x2,2.52,0,2.453,2.73,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5142291,,
+2027-01-02T03:37:33Z,football,England Southern League Premier Division Central,Peterborough Sports FC,Needham Market FC,,,客胜,1x2,2.27,0,2.0734,9.48,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5142277,,
+2027-01-02T03:38:10Z,basketball,Finland Basketball Division 1A,Karkkila,Lappeenrannan NMKY,,,小分,ou,1.82,0,1.652,10.17,0,3,1798984800,ALL,pinnacle,,,ws_scan,,168.5,6138790,,
+2027-01-02T03:38:37Z,football,England Southern League Premier Division Central,Stratford Town FC,Racing Club Warwick,,,和局,1x2,3.63,0,3.5348,2.69,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5471772,,
+2027-01-02T03:38:37Z,football,England Southern League Premier Division Central,Stratford Town FC,Racing Club Warwick,,,小球,ou,1.77,0,1.7246,2.64,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,5471772,,
+2027-01-02T03:39:32Z,football,England Northern Premier League,Quorn FC,Ilkeston Town FC,,,客胜,1x2,4.28,0,4.0434,5.85,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5322084,,
+2027-01-02T03:40:31Z,basketball,Finland Basketball Division 1A,Karkkila,Lappeenrannan NMKY,,,让分客胜,hc,1.89,0,1.8296,3.3,0,3,1798984800,ALL,pinnacle,,,ws_scan,,+18.5,6138790,,
+2027-01-02T03:41:28Z,football,Morocco Botola 2,Chabab Mohammedia,Olympique Dcheira,,,主胜,1x2,3.84,0,3.6422,5.43,0,3,1798900200,ALL,pinnacle,,,ws_scan,,,6328917,,
+2027-01-02T03:42:16Z,basketball,Germany Pro A Basketball Bundesliga,Eisbaren Bremerhaven,Tigers Tubingen,,,主胜,1x2,2.14,0,2.0682,3.47,0,3,1798988400,ALL,pinnacle,,,ws_scan,,,6347680,,
+2027-01-02T03:42:16Z,basketball,Germany Pro A Basketball Bundesliga,Eisbaren Bremerhaven,Tigers Tubingen,,,让分主胜,hc,1.89,0,1.8473,2.31,0,3,1798988400,ALL,pinnacle,,,ws_scan,,+2.5,6347680,,
+2027-01-02T03:43:38Z,football,England Southern League Premier Division Central,Hitchin Town,Bishops Stortford,,,主胜,1x2,2.06,0,1.9738,4.37,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5142289,,
+2027-01-02T03:47:10Z,football,England Premier League,Liverpool FC,Coventry City,,,让球主胜,hc,2.01,0,1.9514,3.0,0,1,1798902000,ALL,pinnacle,,,ws_scan,,-2,5130965,,
+2027-01-02T04:00:06Z,basketball,Korea Basketball League Women,Samsung Life Blueminx (w),Busan BNK Sum (w),,,大分,ou,1.84,0,1.7823,3.24,0,4,1798866000,BB,pinnacle,,,drop,,136.5,6162778,,
+2027-01-02T04:00:53Z,tennis,World Tennis - W15 Monastir Women Singles,Astrid Cirotte (FRA),Amarni Banks (GBR),,,主胜,1x2,4.05,0,3.9658,2.12,0,3,1798880400,BB,pinnacle,,,ws_scan,,,6166674,,
+2027-01-02T04:12:17Z,football,England Isthmian League Division One,Moneyfields FC,Bognor Regis Town,,,小球,ou,1.9,0,1.8096,5.0,0,3,1798902000,ALL,pinnacle,,,ws_scan,,3.0,6050872,,
+2027-01-02T04:12:21Z,football,England Southern League Premier Division South,Poole Town,Plymouth Parkway,,,主胜,1x2,2.07,0,2.0104,2.97,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466706,,
+2027-01-02T04:12:21Z,football,England Southern League Premier Division South,Chippenham Town,Malvern Town,,,主胜,1x2,1.97,0,1.8774,4.93,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466714,,
+2027-01-02T04:12:21Z,football,England Southern League Premier Division South,Chippenham Town,Malvern Town,,,大球,ou,1.81,0,1.7557,3.09,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,5466714,,
+2027-01-02T04:12:21Z,football,England Southern League Premier Division South,Bracknell Town FC,Basingstoke Town FC,,,小球,ou,1.93,0,1.8283,5.56,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,5466712,,
+2027-01-02T04:12:23Z,football,Northern Ireland Championship,Moyola Park FC,Institute FC,,,让球主胜,hc,1.77,0,1.637,8.12,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,5196521,,
+2027-01-02T04:12:23Z,football,Scotland Highland League,Forres Mechanics FC,Lossiemouth,,,主胜,1x2,1.82,0,1.632,11.52,0,3,1798902000,ALL,pinnacle,,,ws_scan,,,6101505,1,odds_changed
+2027-01-02T04:12:31Z,football,England Southern League Premier Division South,Evesham United,Gloucester City,,,客胜,1x2,1.95,0,1.8041,8.09,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466708,,
+2027-01-02T04:12:31Z,football,England Southern League Premier Division South,Evesham United,Gloucester City,,,让球主胜,hc,1.79,0,1.6729,7.0,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,5466708,,
+2027-01-02T04:12:31Z,football,Northern Ireland Championship,Annagh United FC,Dundela FC,,,客胜,1x2,5.7,0,5.551,2.68,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5196514,,
+2027-01-02T04:12:33Z,basketball,China CBA,Zhejiang Golden Bulls,Shenzhen Leopards,,,大分,ou,1.86,0,1.8121,2.64,0,3,1798889700,ALL,pinnacle,,,pin_drop,,159.5,6340541,,
+2027-01-02T04:12:34Z,football,England Southern League Premier Division South,Wimborne Town,Uxbridge FC,,,和局,1x2,3.35,0,3.1693,5.7,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466715,1,odds_changed
+2027-01-02T04:12:34Z,football,England Southern League Premier Division South,Wimborne Town,Uxbridge FC,,,小球,ou,1.92,0,1.8429,4.19,0,2,1798902000,ALL,pinnacle,,,ws_scan,,2.5,5466715,1,odds_changed
+2027-01-02T04:13:01Z,football,England Isthmian League Division One,Moneyfields FC,Bognor Regis Town,,,主胜,1x2,2.26,0,2.1698,4.16,0,3,1798902000,ALL,pinnacle,,,ws_scan,,,6050872,,
+2027-01-02T04:13:01Z,football,England Southern League Premier Division South,Hanwell Town FC,Berkhamsted FC,,,客胜,1x2,2.51,0,2.4285,3.36,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466704,,
+2027-01-02T04:13:40Z,football,England Northern Premier League Division One,Vauxhall Motors,1874 Northwich FC,,,大球,ou,1.81,0,1.7336,4.4,0,2,1798902000,ALL,pinnacle,,,ws_scan,,3.0,6161454,,
+2027-01-02T04:18:30Z,basketball,Japan B.League Premier,Saga Ballooners,Osaka Evessa,,,让分主胜,hc,1.95,0,1.8913,3.1,0,2,1798866300,BB,pinnacle,,,drop,,-5.5,5357545,,
+2027-01-02T04:18:44Z,ice_hockey,NHL,Florida Panthers,Montreal Canadiens,,,大分,ou,2.0,0,1.9537,2.37,0,1,1798912800,BB,pinnacle,,,ws_scan,,6.0,6133814,,
+2027-01-02T04:20:47Z,football,England Southern League Premier Division South,Wimborne Town,Uxbridge FC,,,客胜,1x2,2.55,0,2.4272,5.06,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466715,1,odds_changed
+2027-01-02T04:20:48Z,basketball,Japan B.League Premier,Nagoya Diamond Dolphins,Seahorses Mikawa,,,让分主胜,hc,1.84,0,1.7581,4.66,0,2,1798866300,BB,pinnacle,,,drop,,-5.5,5357615,1,odds_changed
+2027-01-02T04:22:38Z,football,Israel Liga Alef,Maccabi Ironi Kiryat Malakhi,Hapoel Nir Ramat Hasharon FC,,,和局,1x2,3.28,0,3.1889,2.86,0,3,1798912800,ALL,pinnacle,,,ws_scan,,,5409622,,
+2027-01-02T04:22:38Z,football,Israel Liga Alef,Maccabi Ironi Kiryat Malakhi,Hapoel Nir Ramat Hasharon FC,,,小球,ou,1.88,0,1.7735,6.01,0,3,1798912800,ALL,pinnacle,,,ws_scan,,2.5,5409622,,
+2027-01-02T04:24:50Z,football,Israel Liga Alef,Maccabi Ironi Kiryat Malakhi,Hapoel Nir Ramat Hasharon FC,,,主胜,1x2,2.98,0,2.8586,4.25,0,3,1798912800,ALL,pinnacle,,,ws_scan,,,5409622,,
+2027-01-02T04:31:13Z,football,England Northern Premier League,Redcar Athletic,Stockton Town,,,让球主胜,hc,1.95,0,1.8903,3.16,0,2,1798902000,BB,pinnacle,,,ws_scan,,-1,5322076,,
+2027-01-02T04:31:13Z,football,England Northern Premier League,Ashton United FC,Curzon Ashton FC,,,让球主胜,hc,2.01,0,1.9584,2.64,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+0.5,5322071,,
+2027-01-02T04:32:40Z,football,England Southern League Premier Division South,Taunton Town,Yate Town,,,主胜,1x2,1.55,0,1.4664,5.7,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5466705,,
+2027-01-02T04:35:36Z,football,Vietnam Cup,Nam Dinh FC,Xuan Thien Phu Tho FC,,,客胜,1x2,39.0,0,37.0577,5.24,0,3,1798887600,BB,pinnacle,,,ws_scan,,,6119071,1,odds_changed
+2027-01-02T04:36:28Z,basketball,Japan B.League Premier,Sendai 89Ers,Kyoto Hannaryz,,,让分主胜,hc,1.86,0,1.8218,2.1,0,2,1798866300,BB,pinnacle,,,drop,,-9.5,5357544,1,odds_changed
+2027-01-02T04:36:43Z,basketball,Switzerland Basketball League,Sam Basket Massagno,BBC Nyon,,,大分,ou,1.83,0,1.7382,5.28,0,3,1798907400,ALL,pinnacle,,,drop,,170.5,6161791,,
+2027-01-02T04:36:43Z,basketball,Switzerland Basketball League,Sam Basket Massagno,BBC Nyon,,,大分,ou,1.83,0,1.7382,5.28,0,3,1798907400,ALL,pinnacle,,,ws_scan,,170.5,6161791,,
+2027-01-02T04:37:39Z,basketball,Turkey Basketball Super League,Turk Telekom,Bahcesehir Koleji,,,主胜,1x2,2.18,0,2.1229,2.69,0,2,1798902000,BB,pinnacle,,,ws_scan,,,6156309,,
+2027-01-02T04:39:00Z,football,England Southern League Premier Division South,Taunton Town,Yate Town,,,让球客胜,hc,1.92,0,1.843,4.18,0,2,1798902000,ALL,pinnacle,,,ws_scan,,+1,5282789,,
+2027-01-02T04:58:36Z,football,Sierra Leone Premier League,Kamboi Eagles,East End Lions,,,客胜,1x2,2.8,0,2.5778,8.62,0,2,1798906500,ALL,pinnacle,,,ws_scan,,,6157640,,
+2027-01-02T05:01:25Z,football,Sierra Leone Premier League,Star Sport Academy,Bhantal FC,,,和局,1x2,2.7,0,2.5906,4.22,0,2,1798906500,ALL,pinnacle,,,ws_scan,,,6157638,,
+2027-01-02T05:05:00Z,football,Scotland Highland League,Forres Mechanics FC,Lossiemouth,,,让球主胜,hc,1.82,0,1.7167,6.02,0,3,1798902000,ALL,pinnacle,,,ws_scan,,-0.5,6342527,,
+2027-01-02T05:07:25Z,football,Zambia Super League,Napsa Stars,Kansanshi Dynamos,,,和局,1x2,2.75,0,2.6442,4.0,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6133760,,
+2027-01-02T05:07:25Z,football,Zambia Super League,Napsa Stars,Kansanshi Dynamos,,,客胜,1x2,3.71,0,3.531,5.07,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6133760,,
+2027-01-02T05:07:47Z,football,Zambia Super League,Nkana FC,Power Dynamos,,,主胜,1x2,3.35,0,3.168,5.75,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6133762,,
+2027-01-02T05:08:01Z,football,Zambia Super League,Nkana FC,Power Dynamos,,,和局,1x2,2.7,0,2.6061,3.6,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6133762,,
+2027-01-02T05:08:28Z,football,Zambia Super League,Zanaco,Trident FC,,,主胜,1x2,1.6,0,1.4995,6.7,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6370086,,
+2027-01-02T05:16:11Z,football,Zambia Super League,Zanaco,Trident FC,,,和局,1x2,3.76,0,3.5727,5.24,0,2,1798894800,ALL,pinnacle,,,ws_scan,,,6370086,,
+2027-01-02T05:21:27Z,basketball,Hungary NB I,Falco KC Szombathely,OSE Lions,,,让分主胜,hc,1.9,0,1.8426,3.12,0,3,1798909200,ALL,pinnacle,,,ws_scan,,-26.5,5472638,,
+2027-01-02T05:36:31Z,basketball,China NBL,Hefei Kuangfeng,Hubei Culture And Tourism,,,客胜,1x2,9.0,0,8.1449,10.5,0,3,1798889400,BB,pinnacle,,,ws_scan,,,6110331,,
+2027-01-02T05:39:23Z,basketball,Japan B.League Premier,Yokohama B Corsairs,Altiri Chiba,,,让分主胜,hc,1.94,0,1.8877,2.77,0,2,1798869900,BB,pinnacle,,,pin_drop,,+1.5,5357550,,
+2027-01-02T05:43:49Z,basketball,Japan B.League Premier,Shimane Susanoo Magic,Ibaraki Robots,,,客胜,1x2,2.22,0,2.1514,3.19,0,2,1798869900,BB,pinnacle,,,drop,,,5357554,1,odds_changed
+2027-01-02T05:46:15Z,basketball,Japan B.League Premier,Shimane Susanoo Magic,Ibaraki Robots,,,让分主胜,hc,1.85,0,1.8107,2.17,0,2,1798869900,BB,pinnacle,,,pin_drop,,-2.5,5357554,1,odds_changed
+2027-01-02T06:05:37Z,football,Australia A-League,Sydney FC,Brisbane Roar FC,,,小球,ou,2.02,0,1.932,4.55,0,2,1798879200,ALL,pinnacle,,,ws_scan,,2.5,6261703,,
+2027-01-02T06:05:37Z,basketball,Australia NBL,Illawarra Hawks,Cairns Taipans,,,小分,ou,1.96,0,1.9073,2.76,0,3,1798871400,ALL,pinnacle,,,drop,,198.5,6340521,,
+2027-01-02T06:06:58Z,basketball,Taiwan Professional Basketball League,Kaohsiung Aquas,New Taipei Kings,,,让分客胜,hc,1.92,0,1.8605,3.2,0,3,1798871400,ALL,pinnacle,,,ws_scan,,+2.5,5593520,1,odds_changed
+2027-01-02T06:11:59Z,football,England Isthmian League Premier Division,Carshalton Athletic FC,Three Bridges,,,主胜,1x2,2.13,0,2.0821,2.3,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5282648,,
+2027-01-02T06:15:33Z,football,Wales Cymru Championship North,Gresford Athletic,Llanuwchllyn,,,客胜,1x2,2.11,0,1.9782,6.66,0,2,1798898400,ALL,pinnacle,,,ws_scan,,,6347482,,
+2027-01-02T06:16:38Z,basketball,Qatar Basketball League,Al Ahli Qatar,Al Gharafa,,,让分主胜,hc,1.82,0,1.7831,2.07,0,3,1798909200,ALL,pinnacle,,,ws_scan,,-2.5,6164627,,
+2027-01-02T06:24:04Z,basketball,Germany Pro A Basketball Bundesliga,BG Gottingen,PS Karlsruhe Lions,,,大分,ou,1.81,0,1.7623,2.71,0,3,1798911000,ALL,pinnacle,,,drop,,161.5,6340678,,
+2027-01-02T06:24:04Z,basketball,Austria Basketball Superliga,Traiskirchen Lions,SKN St. Polten Basketball,,,大分,ou,1.81,0,1.7461,3.66,0,2,1798909200,ALL,pinnacle,,,drop,,168.5,6078124,,
+2027-01-02T06:24:06Z,basketball,Austria Basketball Superliga,BK Dukes Klosterneuburg,UBSC Graz,,,小分,ou,1.89,0,1.8064,4.63,0,2,1798907400,ALL,pinnacle,,,drop,,170.5,6078125,,
+2027-01-02T06:41:22Z,volleyball,Japan SV League,Osaka Bluteon,Hokkaido Yellow Stars,,,客胜,1x2,5.75,0,5.6185,2.34,0,3,1798877100,ALL,pinnacle,,,ws_scan,,,5273923,,
+2027-01-02T06:43:35Z,football,Malaysia Super League,Selangor FC,Kelantan Red Warrior FC,,,让球主胜,hc,1.9,0,1.8356,3.51,0,2,1798894800,ALL,pinnacle,,,ws_scan,,-3.5,5316347,,
+2027-01-02T06:45:16Z,basketball,Italy Basketball Serie A2 Women,Milano Basket Stars (w),San Salvatore Selargius (w),,,让分主胜,hc,1.82,0,1.7385,4.69,0,4,1798988400,ALL,pinnacle,,,ws_scan,,-12.5,6138876,,
+2027-01-02T06:54:46Z,basketball,Croatia Basketball Premier League,KK Skrljevo,KK Alkar Sinj,,,让分客胜,hc,1.92,0,1.8429,4.19,0,2,1798995600,ALL,pinnacle,,,ws_scan,,+2.5,6169427,,
+2027-01-02T06:54:58Z,tennis,ATP - Brisbane International,Sho Shimabukuro (JPN),Nishesh Basavareddy (USA),,,主胜,1x2,3.47,0,3.3742,2.84,0,3,1798873200,BB,pinnacle,,,ws_scan,,,6165073,,
+2027-01-02T06:59:32Z,football,England Southern League Premier Division Central,Leiston FC,Bury Town FC,,,主胜,1x2,2.42,0,2.2652,6.84,0,2,1798902000,ALL,pinnacle,,,ws_scan,,,5471767,1,odds_changed
+2027-01-02T07:08:32Z,basketball,China CBA,Guangdong Southern Tigers,Beijing Royal Fighters,,,大分,ou,1.88,0,1.7688,6.29,0,3,1798889700,ALL,pinnacle,,,drop,,177.5,6340542,,
+2027-01-02T07:11:32Z,volleyball,Poland Tauron Liga Women,LKS Lodz (w),Budowlani Lodz (w),,,客胜,1x2,2.45,0,2.3593,3.85,0,2,1798918200,ALL,pinnacle,,,ws_scan,,,6164758,,
+2027-01-02T07:14:09Z,volleyball,Switzerland Volleyball Nationalliga A,Volley Schonenwerd,TSV Jona Volley,,,让分主胜,hc,1.86,1.4405,1.703,9.22,50,2,1798907400.0,BB,,,,push,,+3.5,,,
